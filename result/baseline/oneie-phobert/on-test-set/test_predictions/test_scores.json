@@ -1,0 +1,35 @@
+{
+  "metric_source": "metrics/evaluator.py: Evaluator.evaluate_on_all_sample",
+  "split": "test",
+  "datasets": {
+    "VHE": {
+      "best_epoch": 10,
+      "best_dev_avg_f1": 0.7038959746246307,
+      "prediction_file": "VHE/VHE-epoch-10-baseline.jsonl",
+      "num_examples": 406,
+      "metrics": {
+        "TI": {
+          "precision": 0.7495256166982922,
+          "recall": 0.7581573896353166,
+          "f1": 0.7538167938931297
+        },
+        "TC": {
+          "precision": 0.7058823529411765,
+          "recall": 0.7140115163147792,
+          "f1": 0.7099236641221374
+        },
+        "AI": {
+          "precision": 0.7056883759274526,
+          "recall": 0.661003861003861,
+          "f1": 0.682615629984051
+        },
+        "AC": {
+          "precision": 0.6576131687242799,
+          "recall": 0.6141429669485011,
+          "f1": 0.6351351351351352
+        },
+        "avg_f1": 0.6953728057836133
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":6.914691573,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.914770024,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.914778161,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.914782567,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.497865942,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.497936474,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.497944665,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.497949058,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.276839011,"data":"Found existing installation: torchao 0.10.0\r\n"}
+,{"stream_name":"stdout","time":9.42985081,"data":"Uninstalling torchao-0.10.0:\r\n"}
+,{"stream_name":"stdout","time":9.841311812,"data":"  Successfully uninstalled torchao-0.10.0\r\n"}
+,{"stream_name":"stdout","time":10.045776704,"data":"Input bundle: /kaggle/input/models/md0612/all-best-model-and-test-set/pytorch/default/1/best-runs-and-tests\n"}
+,{"stream_name":"stdout","time":10.045847362,"data":"Base model: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b/1\n"}
+,{"stream_name":"stdout","time":10.04585219,"data":"Output folder: /kaggle/working/test_predictions\n"}
+,{"stream_name":"stdout","time":10.810254804,"data":"Tìm thấy 4 dataset:\n"}
+,{"stream_name":"stdout","time":10.81028659,"data":"- BKEE: lora, best epoch 3, DEV avg F1=0.2066, test=/kaggle/input/models/md0612/all-best-model-and-test-set/pytorch/default/1/best-runs-and-tests/BKEE/test-set/test.jsonl\n"}
+,{"stream_name":"stdout","time":10.810293075,"data":"- GENEVA: lora, best epoch 4, DEV avg F1=0.3776, test=/kaggle/input/models/md0612/all-best-model-and-test-set/pytorch/default/1/best-runs-and-tests/GENEVA/test-set/test.jsonl\n"}
+,{"stream_name":"stdout","time":10.810298484,"data":"- PHEE: lora, best epoch 3, DEV avg F1=0.5338, test=/kaggle/input/models/md0612/all-best-model-and-test-set/pytorch/default/1/best-runs-and-tests/PHEE/test-set/test.jsonl\n"}
+,{"stream_name":"stdout","time":10.810303778,"data":"- VHE: lora, best epoch 7, DEV avg F1=0.5751, test=/kaggle/input/models/md0612/all-best-model-and-test-set/pytorch/default/1/best-runs-and-tests/VHE/test-set/test.jsonl\n"}
+,{"stream_name":"stderr","time":39.951400433,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":39.951442412,"data":"\n"}
+,{"stream_name":"stderr","time":39.951448797,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":9003.41010301,"data":"BKEE: wrote 4042 predictions to /kaggle/working/test_predictions/BKEE/BKEE-epoch-3-baseline.jsonl\n"}
+,{"stream_name":"stdout","time":14834.89934783,"data":"GENEVA: wrote 933 predictions to /kaggle/working/test_predictions/GENEVA/GENEVA-epoch-4-baseline.jsonl\n"}
+,{"stream_name":"stdout","time":21210.165742378,"data":"PHEE: wrote 968 predictions to /kaggle/working/test_predictions/PHEE/PHEE-epoch-3-baseline.jsonl\n"}
+,{"stream_name":"stdout","time":23157.779759065,"data":"VHE: wrote 406 predictions to /kaggle/working/test_predictions/VHE/VHE-epoch-7-baseline.jsonl\n"}
+,{"stream_name":"stdout","time":23157.779796886,"data":"Test scores saved to: /kaggle/working/test_predictions/test_scores.json\n"}
+,{"stream_name":"stderr","time":23163.903691094,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":23163.903720795,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":23164.047633029,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":23164.047655027,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23164.814560088,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":23164.902583984,"data":"[NbConvertApp] Writing 160143 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23167.503316414,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23168.06303131,"data":"[NbConvertApp] Writing 439601 bytes to __results__.html\n"}
+]

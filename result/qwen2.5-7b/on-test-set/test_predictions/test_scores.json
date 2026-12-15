@@ -1,0 +1,93 @@
+{
+  "metric_source": "metrics/evaluator.py: Evaluator.evaluate_on_all_sample",
+  "split": "test",
+  "datasets": {
+    "GENEVA": {
+      "best_epoch": 9,
+      "best_dev_avg_f1": 0.4076871321307335,
+      "prediction_file": "GENEVA/GENEVA-epoch-9-baseline.jsonl",
+      "num_examples": 933,
+      "metrics": {
+        "TI": {
+          "precision": 0.5057915057915058,
+          "recall": 0.4156530936012692,
+          "f1": 0.45631349782293185
+        },
+        "TC": {
+          "precision": 0.447588424437299,
+          "recall": 0.3676703645007924,
+          "f1": 0.4037122969837587
+        },
+        "AI": {
+          "precision": 0.36743808363784003,
+          "recall": 0.29411764705882354,
+          "f1": 0.32671480144404336
+        },
+        "AC": {
+          "precision": 0.3471208434712084,
+          "recall": 0.27801234166937316,
+          "f1": 0.30874661857529306
+        },
+        "avg_f1": 0.37387180370650674
+      }
+    },
+    "PHEE": {
+      "best_epoch": 5,
+      "best_dev_avg_f1": 0.5258777867510351,
+      "prediction_file": "PHEE/PHEE-epoch-5-baseline.jsonl",
+      "num_examples": 968,
+      "metrics": {
+        "TI": {
+          "precision": 0.5526024363233666,
+          "recall": 0.4960238568588469,
+          "f1": 0.5227867993713987
+        },
+        "TC": {
+          "precision": 0.5448504983388704,
+          "recall": 0.48906560636182905,
+          "f1": 0.5154531168150864
+        },
+        "AI": {
+          "precision": 0.5676611614278103,
+          "recall": 0.47052329432545814,
+          "f1": 0.5145478691295423
+        },
+        "AC": {
+          "precision": 0.5435220407249944,
+          "recall": 0.4489003880983182,
+          "f1": 0.4917004048582996
+        },
+        "avg_f1": 0.5111220475435818
+      }
+    },
+    "VHE": {
+      "best_epoch": 6,
+      "best_dev_avg_f1": 0.49705647515577345,
+      "prediction_file": "VHE/VHE-epoch-6-baseline.jsonl",
+      "num_examples": 406,
+      "metrics": {
+        "TI": {
+          "precision": 0.5210280373831776,
+          "recall": 0.42802303262955854,
+          "f1": 0.469968387776607
+        },
+        "TC": {
+          "precision": 0.49184149184149184,
+          "recall": 0.4049904030710173,
+          "f1": 0.4442105263157895
+        },
+        "AI": {
+          "precision": 0.5970009372071228,
+          "recall": 0.4918918918918919,
+          "f1": 0.5393734123624048
+        },
+        "AC": {
+          "precision": 0.5670103092783505,
+          "recall": 0.4650269023827825,
+          "f1": 0.5109797297297297
+        },
+        "avg_f1": 0.49113301404613274
+      }
+    }
+  }
+}

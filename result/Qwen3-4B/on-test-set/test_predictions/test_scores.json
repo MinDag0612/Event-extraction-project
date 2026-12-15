@@ -1,0 +1,126 @@
+{
+  "metric_source": "metrics/evaluator.py: Evaluator.evaluate_on_all_sample",
+  "split": "test",
+  "datasets": {
+    "BKEE": {
+      "best_epoch": 3,
+      "best_dev_avg_f1": 0.20657535290349394,
+      "prediction_file": "BKEE/BKEE-epoch-3-baseline.jsonl",
+      "num_examples": 4042,
+      "metrics": {
+        "TI": {
+          "precision": 0.3070088845014807,
+          "recall": 0.198468410976388,
+          "f1": 0.24108527131782942
+        },
+        "TC": {
+          "precision": 0.281496062992126,
+          "recall": 0.18251435864709636,
+          "f1": 0.22144792876500194
+        },
+        "AI": {
+          "precision": 0.30622270742358076,
+          "recall": 0.19146757679180887,
+          "f1": 0.23561528769424608
+        },
+        "AC": {
+          "precision": 0.2683982683982684,
+          "recall": 0.16859279401767505,
+          "f1": 0.20709812108559503
+        },
+        "avg_f1": 0.22631165221566812,
+        "valid_json_rate": 0.9868876793666502
+      }
+    },
+    "GENEVA": {
+      "best_epoch": 4,
+      "best_dev_avg_f1": 0.3775955373343998,
+      "prediction_file": "GENEVA/GENEVA-epoch-4-baseline.jsonl",
+      "num_examples": 933,
+      "metrics": {
+        "TI": {
+          "precision": 0.48936170212765956,
+          "recall": 0.4013749338974088,
+          "f1": 0.4410226612434631
+        },
+        "TC": {
+          "precision": 0.4288461538461538,
+          "recall": 0.35340729001584786,
+          "f1": 0.3874891398783666
+        },
+        "AI": {
+          "precision": 0.35554541305340026,
+          "recall": 0.2531686707832304,
+          "f1": 0.2957479119210326
+        },
+        "AC": {
+          "precision": 0.3340940209949795,
+          "recall": 0.23773952582007146,
+          "f1": 0.27779886148007593
+        },
+        "avg_f1": 0.3505146436307346,
+        "valid_json_rate": 0.9035369774919614
+      }
+    },
+    "PHEE": {
+      "best_epoch": 3,
+      "best_dev_avg_f1": 0.5338465329731203,
+      "prediction_file": "PHEE/PHEE-epoch-3-baseline.jsonl",
+      "num_examples": 968,
+      "metrics": {
+        "TI": {
+          "precision": 0.5275938189845475,
+          "recall": 0.47514910536779326,
+          "f1": 0.5
+        },
+        "TC": {
+          "precision": 0.5165562913907285,
+          "recall": 0.46520874751491054,
+          "f1": 0.4895397489539749
+        },
+        "AI": {
+          "precision": 0.5723958333333333,
+          "recall": 0.4853168469860896,
+          "f1": 0.5252718365396104
+        },
+        "AC": {
+          "precision": 0.55196749358426,
+          "recall": 0.4769913139900203,
+          "f1": 0.5117477941905422
+        },
+        "avg_f1": 0.5066398449210319,
+        "valid_json_rate": 0.9163223140495868
+      }
+    },
+    "VHE": {
+      "best_epoch": 7,
+      "best_dev_avg_f1": 0.5750737730032716,
+      "prediction_file": "VHE/VHE-epoch-7-baseline.jsonl",
+      "num_examples": 406,
+      "metrics": {
+        "TI": {
+          "precision": 0.6118721461187214,
+          "recall": 0.5143953934740882,
+          "f1": 0.5589155370177268
+        },
+        "TC": {
+          "precision": 0.5684931506849316,
+          "recall": 0.4779270633397313,
+          "f1": 0.5192909280500523
+        },
+        "AI": {
+          "precision": 0.6505914467697907,
+          "recall": 0.5521235521235521,
+          "f1": 0.5973266499582288
+        },
+        "AC": {
+          "precision": 0.6154545454545455,
+          "recall": 0.5203689469638739,
+          "f1": 0.5639316951270305
+        },
+        "avg_f1": 0.5598662025382596,
+        "valid_json_rate": 0.9729064039408867
+      }
+    }
+  }
+}

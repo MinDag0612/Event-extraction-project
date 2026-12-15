@@ -1,0 +1,25 @@
+[{"stream_name":"stderr","time":8.539438797,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.539515316,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.53952217,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.539525871,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.163718814,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.163773081,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.163779,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.163783158,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.067436769,"data":"Found existing installation: torchao 0.10.0\r\n"}
+,{"stream_name":"stdout","time":11.168135288,"data":"Uninstalling torchao-0.10.0:\r\n"}
+,{"stream_name":"stdout","time":11.572810277,"data":"  Successfully uninstalled torchao-0.10.0\r\n"}
+,{"stream_name":"stdout","time":43.024641462,"data":"Model path: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b/1\n"}
+,{"stream_name":"stderr","time":43.825742001,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":43.825782591,"data":"\n"}
+,{"stream_name":"stderr","time":43.825788355,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":61.027068556,"data":"Model loaded!\n"}
+,{"stream_name":"stdout","time":61.027113413,"data":"Device: cuda:0\n"}
+,{"stream_name":"stdout","time":73.913806689,"data":"GPU 0: 4.36 GB allocated, 4.38 GB reserved\n"}
+,{"stream_name":"stdout","time":73.913852664,"data":"GPU 1: 3.25 GB allocated, 3.28 GB reserved\n"}
+,{"stream_name":"stdout","time":74.113983779,"data":"DEV samples: 961\n"}
+,{"stream_name":"stdout","time":74.114023002,"data":"DEV batch shape: (1, 135)\n"}
+,{"stream_name":"stdout","time":76.377512276,"data":"PASS: baseline generation smoke test\n"}
+,{"stream_name":"stdout","time":76.400922753,"data":"Baseline early stopping: patience=3, threshold=0.002, grace_epochs=2\n"}
+,{"stream_name":"stdout","time":76.42895995,"data":"No callback state configured; starting callback state from scratch.\n"}
+]

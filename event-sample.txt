@@ -1,0 +1,55 @@
+events: List
+└── Event
+    ├── event_type: str
+    ├── trigger: List
+    │   ├── text: str
+    │   └── span: [start, end]
+    └── arguments: List
+        ├── role: str
+        └── mentions: List
+            ├── text: str
+            └── span: [start, end]
+
+
+{
+  "events": [
+    {
+      "event_type": "Placing",
+      "trigger": [
+        {
+          "text": "puts",
+          "span": [3, 4]
+        }
+      ],
+      "arguments": [
+        {
+          "role": "Agent",
+          "mentions": [
+            {
+              "text": "Reduction in beds",
+              "span": [0, 3]
+            }
+          ]
+        },
+        {
+          "role": "Theme",
+          "mentions": [
+            {
+              "text": "city [ Sydney ]",
+              "span": [4, 8]
+            }
+          ]
+        },
+        {
+          "role": "Location",
+          "mentions": [
+            {
+              "text": "at risk",
+              "span": [8, 10]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":8.056485658,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.056574686,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.056581705,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.056585177,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.638538913,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.638579213,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.638583174,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.638586399,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.412396934,"data":"Found existing installation: torchao 0.10.0\r\n"}
+,{"stream_name":"stdout","time":10.513663989,"data":"Uninstalling torchao-0.10.0:\r\n"}
+,{"stream_name":"stdout","time":10.86920109,"data":"  Successfully uninstalled torchao-0.10.0\r\n"}
+,{"stream_name":"stdout","time":42.938921479,"data":"Model path: /kaggle/input/models/qwen-lm/qwen-3/transformers/4b/1\n"}
+,{"stream_name":"stderr","time":43.126731566,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":43.126773382,"data":"\n"}
+,{"stream_name":"stderr","time":43.126778701,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":60.784769699,"data":"Model loaded!\n"}
+,{"stream_name":"stdout","time":60.78482822,"data":"Device: cuda:0\n"}
+,{"stream_name":"stdout","time":71.497416605,"data":"GPU 0: 4.36 GB allocated, 4.38 GB reserved\n"}
+,{"stream_name":"stdout","time":71.49746799,"data":"GPU 1: 3.25 GB allocated, 3.28 GB reserved\n"}
+,{"stream_name":"stdout","time":71.69922718,"data":"DEV samples: 961\n"}
+,{"stream_name":"stdout","time":71.699263874,"data":"DEV batch shape: (1, 135)\n"}
+,{"stream_name":"stdout","time":73.972926533,"data":"PASS: baseline generation smoke test\n"}
+,{"stream_name":"stdout","time":73.996028801,"data":"Baseline early stopping: patience=3, threshold=0.002, grace_epochs=2\n"}
+,{"stream_name":"stdout","time":76.422092342,"data":"Restored callback state: best_epoch=3, best_avg_f1=0.533847, stale_epochs=2\n"}
+,{"stream_name":"stdout","time":6285.211743507,"data":"Best baseline epoch: 3\n"}
+,{"stream_name":"stdout","time":6285.211798825,"data":"Best baseline DEV avg_f1: 0.5338465329731203\n"}
+,{"stream_name":"stdout","time":6285.211805238,"data":"Best adapters and prediction files: /kaggle/working/ee_qwen2_5_7b_bkee_lora\n"}
+,{"stream_name":"stderr","time":6290.58895765,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6290.589004051,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6290.750436002,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6290.750466536,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6291.540905327,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6291.634689618,"data":"[NbConvertApp] Writing 142605 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6294.08815145,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6294.677467691,"data":"[NbConvertApp] Writing 448662 bytes to __results__.html\n"}
+]

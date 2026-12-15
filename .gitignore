@@ -1,0 +1,66 @@
+# Local environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+# Keep dataset scripts and licenses, skip dataset contents
+/data/**/*.json
+/data/**/*.jsonl
+/data/**/*.tsv
+/data/**/*.parquet
+
+# Weights, adapters and training state anywhere in the project
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.gguf
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.npz
+*.zip
+*.tar*
+*.7z
+adapter_config.json
+tokenizer*.json
+trainer_state.json
+training_args.json
+
+# Only allow selected outputs under result, including nested baselines
+/result/**
+!/result/**/
+!/result/README.md
+!/result/**/dev-epochs/epoch-*.json
+!/result/**/dev-epochs/epoch-*.jsonl
+!/result/**/dev_predictions/*.jsonl
+!/result/**/test_predictions/**/*.jsonl
+!/result/**/*prediction*.json
+!/result/**/*prediction*.jsonl
+!/result/**/epoch-*-baseline.jsonl
+
+# Evaluation summaries and training logs used by the notebooks
+!/result/**/epochs.jsonl
+!/result/**/scores.json
+!/result/**/test_scores.json
+!/result/**/*-results.json
+!/result/**/*-metrics.json
+!/result/**/*.log
+!/result/**/*.csv
+!/result/**/*.png
+!/result/**/*.jpg
+!/result/**/*.jpeg
+!/result/**/*.svg
+!/result/**/*.webp
+
+# Keep notebooks, skip Jupyter autosave copies
+!*.ipynb
+.ipynb_checkpoints/
