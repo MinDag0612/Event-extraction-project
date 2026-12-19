@@ -61,62 +61,64 @@
       }
     },
     "PHEE": {
-      "best_epoch": 10,
-      "best_dev_avg_f1": 0.6793467720622117,
-      "prediction_file": "PHEE/PHEE-epoch-10-baseline.jsonl",
+      "best_epoch": 11,
+      "best_dev_avg_f1": 0.6902322360314074,
+      "prediction_file": "PHEE/PHEE-epoch-11-baseline.jsonl",
       "num_examples": 968,
       "metrics": {
         "TI": {
-          "precision": 0.6818652849740933,
-          "recall": 0.6540755467196819,
-          "f1": 0.6676813800101472
+          "precision": 0.6853002070393375,
+          "recall": 0.658051689860835,
+          "f1": 0.6713995943204868
         },
         "TC": {
-          "precision": 0.6704663212435233,
-          "recall": 0.643141153081511,
-          "f1": 0.656519533231862
+          "precision": 0.6759834368530021,
+          "recall": 0.6491053677932406,
+          "f1": 0.6622718052738337
         },
         "AI": {
-          "precision": 0.7320019723865878,
+          "precision": 0.7345373577436912,
           "recall": 0.6555531022300729,
-          "f1": 0.6916715200931859
+          "f1": 0.6928013067320032
         },
         "AC": {
-          "precision": 0.7147865539286451,
-          "recall": 0.6405470338199963,
-          "f1": 0.6756335282651073
+          "precision": 0.7186790505675955,
+          "recall": 0.6435039733875438,
+          "f1": 0.6790171606864275
         },
-        "avg_f1": 0.6728764904000756
-      }
+        "avg_f1": 0.6763724667531879
+      },
+      "metric_source": "metrics/evaluator.py: EarlyStoppingEvaluator.evaluate_on_all_sample"
     },
     "VHE": {
-      "best_epoch": 5,
-      "best_dev_avg_f1": 0.6725206826889886,
-      "prediction_file": "VHE/VHE-epoch-5-baseline.jsonl",
+      "best_epoch": 9,
+      "best_dev_avg_f1": 0.6806964703527423,
+      "prediction_file": "VHE/VHE-epoch-9-baseline.jsonl",
       "num_examples": 406,
       "metrics": {
         "TI": {
-          "precision": 0.7638888888888888,
-          "recall": 0.6333973128598849,
-          "f1": 0.6925498426023085
+          "precision": 0.7433035714285714,
+          "recall": 0.6391554702495201,
+          "f1": 0.6873065015479876
         },
         "TC": {
-          "precision": 0.7060185185185185,
-          "recall": 0.5854126679462572,
-          "f1": 0.6400839454354669
+          "precision": 0.6941964285714286,
+          "recall": 0.5969289827255279,
+          "f1": 0.6418988648090814
         },
         "AI": {
-          "precision": 0.7451737451737451,
-          "recall": 0.5961389961389961,
-          "f1": 0.6623766623766623
+          "precision": 0.7486486486486487,
+          "recall": 0.6416988416988417,
+          "f1": 0.6910602910602911
         },
         "AC": {
-          "precision": 0.703953712632594,
-          "recall": 0.5611068408916219,
-          "f1": 0.6244653550042771
+          "precision": 0.6963963963963964,
+          "recall": 0.5941583397386626,
+          "f1": 0.6412277063459146
         },
-        "avg_f1": 0.6548689513546787
-      }
+        "avg_f1": 0.6653733409408187
+      },
+      "metric_source": "metrics/evaluator.py: EarlyStoppingEvaluator.evaluate_on_all_sample"
     }
   }
 }

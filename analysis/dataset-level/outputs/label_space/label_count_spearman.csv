@@ -1,0 +1,11 @@
+﻿task,model,n,datasets,spearman_rho
+TC,Qwen3-4B,3,BKEE|VHE|GENEVA,0.0
+TC,qwen2.5-7b,1,GENEVA,
+TC,phi-4-mini,2,BKEE|GENEVA,
+TC,baseline/text2event,4,PHEE|BKEE|VHE|GENEVA,-0.6324555320336759
+TC,baseline/oneie-mbert,4,PHEE|BKEE|VHE|GENEVA,0.6324555320336759
+AC,Qwen3-4B,3,VHE|BKEE|GENEVA,-0.5
+AC,qwen2.5-7b,1,GENEVA,
+AC,phi-4-mini,2,BKEE|GENEVA,
+AC,baseline/text2event,4,VHE|PHEE|BKEE|GENEVA,-0.6
+AC,baseline/oneie-mbert,4,VHE|PHEE|BKEE|GENEVA,-1.0

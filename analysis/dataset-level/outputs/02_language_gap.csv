@@ -1,0 +1,6 @@
+model,complete,TI_delta_pp,TC_delta_pp,AI_delta_pp,AC_delta_pp,avg_f1_delta_pp
+Qwen3-4B,False,,,,,
+qwen2.5-7b,False,,,,,
+phi-4-mini,False,,,,,
+baseline/text2event,True,5.050325273290127,4.494423383969249,1.0940933309165928,3.8715611225963045,3.627600777693061
+baseline/oneie-mbert,True,7.0382138173407895,8.29805016501065,-7.224975512463772,-9.331080992943335,-0.30494813076391125

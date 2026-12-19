@@ -43,18 +43,6 @@
         ],
         "arguments": [
           {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "Âu Cơ,",
-                "span": [
-                  8,
-                  10
-                ]
-              }
-            ]
-          },
-          {
             "role": "agent",
             "mentions": [
               {
@@ -62,6 +50,18 @@
                 "span": [
                   0,
                   1
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "trăm con trai",
+                "span": [
+                  12,
+                  15
                 ]
               }
             ]
@@ -109,10 +109,10 @@
         "event_type": "transport",
         "trigger": [
           {
-            "text": "đến",
+            "text": "dâng",
             "span": [
-              6,
-              7
+              18,
+              19
             ]
           }
         ],
@@ -133,10 +133,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "sính lễ",
+                "text": "nước",
                 "span": [
-                  4,
-                  6
+                  19,
+                  20
                 ]
               }
             ]
@@ -172,13 +172,13 @@
     ],
     "events": [
       {
-        "event_type": "meet",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "bảo",
+            "text": "đánh",
             "span": [
-              2,
-              3
+              12,
+              13
             ]
           }
         ],
@@ -199,10 +199,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Đà",
+                "text": "Phán",
                 "span": [
-                  3,
-                  4
+                  13,
+                  14
                 ]
               }
             ]
@@ -446,7 +446,7 @@
     ],
     "events": [
       {
-        "event_type": "transport",
+        "event_type": "meet",
         "trigger": [
           {
             "text": "tiếp",
@@ -470,7 +470,7 @@
             ]
           },
           {
-            "role": "goal",
+            "role": "theme",
             "mentions": [
               {
                 "text": "Lục Giả.",
@@ -671,25 +671,37 @@
     ],
     "events": [
       {
-        "event_type": "start-position",
+        "event_type": "meet",
         "trigger": [
           {
-            "text": "phân định",
+            "text": "hỏi,",
             "span": [
-              2,
-              4
+              16,
+              17
             ]
           }
         ],
         "arguments": [
           {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Trẫm",
+                "span": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
             "role": "theme",
             "mentions": [
               {
-                "text": "Trường Sa",
+                "text": "việc",
                 "span": [
-                  28,
-                  30
+                  14,
+                  15
                 ]
               }
             ]
@@ -919,19 +931,6 @@
         "event_type": "natural-phenomenon",
         "trigger": [
           {
-            "text": "mặt trăng",
-            "span": [
-              6,
-              8
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
             "text": "sắc đỏ.",
             "span": [
               9,
@@ -1120,16 +1119,16 @@
         "event_type": "die",
         "trigger": [
           {
-            "text": "chết",
+            "text": "đánh",
             "span": [
-              36,
-              37
+              7,
+              8
             ]
           }
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Doãn Tựu",
@@ -1264,9 +1263,9 @@
             "role": "goal",
             "mentions": [
               {
-                "text": "năm Kiến An thứ 6 [221] thời Hán).",
+                "text": "Kiến An thứ 6 [221] thời Hán).",
                 "span": [
-                  3,
+                  4,
                   11
                 ]
               }
@@ -1403,10 +1402,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "cho",
+            "text": "làm",
             "span": [
-              2,
-              3
+              4,
+              5
             ]
           }
         ],
@@ -1474,10 +1473,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "phong tước",
+            "text": "làm",
             "span": [
-              10,
-              12
+              5,
+              6
             ]
           }
         ],
@@ -1486,22 +1485,22 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Ngô Vương",
+                "text": "Đại",
                 "span": [
-                  0,
-                  2
+                  4,
+                  5
                 ]
               }
             ]
           },
           {
-            "role": "theme",
+            "role": "goal",
             "mentions": [
               {
-                "text": "Phiên Ngung hầu",
+                "text": "Trấn Nam tướng quân,",
                 "span": [
-                  12,
-                  15
+                  6,
+                  10
                 ]
               }
             ]
@@ -1636,6 +1635,18 @@
                 ]
               }
             ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "[265],",
+                "span": [
+                  2,
+                  3
+                ]
+              }
+            ]
           }
         ]
       }
@@ -1709,9 +1720,9 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đánh,",
+            "text": "đi đánh,",
             "span": [
-              35,
+              34,
               36
             ]
           }
@@ -1733,10 +1744,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "3 quận,",
+                "text": "Vũ Bình,",
                 "span": [
-                  43,
-                  45
+                  11,
+                  13
                 ]
               }
             ]
@@ -1745,10 +1756,22 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "30 huyện",
+                "text": "Cửu Đức,",
                 "span": [
-                  47,
-                  49
+                  13,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Tân Xương,",
+                "span": [
+                  15,
+                  17
                 ]
               }
             ]
@@ -1953,9 +1976,9 @@
         "event_type": "die",
         "trigger": [
           {
-            "text": "chém",
+            "text": "đánh chém",
             "span": [
-              3,
+              2,
               4
             ]
           }
@@ -2249,7 +2272,7 @@
     ],
     "events": [
       {
-        "event_type": "start-position",
+        "event_type": "start-org",
         "trigger": [
           {
             "text": "xưng",
@@ -2276,10 +2299,10 @@
             "role": "goal",
             "mentions": [
               {
-                "text": "nước Dã Năng.",
+                "text": "Đào Lang Vương,",
                 "span": [
-                  22,
-                  25
+                  15,
+                  18
                 ]
               }
             ]
@@ -2357,10 +2380,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đuổi theo đánh,",
+            "text": "đuổi",
             "span": [
               3,
-              6
+              4
             ]
           }
         ],
@@ -2483,7 +2506,7 @@
     ],
     "events": [
       {
-        "event_type": "phone-write",
+        "event_type": "transfer-ownership",
         "trigger": [
           {
             "text": "gửi",
@@ -2693,16 +2716,16 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "quân kỵ",
+                "text": "quân kỵ hơn một vạn",
                 "span": [
                   15,
-                  17
+                  20
                 ]
               }
             ]
           },
           {
-            "role": "source",
+            "role": "goal",
             "mentions": [
               {
                 "text": "Việt Thường.",
@@ -2811,13 +2834,13 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "giết",
+            "text": "tung quân đánh,",
             "span": [
-              11,
-              12
+              8,
+              11
             ]
           }
         ],
@@ -2826,9 +2849,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "bọn Duy Đức",
+                "text": "Duy Đức",
                 "span": [
-                  5,
+                  6,
                   8
                 ]
               }
@@ -2983,7 +3006,7 @@
             ]
           },
           {
-            "role": "source",
+            "role": "goal",
             "mentions": [
               {
                 "text": "trấn Hải Môn.",
@@ -3225,10 +3248,10 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "bọn trẻ",
+                "text": "thường kéo nhau",
                 "span": [
-                  13,
-                  15
+                  2,
+                  5
                 ]
               }
             ]
@@ -3562,6 +3585,54 @@
                 ]
               }
             ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "năm Tân Sửu,",
+                "span": [
+                  11,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "mùa thu,",
+                "span": [
+                  14,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "tháng bảy,",
+                "span": [
+                  16,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "ngày 15,",
+                "span": [
+                  18,
+                  20
+                ]
+              }
+            ]
           }
         ]
       }
@@ -3623,6 +3694,18 @@
                 "span": [
                   6,
                   9
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Chiêm Thành,",
+                "span": [
+                  11,
+                  13
                 ]
               }
             ]
@@ -3762,30 +3845,6 @@
                 ]
               }
             ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Mùa xuân,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "tháng giêng,",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
           }
         ]
       }
@@ -3840,10 +3899,10 @@
             "role": "beneficiary",
             "mentions": [
               {
-                "text": "bọn Chân",
+                "text": "vua Tống",
                 "span": [
-                  5,
-                  7
+                  2,
+                  4
                 ]
               }
             ]
@@ -3901,9 +3960,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Nguyễn Khoan Thái",
+                "text": "Viên ngoại lang Nguyễn Khoan Thái",
                 "span": [
-                  5,
+                  2,
                   8
                 ]
               }
@@ -4029,10 +4088,10 @@
         "event_type": "transfer-ownership",
         "trigger": [
           {
-            "text": "trả lại",
+            "text": "trả",
             "span": [
               5,
-              7
+              6
             ]
           }
         ],
@@ -4392,10 +4451,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "ban",
+            "text": "phong",
             "span": [
-              12,
-              13
+              19,
+              20
             ]
           }
         ],
@@ -4722,18 +4781,6 @@
                 ]
               }
             ]
-          },
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "ta",
-                "span": [
-                  7,
-                  8
-                ]
-              }
-            ]
           }
         ]
       }
@@ -4890,46 +4937,7 @@
       "đã",
       "dâng."
     ],
-    "events": [
-      {
-        "event_type": "attack",
-        "trigger": [
-          {
-            "text": "cướp,",
-            "span": [
-              12,
-              13
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Chế Ma Na",
-                "span": [
-                  4,
-                  7
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "3 châu Địa Lý",
-                "span": [
-                  15,
-                  19
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "id": "dvsktt-s2955",
@@ -5034,7 +5042,7 @@
     ],
     "events": [
       {
-        "event_type": "trial-hearing",
+        "event_type": "arrest-jail",
         "trigger": [
           {
             "text": "xét",
@@ -5045,6 +5053,18 @@
           }
         ],
         "arguments": [
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "bọn Lý Phụng",
+                "span": [
+                  5,
+                  8
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -5111,7 +5131,7 @@
     ],
     "events": [
       {
-        "event_type": "sentence",
+        "event_type": "arrest-jail",
         "trigger": [
           {
             "text": "xá",
@@ -5122,6 +5142,54 @@
           }
         ],
         "arguments": [
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Đỗ Thiện,",
+                "span": [
+                  4,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Bồ Sùng",
+                "span": [
+                  9,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "việc ấy",
+                "span": [
+                  12,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Đỗ Thiện,",
+                "span": [
+                  4,
+                  6
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -5163,26 +5231,14 @@
         "event_type": "transfer-ownership",
         "trigger": [
           {
-            "text": "ban",
+            "text": "Phát",
             "span": [
-              6,
-              7
+              0,
+              1
             ]
           }
         ],
         "arguments": [
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "các quan",
-                "span": [
-                  8,
-                  10
-                ]
-              }
-            ]
-          },
           {
             "role": "theme",
             "mentions": [
@@ -5203,6 +5259,18 @@
                 "span": [
                   3,
                   4
+                ]
+              }
+            ]
+          },
+          {
+            "role": "beneficiary",
+            "mentions": [
+              {
+                "text": "các quan",
+                "span": [
+                  8,
+                  10
                 ]
               }
             ]
@@ -5240,16 +5308,16 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "Cho",
+            "text": "làm",
             "span": [
-              0,
-              1
+              7,
+              8
             ]
           }
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Phí Công Tín",
@@ -5280,14 +5348,14 @@
           {
             "text": "làm",
             "span": [
-              7,
-              8
+              15,
+              16
             ]
           }
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Nguỵ Quốc Bảo",
@@ -5602,30 +5670,6 @@
         ],
         "arguments": [
           {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Mùa xuân,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "tháng giêng,",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
-          },
-          {
             "role": "agent",
             "mentions": [
               {
@@ -5645,6 +5689,30 @@
                 "span": [
                   14,
                   16
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "Mùa xuân,",
+                "span": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "tháng giêng,",
+                "span": [
+                  2,
+                  4
                 ]
               }
             ]
@@ -5676,10 +5744,10 @@
         "event_type": "transport",
         "trigger": [
           {
-            "text": "về",
+            "text": "về đến",
             "span": [
               9,
-              10
+              11
             ]
           }
         ],
@@ -6126,10 +6194,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "con rùa mắt có sáu con ngươi,",
+                "text": "con rùa mắt có sáu con ngươi, ức có tám chữ triện.",
                 "span": [
                   14,
-                  21
+                  26
                 ]
               }
             ]
@@ -6237,21 +6305,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Ung Minh Ta Điệp",
+                "text": "Mông",
                 "span": [
-                  16,
-                  20
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "[Lý] Mông",
-                "span": [
-                  21,
+                  22,
                   23
                 ]
               }
@@ -6331,18 +6387,6 @@
                 "span": [
                   18,
                   25
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "Chính Long Bảo Ứng thứ 11 [1173].",
-                "span": [
-                  25,
-                  32
                 ]
               }
             ]
@@ -6656,6 +6700,18 @@
         ],
         "arguments": [
           {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "điện Vĩnh Ninh",
+                "span": [
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
             "role": "temporal",
             "mentions": [
               {
@@ -6675,18 +6731,6 @@
                 "span": [
                   2,
                   4
-                ]
-              }
-            ]
-          },
-          {
-            "role": "location",
-            "mentions": [
-              {
-                "text": "điện Vĩnh Ninh",
-                "span": [
-                  7,
-                  10
                 ]
               }
             ]
@@ -6828,13 +6872,13 @@
             ]
           },
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
-                "text": "quân",
+                "text": "chi hậu Trần Lệnh Hinh",
                 "span": [
-                  32,
-                  33
+                  23,
+                  28
                 ]
               }
             ]
@@ -7310,46 +7354,7 @@
       "đá",
       "lớn."
     ],
-    "events": [
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "mưa đá",
-            "span": [
-              4,
-              6
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Mùa thu,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "tháng 7,",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "id": "dvsktt-s4475",
@@ -7569,6 +7574,18 @@
                 ]
               }
             ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "giờ Ngọ",
+                "span": [
+                  15,
+                  17
+                ]
+              }
+            ]
           }
         ]
       }
@@ -7765,6 +7782,18 @@
             "role": "agent",
             "mentions": [
               {
+                "text": "kỳ hạn quân Nguyên",
+                "span": [
+                  19,
+                  23
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
                 "text": "thuỷ quân lộ Đông Hải",
                 "span": [
                   2,
@@ -7862,9 +7891,9 @@
         "event_type": "natural-phenomenon",
         "trigger": [
           {
-            "text": "mặt trời rung động.",
+            "text": "rung động.",
             "span": [
-              6,
+              8,
               10
             ]
           }
@@ -7942,6 +7971,19 @@
             ]
           }
         ],
+        "arguments": []
+      },
+      {
+        "event_type": "sentence",
+        "trigger": [
+          {
+            "text": "mất",
+            "span": [
+              14,
+              15
+            ]
+          }
+        ],
         "arguments": [
           {
             "role": "theme",
@@ -7991,29 +8033,17 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "natural-disaster",
         "trigger": [
           {
-            "text": "chết",
+            "text": "động đất",
             "span": [
-              11,
-              12
+              4,
+              6
             ]
           }
         ],
         "arguments": [
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "súc vật",
-                "span": [
-                  9,
-                  11
-                ]
-              }
-            ]
-          },
           {
             "role": "temporal",
             "mentions": [
@@ -8034,6 +8064,18 @@
                 "span": [
                   2,
                   4
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "nhiều súc vật",
+                "span": [
+                  8,
+                  11
                 ]
               }
             ]
@@ -8118,20 +8160,7 @@
     ],
     "events": [
       {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "Ông",
-            "span": [
-              0,
-              1
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "sentence",
+        "event_type": "die",
         "trigger": [
           {
             "text": "uống",
@@ -8240,10 +8269,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đánh",
+            "text": "đánh nhau",
             "span": [
               3,
-              4
+              5
             ]
           }
         ],
@@ -8467,13 +8496,13 @@
     ],
     "events": [
       {
-        "event_type": "start-position",
+        "event_type": "end-position",
         "trigger": [
           {
-            "text": "trông coi",
+            "text": "thôi quyền trông coi việc Nội mật viện.",
             "span": [
-              6,
-              8
+              4,
+              12
             ]
           }
         ],
@@ -8486,18 +8515,6 @@
                 "span": [
                   0,
                   3
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Nội mật viện.",
-                "span": [
-                  9,
-                  12
                 ]
               }
             ]
@@ -8616,10 +8633,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "chúng.",
+                "text": "giặc,",
                 "span": [
-                  8,
-                  9
+                  5,
+                  6
                 ]
               }
             ]
@@ -8957,7 +8974,7 @@
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Hùng Thao",
@@ -9079,30 +9096,6 @@
         ],
         "arguments": [
           {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Mùa đông,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "tháng 11,",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
-          },
-          {
             "role": "agent",
             "mentions": [
               {
@@ -9122,6 +9115,30 @@
                 "span": [
                   7,
                   9
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "Mùa đông,",
+                "span": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "tháng 11,",
+                "span": [
+                  2,
+                  4
                 ]
               }
             ]
@@ -9401,18 +9418,6 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "[Vua",
-                "span": [
-                  0,
-                  1
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
                 "text": "Ninh Hoàng,",
                 "span": [
                   4,
@@ -9446,10 +9451,10 @@
         "event_type": "meet",
         "trigger": [
           {
-            "text": "đáp lễ.",
+            "text": "sang",
             "span": [
-              9,
-              11
+              7,
+              8
             ]
           }
         ],
@@ -9479,7 +9484,7 @@
             ]
           },
           {
-            "role": "location",
+            "role": "goal",
             "mentions": [
               {
                 "text": "Nguyên",
@@ -9530,22 +9535,22 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Thiên Kiến.",
+                "text": "hoàng thái tử Vượng",
                 "span": [
-                  12,
-                  14
+                  4,
+                  8
                 ]
               }
             ]
           },
           {
-            "role": "agent",
+            "role": "theme",
             "mentions": [
               {
-                "text": "hoàng thái tử Vượng",
+                "text": "Thiên Kiến.",
                 "span": [
-                  4,
-                  8
+                  12,
+                  14
                 ]
               }
             ]
@@ -9611,6 +9616,18 @@
         ],
         "arguments": [
           {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Báo Thiên,",
+                "span": [
+                  5,
+                  7
+                ]
+              }
+            ]
+          },
+          {
             "role": "temporal",
             "mentions": [
               {
@@ -9618,18 +9635,6 @@
                 "span": [
                   0,
                   2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "tháp Báo Thiên,",
-                "span": [
-                  4,
-                  7
                 ]
               }
             ]
@@ -9662,10 +9667,10 @@
         "event_type": "transport",
         "trigger": [
           {
-            "text": "đi ngựa đến",
+            "text": "đi ngựa",
             "span": [
               2,
-              5
+              4
             ]
           }
         ],
@@ -9718,7 +9723,7 @@
     ],
     "events": [
       {
-        "event_type": "charge-indict",
+        "event_type": "execute",
         "trigger": [
           {
             "text": "phạt",
@@ -10083,7 +10088,20 @@
     ],
     "events": [
       {
-        "event_type": "release-parole",
+        "event_type": "nominate",
+        "trigger": [
+          {
+            "text": "cử binh",
+            "span": [
+              6,
+              8
+            ]
+          }
+        ],
+        "arguments": []
+      },
+      {
+        "event_type": "sentence",
         "trigger": [
           {
             "text": "đưa",
@@ -10102,18 +10120,6 @@
                 "span": [
                   9,
                   11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Triều đình",
-                "span": [
-                  0,
-                  2
                 ]
               }
             ]
@@ -10155,16 +10161,16 @@
         "event_type": "transfer-money",
         "trigger": [
           {
-            "text": "phát tiền",
+            "text": "phát",
             "span": [
               11,
-              13
+              12
             ]
           }
         ],
         "arguments": [
           {
-            "role": "beneficiary",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Hiến Từ thái hậu",
@@ -10183,18 +10189,6 @@
                 "span": [
                   12,
                   17
-                ]
-              }
-            ]
-          },
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "Thượng hoàng.",
-                "span": [
-                  21,
-                  23
                 ]
               }
             ]
@@ -10488,10 +10482,10 @@
         "event_type": "meet",
         "trigger": [
           {
-            "text": "hẹn",
+            "text": "hội",
             "span": [
-              29,
-              30
+              51,
+              52
             ]
           }
         ],
@@ -10548,34 +10542,22 @@
             "role": "location",
             "mentions": [
               {
-                "text": "sông Đại Lại, phủ Thanh Hoá",
+                "text": "sông Đại Lại,",
                 "span": [
                   53,
+                  56
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "phủ Thanh Hoá",
+                "span": [
+                  56,
                   59
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Mùa đông,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "tháng 10,",
-                "span": [
-                  2,
-                  4
                 ]
               }
             ]
@@ -10701,18 +10683,6 @@
           }
         ],
         "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Vua",
-                "span": [
-                  0,
-                  1
-                ]
-              }
-            ]
-          },
           {
             "role": "theme",
             "mentions": [
@@ -11091,7 +11061,7 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
             "text": "đốt",
@@ -11118,10 +11088,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "thuyền bè",
+                "text": "thuyền bè của giặc,",
                 "span": [
                   3,
-                  5
+                  7
                 ]
               }
             ]
@@ -11187,10 +11157,10 @@
             "role": "temporal",
             "mentions": [
               {
-                "text": "ngày Thái",
+                "text": "ngày Thái đẻ,",
                 "span": [
                   1,
-                  3
+                  4
                 ]
               }
             ]
@@ -11238,10 +11208,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đánh được,",
+            "text": "đánh",
             "span": [
               21,
-              23
+              22
             ]
           }
         ],
@@ -11406,10 +11376,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "Ban tên",
+            "text": "phong",
             "span": [
-              0,
-              2
+              8,
+              9
             ]
           }
         ],
@@ -11426,32 +11396,6 @@
               }
             ]
           },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Kim Ngô vệ tướng quân,",
-                "span": [
-                  10,
-                  15
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "Ban tên",
-            "span": [
-              0,
-              2
-            ]
-          }
-        ],
-        "arguments": [
           {
             "role": "theme",
             "mentions": [
@@ -11791,10 +11735,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "5 quan tiền.",
+                "text": "phép hạn chế gia nô,",
                 "span": [
-                  27,
-                  30
+                  3,
+                  8
                 ]
               }
             ]
@@ -12116,10 +12060,10 @@
         "event_type": "end-position",
         "trigger": [
           {
-            "text": "bãi làm",
+            "text": "bãi",
             "span": [
               12,
-              14
+              13
             ]
           }
         ],
@@ -12241,117 +12185,21 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
+                "text": "40 vạn quân",
                 "span": [
-                  3,
-                  11
+                  26,
+                  29
                 ]
               }
             ]
           },
           {
-            "role": "theme",
+            "role": "location",
             "mentions": [
               {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
+                "text": "cửa ải Phú Lệnh,",
                 "span": [
-                  3,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
-                "span": [
-                  3,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
-                "span": [
-                  3,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "Tham tướng hữu quân đô đốc đồng tri Phong Thành hầu Lý Bân",
-                "span": [
-                  11,
-                  24
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
-                "span": [
-                  3,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
-                "span": [
-                  3,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
-                "span": [
-                  3,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "phó tướng quân Tây Bình hầu Mộc Thạnh,",
-                "span": [
-                  3,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "Phú Lệnh,",
-                "span": [
-                  33,
+                  31,
                   35
                 ]
               }
@@ -12387,10 +12235,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đánh",
+            "text": "đánh vào",
             "span": [
               7,
-              8
+              9
             ]
           }
         ],
@@ -12411,9 +12259,21 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "cửa biển Kỳ La, châu Nhật Nam.",
+                "text": "cửa biển Kỳ La,",
                 "span": [
                   9,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "châu Nhật Nam.",
+                "span": [
+                  13,
                   16
                 ]
               }
@@ -12486,10 +12346,10 @@
         "event_type": "transfer-ownership",
         "trigger": [
           {
-            "text": "thu được:",
+            "text": "thống kê",
             "span": [
-              7,
-              9
+              2,
+              4
             ]
           }
         ],
@@ -12510,70 +12370,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "những thứ đã thu được:",
+                "text": "những thứ",
                 "span": [
                   4,
-                  9
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "48 phủ, châu, 168 huyện,",
-                "span": [
-                  9,
-                  14
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "112 con voi,",
-                "span": [
-                  16,
-                  19
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "420 con ngựa,",
-                "span": [
-                  19,
-                  22
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "35.750 con trâu bò,",
-                "span": [
-                  22,
-                  26
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "8.865 chiếc thuyền.",
-                "span": [
-                  26,
-                  29
+                  6
                 ]
               }
             ]
@@ -13061,41 +12861,17 @@
     ],
     "events": [
       {
-        "event_type": "attack",
+        "event_type": "transport",
         "trigger": [
           {
-            "text": "đánh",
+            "text": "dẫn",
             "span": [
-              33,
-              34
+              5,
+              6
             ]
           }
         ],
         "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "vua",
-                "span": [
-                  4,
-                  5
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "quân Minh",
-                "span": [
-                  34,
-                  36
-                ]
-              }
-            ]
-          },
           {
             "role": "temporal",
             "mentions": [
@@ -13116,6 +12892,54 @@
                 "span": [
                   2,
                   4
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "vua",
+                "span": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "bọn Nguyễn Suý,",
+                "span": [
+                  6,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Nguyễn cảnh Dị",
+                "span": [
+                  9,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Vân Đồn, Hải Đông và các bãi biển",
+                "span": [
+                  18,
+                  26
                 ]
               }
             ]
@@ -13141,10 +12965,10 @@
         "event_type": "transport",
         "trigger": [
           {
-            "text": "trốn chạy.",
+            "text": "đi",
             "span": [
-              5,
-              7
+              2,
+              3
             ]
           }
         ],
@@ -13157,6 +12981,18 @@
                 "span": [
                   0,
                   1
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "thuyền nhỏ",
+                "span": [
+                  3,
+                  5
                 ]
               }
             ]
@@ -13223,106 +13059,7 @@
       "Chí",
       "Linh."
     ],
-    "events": [
-      {
-        "event_type": "die",
-        "trigger": [
-          {
-            "text": "chém",
-            "span": [
-              32,
-              33
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "hơn 3.000 thủ cấp,",
-                "span": [
-                  34,
-                  38
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Thạch",
-                "span": [
-                  15,
-                  17
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Đinh Bồ,",
-                "span": [
-                  20,
-                  22
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Ngân,",
-                "span": [
-                  22,
-                  24
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Lý...",
-                "span": [
-                  24,
-                  26
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "hàng ngàn quân tư,",
-                "span": [
-                  40,
-                  44
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "khí giới,",
-                "span": [
-                  44,
-                  46
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "id": "dvsktt-s9005",
@@ -13387,13 +13124,13 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "giết",
+            "text": "vây",
             "span": [
-              30,
-              31
+              41,
+              42
             ]
           }
         ],
@@ -13414,34 +13151,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "các quan",
+                "text": "thành Nghệ An,",
                 "span": [
-                  31,
-                  33
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Mùa thu,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "tháng 7,",
-                "span": [
-                  2,
-                  4
+                  42,
+                  45
                 ]
               }
             ]
@@ -13505,10 +13218,10 @@
             "role": "goal",
             "mentions": [
               {
-                "text": "châu Ngọc Ma",
+                "text": "Nghệ An,",
                 "span": [
-                  3,
-                  6
+                  11,
+                  13
                 ]
               }
             ]
@@ -13624,10 +13337,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "bọn Phạm Xã",
+                "text": "Dương Cung",
                 "span": [
-                  42,
-                  45
+                  26,
+                  28
                 ]
               }
             ]
@@ -13732,54 +13445,6 @@
         ],
         "arguments": [
           {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Lĩnh,",
-                "span": [
-                  1,
-                  3
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Vấn,",
-                "span": [
-                  3,
-                  5
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Hào,",
-                "span": [
-                  5,
-                  7
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Triện",
-                "span": [
-                  7,
-                  9
-                ]
-              }
-            ]
-          },
-          {
             "role": "theme",
             "mentions": [
               {
@@ -13834,7 +13499,7 @@
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "vua",
@@ -13968,7 +13633,7 @@
             ]
           },
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "hơn trăm chiếc thuyền thuỷ quân,",
@@ -13983,10 +13648,72 @@
             "role": "goal",
             "mentions": [
               {
-                "text": "bến Đông Bộ Đầu sông Lô,",
+                "text": "cửa sông Hát,",
                 "span": [
-                  30,
-                  36
+                  22,
+                  25
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event_type": "transport",
+        "trigger": [
+          {
+            "text": "tiến đến",
+            "span": [
+              47,
+              49
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "bọn Trần Hãn,",
+                "span": [
+                  4,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Lê Bị",
+                "span": [
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "hơn 1 vạn quân bộ bí mật",
+                "span": [
+                  40,
+                  47
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "cầu Tây Dương.",
+                "span": [
+                  49,
+                  52
                 ]
               }
             ]
@@ -14057,18 +13784,6 @@
         ],
         "arguments": [
           {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "thư",
-                "span": [
-                  33,
-                  34
-                ]
-              }
-            ]
-          },
-          {
             "role": "agent",
             "mentions": [
               {
@@ -14088,6 +13803,18 @@
                 "span": [
                   3,
                   5
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "thư",
+                "span": [
+                  33,
+                  34
                 ]
               }
             ]
@@ -14212,10 +13939,10 @@
             "role": "goal",
             "mentions": [
               {
-                "text": "Hành quân đốc quản nhập nội đại tư mã,",
+                "text": "Hành quân đốc quản",
                 "span": [
                   7,
-                  16
+                  11
                 ]
               }
             ]
@@ -14247,16 +13974,16 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "Cho",
+            "text": "làm",
             "span": [
-              0,
-              1
+              5,
+              6
             ]
           }
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Lăng",
@@ -14335,21 +14062,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "kế sách hợp ý",
+                "text": "kế sách hợp ý vua,",
                 "span": [
                   8,
-                  12
-                ]
-              }
-            ]
-          },
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "vua,",
-                "span": [
-                  12,
                   13
                 ]
               }
@@ -14471,13 +14186,13 @@
     ],
     "events": [
       {
-        "event_type": "arrest-jail",
+        "event_type": "transfer-ownership",
         "trigger": [
           {
-            "text": "bắt được",
+            "text": "ban",
             "span": [
-              6,
-              8
+              10,
+              11
             ]
           }
         ],
@@ -14502,6 +14217,18 @@
                 "span": [
                   4,
                   6
+                ]
+              }
+            ]
+          },
+          {
+            "role": "beneficiary",
+            "mentions": [
+              {
+                "text": "quân sĩ.",
+                "span": [
+                  13,
+                  15
                 ]
               }
             ]
@@ -14568,9 +14295,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Kiềm quốc công Mộc Thạnh,",
+                "text": "Chinh Nam tướng quân thái phó Kiềm quốc công Mộc Thạnh,",
                 "span": [
-                  6,
+                  0,
                   11
                 ]
               }
@@ -14602,6 +14329,30 @@
           },
           {
             "role": "theme",
+            "mentions": [
+              {
+                "text": "5 vạn quân",
+                "span": [
+                  24,
+                  27
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "1 vạn ngựa",
+                "span": [
+                  28,
+                  31
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
             "mentions": [
               {
                 "text": "cửa Lê Hoa.",
@@ -14674,13 +14425,13 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "chém",
+            "text": "đánh,",
             "span": [
-              21,
-              22
+              10,
+              11
             ]
           }
         ],
@@ -14713,10 +14464,34 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "hơn 1 vạn thủ cấp,",
+                "text": "quân giặc",
                 "span": [
-                  22,
-                  27
+                  13,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Lãnh Câu",
+                "span": [
+                  16,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Đan Xá,",
+                "span": [
+                  19,
+                  21
                 ]
               }
             ]
@@ -14755,14 +14530,26 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đánh",
+            "text": "Đánh",
             "span": [
-              10,
-              11
+              0,
+              1
             ]
           }
         ],
         "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Đánh",
+                "span": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -14819,13 +14606,13 @@
     ],
     "events": [
       {
-        "event_type": "sentence",
+        "event_type": "arrest-jail",
         "trigger": [
           {
-            "text": "tha tội chết,",
+            "text": "giam",
             "span": [
-              27,
-              30
+              19,
+              20
             ]
           }
         ],
@@ -14834,10 +14621,22 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Vương Thông nhà Minh",
+                "text": "Vương Thông",
                 "span": [
                   4,
-                  8
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Yên Kinh,",
+                "span": [
+                  10,
+                  12
                 ]
               }
             ]
@@ -14937,7 +14736,7 @@
     ],
     "events": [
       {
-        "event_type": "transfer-money",
+        "event_type": "transfer-ownership",
         "trigger": [
           {
             "text": "nộp",
@@ -14948,30 +14747,6 @@
           }
         ],
         "arguments": [
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "đại thần",
-                "span": [
-                  10,
-                  12
-                ]
-              }
-            ]
-          },
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "trăm quan",
-                "span": [
-                  13,
-                  15
-                ]
-              }
-            ]
-          },
           {
             "role": "theme",
             "mentions": [
@@ -15195,6 +14970,18 @@
                 ]
               }
             ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "đô áp nha tri tả ban sự.",
+                "span": [
+                  24,
+                  31
+                ]
+              }
+            ]
           }
         ]
       }
@@ -15219,7 +15006,7 @@
     ],
     "events": [
       {
-        "event_type": "end-position",
+        "event_type": "die",
         "trigger": [
           {
             "text": "đuổi",
@@ -15297,10 +15084,10 @@
         "event_type": "arrest-jail",
         "trigger": [
           {
-            "text": "bắt",
+            "text": "bị chặt chân,",
             "span": [
-              28,
-              29
+              21,
+              24
             ]
           }
         ],
@@ -15313,18 +15100,6 @@
                 "span": [
                   0,
                   1
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "người",
-                "span": [
-                  26,
-                  27
                 ]
               }
             ]
@@ -15363,7 +15138,7 @@
     ],
     "events": [
       {
-        "event_type": "sentence",
+        "event_type": "pardon",
         "trigger": [
           {
             "text": "tha tội",
@@ -15435,30 +15210,6 @@
         ],
         "arguments": [
           {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Tháng 22,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "ngày mồng 8,",
-                "span": [
-                  2,
-                  5
-                ]
-              }
-            ]
-          },
-          {
             "role": "agent",
             "mentions": [
               {
@@ -15478,6 +15229,30 @@
                 "span": [
                   11,
                   14
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "Tháng 22,",
+                "span": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "ngày mồng 8,",
+                "span": [
+                  2,
+                  5
                 ]
               }
             ]
@@ -15667,7 +15442,7 @@
             ]
           },
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Nguyễn Lang",
@@ -15735,6 +15510,18 @@
                 ]
               }
             ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "sừng tê, bạc, vải.",
+                "span": [
+                  8,
+                  12
+                ]
+              }
+            ]
           }
         ]
       }
@@ -15784,18 +15571,6 @@
                 ]
               }
             ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "vua",
-                "span": [
-                  2,
-                  3
-                ]
-              }
-            ]
           }
         ]
       }
@@ -15833,9 +15608,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Đô tri tả hữu ban á hầu Lê Vận",
+                "text": "Lê Vận",
                 "span": [
-                  0,
+                  7,
                   9
                 ]
               }
@@ -16002,6 +15777,220 @@
                 "span": [
                   11,
                   47
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event_type": "start-position",
+        "trigger": [
+          {
+            "text": "làm",
+            "span": [
+              55,
+              56
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Điện tiền [40b] đô hiệu điểm Lê Ê",
+                "span": [
+                  47,
+                  55
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Thiết đột hữu quân đồng tổng quản,",
+                "span": [
+                  56,
+                  63
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event_type": "start-position",
+        "trigger": [
+          {
+            "text": "làm",
+            "span": [
+              70,
+              71
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Lê Hiệu",
+                "span": [
+                  68,
+                  70
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Khoái lộ tổng quản;",
+                "span": [
+                  71,
+                  75
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event_type": "start-position",
+        "trigger": [
+          {
+            "text": "làm",
+            "span": [
+              81,
+              82
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Lê Hổ",
+                "span": [
+                  79,
+                  81
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Nam Sách Hạ vệ tổng tri;",
+                "span": [
+                  82,
+                  88
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event_type": "start-position",
+        "trigger": [
+          {
+            "text": "làm",
+            "span": [
+              94,
+              95
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Đô chỉ huy sứ Hà Thê",
+                "span": [
+                  88,
+                  94
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Điện tiền đô kiểm điểm;",
+                "span": [
+                  95,
+                  100
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event_type": "start-position",
+        "trigger": [
+          {
+            "text": "làm",
+            "span": [
+              105,
+              106
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Phạm Nội",
+                "span": [
+                  103,
+                  105
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Đô chỉ huy;",
+                "span": [
+                  106,
+                  109
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Chỉ huy phó sứ Lê Lung",
+                "span": [
+                  109,
+                  115
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Chỉ huy sứ.",
+                "span": [
+                  116,
+                  119
                 ]
               }
             ]
@@ -16369,46 +16358,7 @@
       "bạ",
       "tịch."
     ],
-    "events": [
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              12,
-              13
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Lê Lôi",
-                "span": [
-                  10,
-                  12
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Xa kỵ đồng tổng quản kiêm đô tổng quản phủ lộ Thanh Hoá",
-                "span": [
-                  13,
-                  26
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "id": "dvsktt-s11069",
@@ -16458,37 +16408,25 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "chém",
+            "text": "đánh lại,",
             "span": [
-              18,
-              19
+              16,
+              18
             ]
           }
         ],
         "arguments": [
           {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "bọn Man Nữu",
-                "span": [
-                  25,
-                  28
-                ]
-              }
-            ]
-          },
-          {
             "role": "agent",
             "mentions": [
               {
-                "text": "Xa Tham",
+                "text": "Ai Lao",
                 "span": [
-                  14,
-                  16
+                  2,
+                  4
                 ]
               }
             ]
@@ -16497,10 +16435,22 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "bọn Man Nữu",
+                "text": "châu Mã Giang",
                 "span": [
-                  25,
-                  28
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "châu Mộc,",
+                "span": [
+                  12,
+                  14
                 ]
               }
             ]
@@ -16526,7 +16476,7 @@
     ],
     "events": [
       {
-        "event_type": "trial-hearing",
+        "event_type": "arrest-jail",
         "trigger": [
           {
             "text": "xét hỏi.",
@@ -16656,9 +16606,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Lê Khả",
+                "text": "Bình chương sự Lê Khả",
                 "span": [
-                  6,
+                  3,
                   8
                 ]
               }
@@ -17095,6 +17045,32 @@
             ]
           },
           {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "sách Thám Già,",
+                "span": [
+                  12,
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event_type": "die",
+        "trigger": [
+          {
+            "text": "giết.",
+            "span": [
+              29,
+              30
+            ]
+          }
+        ],
+        "arguments": [
+          {
             "role": "theme",
             "mentions": [
               {
@@ -17156,13 +17132,13 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "chém bêu đầu",
+            "text": "đánh bắt",
             "span": [
-              20,
-              23
+              9,
+              11
             ]
           }
         ],
@@ -17183,10 +17159,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "bọn Ôn,",
+                "text": "bọn chúng,",
                 "span": [
-                  15,
-                  17
+                  11,
+                  13
                 ]
               }
             ]
@@ -17251,18 +17227,6 @@
                 ]
               }
             ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "thiêm tri Thẩm hình viện,",
-                "span": [
-                  5,
-                  10
-                ]
-              }
-            ]
           }
         ]
       }
@@ -17289,7 +17253,7 @@
     ],
     "events": [
       {
-        "event_type": "marry",
+        "event_type": "release-parole",
         "trigger": [
           {
             "text": "thả",
@@ -17308,6 +17272,18 @@
                 "span": [
                   5,
                   9
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "ngục Thiên Lao.",
+                "span": [
+                  11,
+                  14
                 ]
               }
             ]
@@ -17421,9 +17397,9 @@
             "role": "beneficiary",
             "mentions": [
               {
-                "text": "bọn Lê Sát,",
+                "text": "Lê Sát,",
                 "span": [
-                  7,
+                  8,
                   10
                 ]
               }
@@ -17542,16 +17518,16 @@
         "event_type": "transfer-money",
         "trigger": [
           {
-            "text": "ban tiền",
+            "text": "sang dâng",
             "span": [
-              44,
-              46
+              36,
+              38
             ]
           }
         ],
         "arguments": [
           {
-            "role": "beneficiary",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Tuyên uý Mường Mộc",
@@ -17563,7 +17539,7 @@
             ]
           },
           {
-            "role": "beneficiary",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Xa La,",
@@ -17575,7 +17551,19 @@
             ]
           },
           {
-            "role": "beneficiary",
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Đạo Xa,",
+                "span": [
+                  18,
+                  20
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
             "mentions": [
               {
                 "text": "Tri châu Việt Châu là Đạo La,",
@@ -17587,12 +17575,12 @@
             ]
           },
           {
-            "role": "beneficiary",
+            "role": "agent",
             "mentions": [
               {
-                "text": "Quan sát sứ châu Ngọc Ma là Cầm Kha",
+                "text": "Cầm Kha",
                 "span": [
-                  27,
+                  34,
                   36
                 ]
               }
@@ -17652,10 +17640,23 @@
         "event_type": "meet",
         "trigger": [
           {
-            "text": "làm",
+            "text": "bỏ áo triều",
+            "span": [
+              6,
+              9
+            ]
+          }
+        ],
+        "arguments": []
+      },
+      {
+        "event_type": "elect",
+        "trigger": [
+          {
+            "text": "làm lễ tạ",
             "span": [
               9,
-              10
+              12
             ]
           }
         ],
@@ -18092,37 +18093,37 @@
     ],
     "events": [
       {
-        "event_type": "arrest-jail",
+        "event_type": "nominate",
         "trigger": [
           {
-            "text": "giam",
+            "text": "tiến cử",
             "span": [
-              18,
-              19
+              6,
+              8
             ]
           }
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
-                "text": "Như Hộc",
+                "text": "Lương Như Hộc",
                 "span": [
-                  19,
-                  21
+                  3,
+                  6
                 ]
               }
             ]
           },
           {
-            "role": "agent",
+            "role": "theme",
             "mentions": [
               {
-                "text": "Vua",
+                "text": "Trần Quý Huyên",
                 "span": [
-                  0,
-                  1
+                  8,
+                  11
                 ]
               }
             ]
@@ -18165,10 +18166,10 @@
         "event_type": "die",
         "trigger": [
           {
-            "text": "chém được",
+            "text": "chém",
             "span": [
               9,
-              11
+              10
             ]
           }
         ],
@@ -18264,7 +18265,7 @@
     ],
     "events": [
       {
-        "event_type": "attack",
+        "event_type": "transport",
         "trigger": [
           {
             "text": "tiến cống",
@@ -18397,10 +18398,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đánh giết",
+            "text": "chống",
             "span": [
-              27,
-              29
+              11,
+              12
             ]
           }
         ],
@@ -18507,10 +18508,22 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "hoành hành;",
+                "text": "Đạo Luận,",
                 "span": [
-                  12,
-                  14
+                  14,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Đạo Xa,",
+                "span": [
+                  16,
+                  18
                 ]
               }
             ]
@@ -18543,265 +18556,7 @@
       "phương",
       "đông."
     ],
-    "events": [
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "sao sa",
-            "span": [
-              10,
-              12
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
-          {
-            "text": "rơi về",
-            "span": [
-              15,
-              17
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Mùa hạ,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "tháng 5,",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "ngày mồng 6,",
-                "span": [
-                  4,
-                  7
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "giờ dậu,",
-                "span": [
-                  7,
-                  9
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "id": "dvsktt-s13829",
@@ -18929,10 +18684,34 @@
             "role": "location",
             "mentions": [
               {
-                "text": "châu Lộc Bình,",
+                "text": "Hoàng Lô,",
                 "span": [
-                  8,
-                  11
+                  22,
+                  24
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Mã Bát",
+                "span": [
+                  24,
+                  26
+                ]
+              }
+            ]
+          },
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Lộc Bình",
+                "span": [
+                  27,
+                  29
                 ]
               }
             ]
@@ -18979,34 +18758,22 @@
         "event_type": "transfer-money",
         "trigger": [
           {
-            "text": "Phát tiền nộp",
+            "text": "Phát",
             "span": [
               0,
-              3
+              1
             ]
           }
         ],
         "arguments": [
           {
-            "role": "beneficiary",
+            "role": "theme",
             "mentions": [
               {
-                "text": "đại thần",
+                "text": "tiền nộp",
                 "span": [
-                  6,
-                  8
-                ]
-              }
-            ]
-          },
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "các quan",
-                "span": [
-                  9,
-                  11
+                  1,
+                  3
                 ]
               }
             ]
@@ -19061,7 +18828,7 @@
     ],
     "events": [
       {
-        "event_type": "transport",
+        "event_type": "meet",
         "trigger": [
           {
             "text": "triệu",
@@ -19072,30 +18839,6 @@
           }
         ],
         "arguments": [
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "Tháng 5,",
-                "span": [
-                  0,
-                  2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "temporal",
-            "mentions": [
-              {
-                "text": "ngày 21,",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
-          },
           {
             "role": "agent",
             "mentions": [
@@ -19116,6 +18859,30 @@
                 "span": [
                   13,
                   15
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "Tháng 5,",
+                "span": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "ngày 21,",
+                "span": [
+                  2,
+                  4
                 ]
               }
             ]
@@ -19430,13 +19197,13 @@
             ]
           },
           {
-            "role": "theme",
+            "role": "beneficiary",
             "mentions": [
               {
-                "text": "hoạ lại một bài thơ Lương Giang dạ hứng,",
+                "text": "Lương Giang",
                 "span": [
-                  12,
-                  21
+                  17,
+                  19
                 ]
               }
             ]
@@ -19469,13 +19236,13 @@
     ],
     "events": [
       {
-        "event_type": "start-position",
+        "event_type": "transfer-ownership",
         "trigger": [
           {
-            "text": "lên ngôi,",
+            "text": "dâng",
             "span": [
-              3,
-              5
+              5,
+              6
             ]
           }
         ],
@@ -19493,7 +19260,19 @@
             ]
           },
           {
-            "role": "goal",
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "tôn hiệu",
+                "span": [
+                  6,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "role": "beneficiary",
             "mentions": [
               {
                 "text": "Nhân Tông,",
@@ -19795,6 +19574,18 @@
           }
         ],
         "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "rượu",
+                "span": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -20161,9 +19952,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Lê Quảng Độ",
+                "text": "Thiệu quốc công Lê Quảng Độ",
                 "span": [
-                  5,
+                  2,
                   8
                 ]
               }
@@ -20343,6 +20134,18 @@
         ],
         "arguments": [
           {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Duy Sản",
+                "span": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
             "role": "theme",
             "mentions": [
               {
@@ -20380,10 +20183,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đánh giặc",
+            "text": "đánh",
             "span": [
               2,
-              4
+              3
             ]
           }
         ],
@@ -20396,6 +20199,18 @@
                 "span": [
                   0,
                   2
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "giặc",
+                "span": [
+                  3,
+                  4
                 ]
               }
             ]
@@ -20492,13 +20307,13 @@
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
-                "text": "Y,",
+                "text": "Mạc Đăng Dung",
                 "span": [
-                  3,
-                  4
+                  33,
+                  36
                 ]
               }
             ]
@@ -20507,9 +20322,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Huệ,",
+                "text": "Y, lại huý là Huệ,",
                 "span": [
-                  7,
+                  3,
                   8
                 ]
               }
@@ -20662,10 +20477,10 @@
         "event_type": "die",
         "trigger": [
           {
-            "text": "tham sống",
+            "text": "tham sống sợ chết,",
             "span": [
               16,
-              18
+              20
             ]
           }
         ],
@@ -20997,24 +20812,24 @@
         ],
         "arguments": [
           {
-            "role": "beneficiary",
+            "role": "agent",
             "mentions": [
               {
-                "text": "Đỗ Nhạc,",
+                "text": "Lại bộ thượng thư Lê Sạn",
                 "span": [
-                  13,
-                  15
+                  1,
+                  7
                 ]
               }
             ]
           },
           {
-            "role": "beneficiary",
+            "role": "theme",
             "mentions": [
               {
-                "text": "Đỗ Nhạc,",
+                "text": "Đô ngự sử Đỗ Nhạc,",
                 "span": [
-                  13,
+                  10,
                   15
                 ]
               }
@@ -21204,22 +21019,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "của cải",
+                "text": "của cải của dân chúng.",
                 "span": [
                   18,
-                  20
-                ]
-              }
-            ]
-          },
-          {
-            "role": "location",
-            "mentions": [
-              {
-                "text": "Thái Nguyên, Tuyên Quang",
-                "span": [
-                  7,
-                  11
+                  23
                 ]
               }
             ]
@@ -21344,7 +21147,7 @@
             ]
           },
           {
-            "role": "goal",
+            "role": "theme",
             "mentions": [
               {
                 "text": "Đông các đại học sĩ nhập thị kinh diên,",
@@ -21354,21 +21157,7 @@
                 ]
               }
             ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "Ban phong",
-            "span": [
-              0,
-              2
-            ]
-          }
-        ],
-        "arguments": [
+          },
           {
             "role": "theme",
             "mentions": [
@@ -21548,10 +21337,10 @@
         "event_type": "transfer-money",
         "trigger": [
           {
-            "text": "ban thưởng",
+            "text": "ban",
             "span": [
               60,
-              62
+              61
             ]
           }
         ],
@@ -21584,22 +21373,10 @@
             "role": "beneficiary",
             "mentions": [
               {
-                "text": "Nguyễn Quýnh",
+                "text": "tướng sĩ các doanh,",
                 "span": [
-                  36,
-                  38
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "100 lạng bạc",
-                "span": [
-                  52,
-                  55
+                  46,
+                  50
                 ]
               }
             ]
@@ -21633,7 +21410,7 @@
     ],
     "events": [
       {
-        "event_type": "release-parole",
+        "event_type": "arrest-jail",
         "trigger": [
           {
             "text": "tha",
@@ -21644,18 +21421,6 @@
           }
         ],
         "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Đăng Dung",
-                "span": [
-                  3,
-                  5
-                ]
-              }
-            ]
-          },
           {
             "role": "theme",
             "mentions": [
@@ -21755,9 +21520,22 @@
         "event_type": "meet",
         "trigger": [
           {
-            "text": "yết kiến",
+            "text": "cùng nhau",
             "span": [
-              58,
+              55,
+              57
+            ]
+          }
+        ],
+        "arguments": []
+      },
+      {
+        "event_type": "elect",
+        "trigger": [
+          {
+            "text": "kiến",
+            "span": [
+              59,
               60
             ]
           }
@@ -21884,18 +21662,6 @@
                 ]
               }
             ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "bọn con em",
-                "span": [
-                  9,
-                  12
-                ]
-              }
-            ]
           }
         ]
       }
@@ -21928,10 +21694,10 @@
         "event_type": "meet",
         "trigger": [
           {
-            "text": "vào chầu.",
+            "text": "cho",
             "span": [
-              15,
-              17
+              12,
+              13
             ]
           }
         ],
@@ -21956,18 +21722,6 @@
                 "span": [
                   13,
                   15
-                ]
-              }
-            ]
-          },
-          {
-            "role": "location",
-            "mentions": [
-              {
-                "text": "hành dinh Bồ Đề",
-                "span": [
-                  8,
-                  12
                 ]
               }
             ]
@@ -22069,10 +21823,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "Cho",
+            "text": "đỗ",
             "span": [
-              0,
-              1
+              11,
+              12
             ]
           }
         ],
@@ -22131,10 +21885,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "Cho",
+            "text": "đỗ",
             "span": [
-              0,
-              1
+              25,
+              26
             ]
           }
         ],
@@ -22143,28 +21897,16 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Nguyễn Thuyên,",
+                "text": "bọn Đoàn Đình Chương",
                 "span": [
-                  4,
-                  6
+                  19,
+                  23
                 ]
               }
             ]
           },
           {
             "role": "theme",
-            "mentions": [
-              {
-                "text": "Nguyễn Đạo Quán",
-                "span": [
-                  6,
-                  9
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
             "mentions": [
               {
                 "text": "đệ nhị giáp tiến sĩ xuất thân;",
@@ -22181,10 +21923,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "Cho",
+            "text": "đỗ",
             "span": [
-              0,
-              1
+              38,
+              39
             ]
           }
         ],
@@ -22193,9 +21935,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Nguyễn Súc",
+                "text": "bọn Nguyễn Súc",
                 "span": [
-                  34,
+                  33,
                   36
                 ]
               }
@@ -22335,18 +22077,6 @@
                 "span": [
                   0,
                   2
-                ]
-              }
-            ]
-          },
-          {
-            "role": "location",
-            "mentions": [
-              {
-                "text": "Kinh sư,",
-                "span": [
-                  9,
-                  11
                 ]
               }
             ]
@@ -22684,9 +22414,9 @@
         "event_type": "die",
         "trigger": [
           {
-            "text": "ốm chết,",
+            "text": "chết,",
             "span": [
-              8,
+              9,
               10
             ]
           }
@@ -22700,18 +22430,6 @@
                 "span": [
                   0,
                   1
-                ]
-              }
-            ]
-          },
-          {
-            "role": "location",
-            "mentions": [
-              {
-                "text": "thôn Ngọc Huân",
-                "span": [
-                  4,
-                  7
                 ]
               }
             ]
@@ -22766,10 +22484,10 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Trịnh Viên",
+                "text": "họ Mạc",
                 "span": [
-                  2,
-                  4
+                  10,
+                  12
                 ]
               }
             ]
@@ -22818,29 +22536,43 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "natural-disaster",
         "trigger": [
           {
-            "text": "làm chết",
+            "text": "gió to,",
             "span": [
-              14,
-              16
+              4,
+              6
+            ]
+          }
+        ],
+        "arguments": []
+      },
+      {
+        "event_type": "natural-disaster",
+        "trigger": [
+          {
+            "text": "gãy cây,",
+            "span": [
+              6,
+              8
+            ]
+          }
+        ],
+        "arguments": []
+      },
+      {
+        "event_type": "natural-disaster",
+        "trigger": [
+          {
+            "text": "tốc nhà,",
+            "span": [
+              8,
+              10
             ]
           }
         ],
         "arguments": [
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "người",
-                "span": [
-                  17,
-                  18
-                ]
-              }
-            ]
-          },
           {
             "role": "temporal",
             "mentions": [
@@ -22893,13 +22625,13 @@
     ],
     "events": [
       {
-        "event_type": "sentence",
+        "event_type": "phone-write",
         "trigger": [
           {
-            "text": "phân xử.",
+            "text": "dâng",
             "span": [
-              15,
-              17
+              9,
+              10
             ]
           }
         ],
@@ -23190,10 +22922,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "cướp",
+            "text": "nổi loạn,",
             "span": [
-              13,
-              14
+              10,
+              12
             ]
           }
         ],
@@ -23218,18 +22950,6 @@
                 "span": [
                   8,
                   10
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "người Minh",
-                "span": [
-                  17,
-                  19
                 ]
               }
             ]
@@ -23266,13 +22986,13 @@
     ],
     "events": [
       {
-        "event_type": "attack",
+        "event_type": "transport",
         "trigger": [
           {
-            "text": "chống giữ.",
+            "text": "chạy về",
             "span": [
-              19,
-              21
+              3,
+              5
             ]
           }
         ],
@@ -23285,6 +23005,18 @@
                 "span": [
                   0,
                   3
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Kim Thành,",
+                "span": [
+                  5,
+                  7
                 ]
               }
             ]
@@ -23334,18 +23066,6 @@
         ],
         "arguments": [
           {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "Thọ quận công",
-                "span": [
-                  0,
-                  3
-                ]
-              }
-            ]
-          },
-          {
             "role": "agent",
             "mentions": [
               {
@@ -23353,6 +23073,18 @@
                 "span": [
                   14,
                   20
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Thọ quận công",
+                "span": [
+                  0,
+                  3
                 ]
               }
             ]
@@ -23409,37 +23141,37 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "chém",
+            "text": "xông vào đánh,",
             "span": [
-              30,
-              31
+              13,
+              16
             ]
           }
         ],
         "arguments": [
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "người",
-                "span": [
-                  31,
-                  32
-                ]
-              }
-            ]
-          },
           {
             "role": "agent",
             "mentions": [
               {
                 "text": "Vũ Lăng hầu",
                 "span": [
-                  21,
-                  24
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "thuyền Mạc Kinh Điển,",
+                "span": [
+                  17,
+                  21
                 ]
               }
             ]
@@ -23783,12 +23515,12 @@
     ],
     "events": [
       {
-        "event_type": "meet",
+        "event_type": "transport",
         "trigger": [
           {
-            "text": "lạy chào",
+            "text": "đến lạy chào",
             "span": [
-              51,
+              50,
               53
             ]
           }
@@ -23822,18 +23554,6 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "vợ con",
-                "span": [
-                  12,
-                  14
-                ]
-              }
-            ]
-          },
-          {
-            "role": "agent",
-            "mentions": [
-              {
                 "text": "Lại Thế Mỹ,",
                 "span": [
                   16,
@@ -23858,22 +23578,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "con em trai gái hơn 1000 người",
+                "text": "họ Mạc.",
                 "span": [
-                  35,
-                  42
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Kinh sư,",
-                "span": [
-                  48,
-                  50
+                  53,
+                  55
                 ]
               }
             ]
@@ -23944,10 +23652,10 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Tiên quận công",
+                "text": "Lập quận công",
                 "span": [
-                  10,
-                  13
+                  20,
+                  23
                 ]
               }
             ]
@@ -24009,12 +23717,12 @@
     ],
     "events": [
       {
-        "event_type": "execute",
+        "event_type": "die",
         "trigger": [
           {
-            "text": "tự thắt cổ.",
+            "text": "thắt cổ.",
             "span": [
-              19,
+              20,
               22
             ]
           }
@@ -24146,7 +23854,7 @@
             ]
           },
           {
-            "role": "agent",
+            "role": "theme",
             "mentions": [
               {
                 "text": "kỳ binh",
@@ -24255,122 +23963,7 @@
       "khác",
       "nhau."
     ],
-    "events": [
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              4,
-              5
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Hoàng Đình Ái",
-                "span": [
-                  1,
-                  4
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "thiếu uý,",
-                "span": [
-                  5,
-                  7
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              10,
-              11
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Trịnh Đỗ",
-                "span": [
-                  19,
-                  21
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Nam quân đô đốc phủ tả đô đốc,",
-                "span": [
-                  22,
-                  30
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              21,
-              22
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Ngô Cảnh Hựu",
-                "span": [
-                  65,
-                  68
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Bắc quân đô đốc phủ hữu đô đốc,",
-                "span": [
-                  69,
-                  77
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "id": "dvsktt-s17368",
@@ -24483,10 +24076,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "ban tước",
+            "text": "thăng",
             "span": [
-              8,
-              10
+              15,
+              16
             ]
           }
         ],
@@ -24583,14 +24176,27 @@
         "event_type": "natural-disaster",
         "trigger": [
           {
-            "text": "Nước lụt.",
+            "text": "lụt.",
             "span": [
-              0,
+              1,
               2
             ]
           }
         ],
-        "arguments": []
+        "arguments": [
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "Nước lụt.",
+                "span": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -24641,9 +24247,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Trung quân,",
+                "text": "đại dinh của Trung quân,",
                 "span": [
-                  5,
+                  2,
                   7
                 ]
               }
@@ -24657,6 +24263,18 @@
                 "span": [
                   8,
                   13
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "núi Tam Điệp",
+                "span": [
+                  18,
+                  21
                 ]
               }
             ]
@@ -24763,6 +24381,18 @@
         ],
         "arguments": [
           {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Tiết chế Trịnh Tùng",
+                "span": [
+                  0,
+                  4
+                ]
+              }
+            ]
+          },
+          {
             "role": "theme",
             "mentions": [
               {
@@ -24810,9 +24440,9 @@
         "event_type": "natural-phenomenon",
         "trigger": [
           {
-            "text": "nhiều sao băng.",
+            "text": "sao băng.",
             "span": [
-              7,
+              8,
               10
             ]
           }
@@ -25010,13 +24640,13 @@
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
-                "text": "Toàn",
+                "text": "Mạc [Mậu Hợp]",
                 "span": [
-                  6,
-                  7
+                  0,
+                  3
                 ]
               }
             ]
@@ -25079,10 +24709,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "quân",
+                "text": "trên sông.",
                 "span": [
-                  3,
-                  4
+                  6,
+                  8
                 ]
               }
             ]
@@ -25127,10 +24757,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "chiếm giữ",
+            "text": "chống đánh.",
             "span": [
-              6,
-              8
+              24,
+              26
             ]
           }
         ],
@@ -25396,26 +25026,14 @@
         "event_type": "arrest-jail",
         "trigger": [
           {
-            "text": "bắt được",
+            "text": "bắt",
             "span": [
               10,
-              12
+              11
             ]
           }
         ],
         "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "các tướng",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
-          },
           {
             "role": "theme",
             "mentions": [
@@ -25579,9 +25197,9 @@
             "role": "location",
             "mentions": [
               {
-                "text": "Miền dưới Hải Dương",
+                "text": "Hải Dương",
                 "span": [
-                  0,
+                  2,
                   4
                 ]
               }
@@ -25648,10 +25266,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "chiếm giữ",
+            "text": "cướp bóc",
             "span": [
-              21,
-              23
+              31,
+              33
             ]
           }
         ],
@@ -25672,22 +25290,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "miền trên huyện Quỳnh Lưu,",
+                "text": "cư dân.",
                 "span": [
-                  23,
-                  28
-                ]
-              }
-            ]
-          },
-          {
-            "role": "location",
-            "mentions": [
-              {
-                "text": "xứ Nghệ An,",
-                "span": [
-                  28,
-                  31
+                  33,
+                  35
                 ]
               }
             ]
@@ -25741,6 +25347,18 @@
           }
         ],
         "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Nghiêm quận công Trịnh Duy Tinh",
+                "span": [
+                  7,
+                  13
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -25835,6 +25453,30 @@
           }
         ],
         "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Mỹ quận công Bùi Văn Khuê",
+                "span": [
+                  5,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "quân cùng với viên thổ quan Yên Mô là Lương quận công Nguyễn Thể",
+                "span": [
+                  12,
+                  26
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -26151,10 +25793,10 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Phú Lương hầu",
+                "text": "Phú Lương",
                 "span": [
                   0,
-                  3
+                  2
                 ]
               }
             ]
@@ -26163,10 +25805,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "40 con em",
+                "text": "40 con em của Uy Vương,",
                 "span": [
                   7,
-                  10
+                  13
                 ]
               }
             ]
@@ -26433,7 +26075,7 @@
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Ngạn",
@@ -26471,7 +26113,7 @@
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Đình Nga",
@@ -26535,10 +26177,10 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "mẹ Mạc Mậu Hợp",
+                "text": "mẹ Mạc Mậu Hợp nguỵ",
                 "span": [
                   2,
-                  6
+                  7
                 ]
               }
             ]
@@ -26676,14 +26318,26 @@
         "event_type": "arrest-jail",
         "trigger": [
           {
-            "text": "trói lại,",
+            "text": "trói",
             "span": [
               24,
-              26
+              25
             ]
           }
         ],
         "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Nhạc quận công Bùi Sĩ Lâm",
+                "span": [
+                  17,
+                  23
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -26727,27 +26381,26 @@
         "event_type": "natural-phenomenon",
         "trigger": [
           {
-            "text": "sao Chổi",
+            "text": "sao Chổi mọc",
             "span": [
               5,
-              7
-            ]
-          }
-        ],
-        "arguments": []
-      },
-      {
-        "event_type": "elect",
-        "trigger": [
-          {
-            "text": "mọc",
-            "span": [
-              7,
               8
             ]
           }
         ],
         "arguments": [
+          {
+            "role": "location",
+            "mentions": [
+              {
+                "text": "phương tây nam,",
+                "span": [
+                  9,
+                  12
+                ]
+              }
+            ]
+          },
           {
             "role": "temporal",
             "mentions": [
@@ -26812,27 +26465,39 @@
         "event_type": "natural-phenomenon",
         "trigger": [
           {
-            "text": "mưa xuống gạo sắc đen,",
+            "text": "mưa xuống",
             "span": [
               6,
-              11
+              8
             ]
           }
         ],
-        "arguments": []
-      },
-      {
-        "event_type": "natural-phenomenon",
-        "trigger": [
+        "arguments": [
           {
-            "text": "mưa xuống rượu vị ngọt,",
-            "span": [
-              11,
-              16
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "gạo sắc đen,",
+                "span": [
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "mưa xuống rượu vị ngọt,",
+                "span": [
+                  11,
+                  16
+                ]
+              }
             ]
           }
-        ],
-        "arguments": []
+        ]
       }
     ]
   },
@@ -26945,6 +26610,18 @@
           }
         ],
         "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "quân giặc",
+                "span": [
+                  10,
+                  12
+                ]
+              }
+            ]
+          },
           {
             "role": "theme",
             "mentions": [
@@ -27102,18 +26779,6 @@
                 ]
               }
             ]
-          },
-          {
-            "role": "beneficiary",
-            "mentions": [
-              {
-                "text": "vua,",
-                "span": [
-                  6,
-                  7
-                ]
-              }
-            ]
           }
         ]
       }
@@ -27146,7 +26811,7 @@
     ],
     "events": [
       {
-        "event_type": "end-position",
+        "event_type": "die",
         "trigger": [
           {
             "text": "mất quan.",
@@ -27237,9 +26902,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Phó đô ngự sử Trần Vỹ",
+                "text": "Trần Vỹ",
                 "span": [
-                  2,
+                  6,
                   8
                 ]
               }
@@ -27275,9 +26940,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Lễ bộ hữu thị lang Đỗ Khắc Kính",
+                "text": "Đỗ Khắc Kính",
                 "span": [
-                  14,
+                  19,
                   22
                 ]
               }
@@ -27429,6 +27094,18 @@
         ],
         "arguments": [
           {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "quân,",
+                "span": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
             "role": "theme",
             "mentions": [
               {
@@ -27569,6 +27246,18 @@
         ],
         "arguments": [
           {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "nhà Minh",
+                "span": [
+                  2,
+                  4
+                ]
+              }
+            ]
+          },
+          {
             "role": "theme",
             "mentions": [
               {
@@ -27646,9 +27335,33 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Nguyễn Duy Thì",
+                "text": "Lại bộ thượng thư chưởng lục bộ sự kiêm Quốc tử giám tế tửu,",
                 "span": [
-                  27,
+                  4,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Hàn lâm viện sự,",
+                "span": [
+                  18,
+                  22
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Thái phó Tuyền quận công Nguyễn Duy Thì",
+                "span": [
+                  22,
                   30
                 ]
               }
@@ -27954,10 +27667,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "phá giặc.",
+            "text": "phá",
             "span": [
               10,
-              12
+              11
             ]
           }
         ],
@@ -27970,6 +27683,18 @@
                 "span": [
                   0,
                   3
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "giặc.",
+                "span": [
+                  11,
+                  12
                 ]
               }
             ]
@@ -28030,22 +27755,34 @@
         "event_type": "end-position",
         "trigger": [
           {
-            "text": "bãi chức tước",
+            "text": "làm",
             "span": [
-              11,
-              14
+              6,
+              7
             ]
           }
         ],
         "arguments": [
           {
-            "role": "theme",
+            "role": "agent",
             "mentions": [
               {
-                "text": "Ngô Sĩ Vinh,",
+                "text": "Lê Thì Hiến",
                 "span": [
-                  15,
-                  18
+                  3,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "hữu đô đốc",
+                "span": [
+                  7,
+                  10
                 ]
               }
             ]
@@ -28119,10 +27856,22 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Trịnh Đống",
+                "text": "Trịnh Đống,",
                 "span": [
-                  21,
-                  23
+                  3,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Trịnh Kiền",
+                "span": [
+                  26,
+                  28
                 ]
               }
             ]
@@ -28484,6 +28233,92 @@
             ]
           }
         ]
+      },
+      {
+        "event_type": "start-position",
+        "trigger": [
+          {
+            "text": "làm",
+            "span": [
+              33,
+              34
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Trương Luận Đạo,",
+                "span": [
+                  20,
+                  23
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Lê Thuần Phỉ,",
+                "span": [
+                  23,
+                  26
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Ninh Đạt,",
+                "span": [
+                  26,
+                  28
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Lê Liêu,",
+                "span": [
+                  28,
+                  30
+                ]
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "mentions": [
+              {
+                "text": "Nguyễn Cung",
+                "span": [
+                  30,
+                  32
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "giám sát ngự sử.",
+                "span": [
+                  34,
+                  38
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -28576,9 +28411,9 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "đốt cháy chổ",
+            "text": "phóng lửa đốt cháy chổ",
             "span": [
-              6,
+              4,
               9
             ]
           }
@@ -28592,6 +28427,18 @@
                 "span": [
                   2,
                   4
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "cháy chổ",
+                "span": [
+                  7,
+                  9
                 ]
               }
             ]
@@ -28651,9 +28498,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Đô đốc thiêm sự Dĩnh quận công Trịnh Lương",
+                "text": "Dĩnh quận công Trịnh Lương",
                 "span": [
-                  0,
+                  4,
                   9
                 ]
               }
@@ -28729,10 +28576,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Cao Bằng",
+                "text": "Cao Bằng trừ giặc Mạc,",
                 "span": [
                   6,
-                  8
+                  11
                 ]
               }
             ]
@@ -28759,26 +28606,14 @@
         "event_type": "end-position",
         "trigger": [
           {
-            "text": "Tước bỏ",
+            "text": "Tước bỏ quan tước",
             "span": [
               0,
-              2
+              4
             ]
           }
         ],
         "arguments": [
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "quan tước",
-                "span": [
-                  2,
-                  4
-                ]
-              }
-            ]
-          },
           {
             "role": "theme",
             "mentions": [
@@ -28923,350 +28758,7 @@
       "ngự",
       "sử."
     ],
-    "events": [
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              3,
-              4
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Bùi Đĩnh",
-                "span": [
-                  1,
-                  3
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Công bộ thượng thư,",
-                "span": [
-                  4,
-                  8
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              11,
-              12
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Đồng Tồn Trạch",
-                "span": [
-                  8,
-                  11
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Đô ngự sử,",
-                "span": [
-                  12,
-                  15
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              18,
-              19
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Nguyễn Tông Lễ",
-                "span": [
-                  15,
-                  18
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Hộ bộ tả thị lang,",
-                "span": [
-                  19,
-                  24
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              27,
-              28
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Phan kiểm Toàn",
-                "span": [
-                  24,
-                  27
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Hình bộ tả thị lang,",
-                "span": [
-                  28,
-                  33
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              36,
-              37
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Phan kiểm Toàn",
-                "span": [
-                  24,
-                  27
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Hình bộ tả thị lang,",
-                "span": [
-                  28,
-                  33
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              44,
-              45
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Phan kiểm Toàn",
-                "span": [
-                  24,
-                  27
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Hình bộ tả thị lang,",
-                "span": [
-                  28,
-                  33
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              53,
-              54
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Phan kiểm Toàn",
-                "span": [
-                  24,
-                  27
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Hình bộ tả thị lang,",
-                "span": [
-                  28,
-                  33
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              60,
-              61
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Nguyễn Mậu",
-                "span": [
-                  42,
-                  44
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "Hộ bộ hữu thị lang,",
-                "span": [
-                  45,
-                  50
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "event_type": "start-position",
-        "trigger": [
-          {
-            "text": "làm",
-            "span": [
-              3,
-              4
-            ]
-          }
-        ],
-        "arguments": [
-          {
-            "role": "agent",
-            "mentions": [
-              {
-                "text": "Nguyễn Danh Thực",
-                "span": [
-                  50,
-                  53
-                ]
-              }
-            ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "thiêm đô ngự sử.",
-                "span": [
-                  61,
-                  65
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "id": "dvsktt-s19692",
@@ -29514,18 +29006,6 @@
         ],
         "arguments": [
           {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "Đại Hành Hoàng Đế",
-                "span": [
-                  8,
-                  12
-                ]
-              }
-            ]
-          },
-          {
             "role": "temporal",
             "mentions": [
               {
@@ -29533,6 +29013,18 @@
                 "span": [
                   2,
                   8
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "Đại Hành Hoàng Đế",
+                "span": [
+                  8,
+                  12
                 ]
               }
             ]
@@ -29917,7 +29409,7 @@
         ],
         "arguments": [
           {
-            "role": "beneficiary",
+            "role": "agent",
             "mentions": [
               {
                 "text": "Trấn Trung hầu Trịnh Lâm",
@@ -30023,9 +29515,9 @@
         "event_type": "meet",
         "trigger": [
           {
-            "text": "chào,",
+            "text": "lậy chào,",
             "span": [
-              33,
+              32,
               34
             ]
           }
@@ -30173,18 +29665,6 @@
                 ]
               }
             ]
-          },
-          {
-            "role": "goal",
-            "mentions": [
-              {
-                "text": "hầu kinh diên.",
-                "span": [
-                  14,
-                  17
-                ]
-              }
-            ]
           }
         ]
       }
@@ -30279,9 +29759,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "nguỵ Khánh Vương Mạc Kính Khoan",
+                "text": "Khánh Vương Mạc Kính Khoan",
                 "span": [
-                  5,
+                  6,
                   11
                 ]
               }
@@ -30431,10 +29911,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "vua",
+                "text": "vua ấy",
                 "span": [
                   3,
-                  4
+                  5
                 ]
               }
             ]
@@ -30443,9 +29923,9 @@
             "role": "temporal",
             "mentions": [
               {
-                "text": "tháng 9,",
+                "text": "Đến tháng 9,",
                 "span": [
-                  1,
+                  0,
                   3
                 ]
               }
@@ -30471,7 +29951,7 @@
     ],
     "events": [
       {
-        "event_type": "pardon",
+        "event_type": "sentence",
         "trigger": [
           {
             "text": "Tha tội",
@@ -30514,7 +29994,7 @@
     ],
     "events": [
       {
-        "event_type": "transfer-money",
+        "event_type": "transfer-ownership",
         "trigger": [
           {
             "text": "Thưởng",
@@ -30529,9 +30009,21 @@
             "role": "beneficiary",
             "mentions": [
               {
-                "text": "hai đạo quân 1.000 lạng bạc trắng.",
+                "text": "hai đạo quân",
                 "span": [
                   2,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "role": "theme",
+            "mentions": [
+              {
+                "text": "1.000 lạng bạc trắng.",
+                "span": [
+                  5,
                   9
                 ]
               }
@@ -30583,9 +30075,9 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Thiếu bảo thượng thư bộ Hộ Phú Xuân hầu Ngô Trí Hào",
+                "text": "Ngô Trí Hào",
                 "span": [
-                  2,
+                  11,
                   14
                 ]
               }
@@ -30658,10 +30150,22 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "Đại nguyên soái thống quốc chính sư phụ Thanh Vương.",
+                "text": "Đặc",
                 "span": [
-                  19,
-                  29
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Hiệp mưu đồng đức công thần,",
+                "span": [
+                  13,
+                  19
                 ]
               }
             ]
@@ -30731,9 +30235,9 @@
             "role": "agent",
             "mentions": [
               {
-                "text": "Mậu Lương hầu Bùi Văn Tuấn",
+                "text": "Bùi Văn Tuấn",
                 "span": [
-                  5,
+                  8,
                   11
                 ]
               }
@@ -30800,10 +30304,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "cho ra làm",
+            "text": "làm",
             "span": [
-              9,
-              12
+              4,
+              5
             ]
           }
         ],
@@ -30840,8 +30344,8 @@
           {
             "text": "làm",
             "span": [
-              4,
-              5
+              11,
+              12
             ]
           }
         ],
@@ -30895,12 +30399,24 @@
             ]
           },
           {
-            "role": "location",
+            "role": "goal",
             "mentions": [
               {
-                "text": "Lạng Sơn, Tuyên Quang, An Quảng.",
+                "text": "Lạng Sơn,",
                 "span": [
                   29,
+                  31
+                ]
+              }
+            ]
+          },
+          {
+            "role": "goal",
+            "mentions": [
+              {
+                "text": "Tuyên Quang, An Quảng.",
+                "span": [
+                  31,
                   35
                 ]
               }
@@ -30950,13 +30466,13 @@
     ],
     "events": [
       {
-        "event_type": "die",
+        "event_type": "attack",
         "trigger": [
           {
-            "text": "giết",
+            "text": "đánh phá",
             "span": [
-              13,
-              14
+              7,
+              9
             ]
           }
         ],
@@ -30977,10 +30493,10 @@
             "role": "theme",
             "mentions": [
               {
-                "text": "quan châu,",
+                "text": "châu Nam Bố Chính,",
                 "span": [
-                  14,
-                  16
+                  9,
+                  13
                 ]
               }
             ]
@@ -31081,25 +30597,13 @@
             ]
           },
           {
-            "role": "theme",
+            "role": "goal",
             "mentions": [
               {
-                "text": "dân kêu tố",
+                "text": "quan",
                 "span": [
-                  20,
-                  23
-                ]
-              }
-            ]
-          },
-          {
-            "role": "theme",
-            "mentions": [
-              {
-                "text": "tri huyện Nguyễn Hàng",
-                "span": [
-                  24,
-                  28
+                  14,
+                  15
                 ]
               }
             ]
@@ -31133,10 +30637,10 @@
         "event_type": "start-position",
         "trigger": [
           {
-            "text": "gia hàm",
+            "text": "làm",
             "span": [
-              11,
-              13
+              7,
+              8
             ]
           }
         ],
@@ -31354,6 +30858,18 @@
                 ]
               }
             ]
+          },
+          {
+            "role": "temporal",
+            "mentions": [
+              {
+                "text": "ngày Canh Dần",
+                "span": [
+                  2,
+                  5
+                ]
+              }
+            ]
           }
         ]
       }
@@ -31445,10 +30961,10 @@
         "event_type": "attack",
         "trigger": [
           {
-            "text": "phá được",
+            "text": "phá",
             "span": [
               21,
-              23
+              22
             ]
           }
         ],

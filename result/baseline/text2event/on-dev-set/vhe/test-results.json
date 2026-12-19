@@ -1,31 +1,31 @@
 {
-  "checkpoint_epoch": 5,
+  "checkpoint_epoch": 9,
   "samples": 406,
   "scores": {
     "TI": {
-      "precision": 0.7638888888888888,
-      "recall": 0.6333973128598849,
-      "f1": 0.6925498426023085
+      "precision": 0.7433035714285714,
+      "recall": 0.6391554702495201,
+      "f1": 0.6873065015479876
     },
     "TC": {
-      "precision": 0.7060185185185185,
-      "recall": 0.5854126679462572,
-      "f1": 0.6400839454354669
+      "precision": 0.6941964285714286,
+      "recall": 0.5969289827255279,
+      "f1": 0.6418988648090814
     },
     "AI": {
-      "precision": 0.7451737451737451,
-      "recall": 0.5961389961389961,
-      "f1": 0.6623766623766623
+      "precision": 0.7486486486486487,
+      "recall": 0.6416988416988417,
+      "f1": 0.6910602910602911
     },
     "AC": {
-      "precision": 0.703953712632594,
-      "recall": 0.5611068408916219,
-      "f1": 0.6244653550042771
+      "precision": 0.6963963963963964,
+      "recall": 0.5941583397386626,
+      "f1": 0.6412277063459146
     },
-    "avg_f1": 0.6548689513546787
+    "avg_f1": 0.6653733409408187
   },
   "generation_max_new_tokens": 512,
-  "test_seconds": 188.7195577429993,
+  "test_seconds": 189.25462574500125,
   "test_gpu_peak": {
     "allocated_bytes": 7452418560,
     "reserved_bytes": 12660506624
@@ -33,22 +33,22 @@
   "test_generation_batch_size": 4,
   "generation": {
     "samples": 406,
-    "empty_predictions": 4,
-    "empty_rate": 0.009852216748768473,
-    "events": 444,
-    "argument_mentions": 1064,
-    "repeated_events": 12,
-    "repeated_argument_mentions": 3,
+    "empty_predictions": 3,
+    "empty_rate": 0.007389162561576354,
+    "events": 467,
+    "argument_mentions": 1148,
+    "repeated_events": 19,
+    "repeated_argument_mentions": 6,
     "budget_constrained": 0,
-    "generation_limit_without_eos": 3,
-    "invalid_predictions": 4
+    "generation_limit_without_eos": 2,
+    "invalid_predictions": 3
   },
   "diagnostics": [
     {
       "id": "dvsktt-s7",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> be-born sinh<extra_id_0> agent Đế Minh<extra_id_1><extra_id_0> theme Đế Nghi,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 23,
+      "generated": "<extra_id_0><extra_id_0> be-born sinh<extra_id_0> agent Đế Minh<extra_id_1><extra_id_0> theme Đế Nghi,<extra_id_1><extra_id_1><extra_id_0> be-born sinh<extra_id_0> agent Đế Minh<extra_id_1><extra_id_0> theme con gái Vụ Tiên,<extra_id_1><extra_id_0> theme vua<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 51,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -84,6 +84,36 @@
           "selected": [
             11,
             13
+          ]
+        },
+        {
+          "surface": "sinh",
+          "candidates": [
+            [
+              33,
+              34
+            ]
+          ],
+          "selected": [
+            33,
+            34
+          ]
+        },
+        {
+          "surface": "Đế Minh",
+          "candidates": [
+            [
+              18,
+              20
+            ],
+            [
+              11,
+              13
+            ]
+          ],
+          "selected": [
+            18,
+            20
           ]
         }
       ],
@@ -121,8 +151,8 @@
     {
       "id": "dvsktt-s157",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chết,<extra_id_0> theme Mỵ Châu<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 16,
+      "generated": "<extra_id_0><extra_id_0> die đã chết,<extra_id_0> theme Mỵ Châu<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 18,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -147,8 +177,8 @@
     {
       "id": "dvsktt-s197",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transfer-ownership Cho<extra_id_0> beneficiary Giả đồ châu báu giá nghìn vàng<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 27,
+      "generated": "<extra_id_0><extra_id_0> transfer-money Cho<extra_id_0> beneficiary Giả<extra_id_1><extra_id_0> theme đồ châu<extra_id_1><extra_id_0> theme nghìn vàng<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 28,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -160,8 +190,8 @@
     {
       "id": "dvsktt-s242",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transfer-ownership biếu<extra_id_0> agent Nhân<extra_id_1><extra_id_0> theme 50 chiếc áo bông thượng hạng,<extra_id_1><extra_id_0> theme 30 chiếc áo bông trung hạng,<extra_id_1><extra_id_0> theme 20 chiếc áo bông hạ hạng.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 70,
+      "generated": "<extra_id_0><extra_id_0> transfer-ownership biếu<extra_id_0> agent Nhân<extra_id_1><extra_id_0> beneficiary vương<extra_id_1><extra_id_0> theme 50 chiếc áo bông thượng hạng,<extra_id_1><extra_id_0> theme 30 chiếc áo bông trung hạng,<extra_id_1><extra_id_0> theme 20 chiếc áo bông hạ hạng.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 76,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -186,8 +216,8 @@
     {
       "id": "dvsktt-s257",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Trường Sa Vương<extra_id_1><extra_id_0> theme biên giới.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Lão phu<extra_id_1><extra_id_0> theme biên giới.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 22,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -225,8 +255,8 @@
     {
       "id": "dvsktt-s472",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack dấy binh đánh.<extra_id_0> agent Trưng Nữ Vương<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 22,
+      "generated": "<extra_id_0><extra_id_0> attack dấy binh đánh.<extra_id_0> agent Trưng Nữ Vương<extra_id_1><extra_id_0> agent Tô Định<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 29,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -342,28 +372,11 @@
     {
       "id": "dvsktt-s784",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack chặt<extra_id_0> agent Thạc<extra_id_1><extra_id_0> theme tay trái của Lượng,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 26,
+      "generated": "<extra_id_0><extra_id_0> attack chặt tay trái<extra_id_0> agent Thạc<extra_id_1><extra_id_0> theme Lượng,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 23,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
-        {
-          "surface": "chặt",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              23,
-              24
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        },
         {
           "surface": "Thạc",
           "candidates": [
@@ -379,6 +392,23 @@
           "selected": [
             10,
             11
+          ]
+        },
+        {
+          "surface": "Lượng,",
+          "candidates": [
+            [
+              16,
+              17
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "selected": [
+            16,
+            17
           ]
         }
       ],
@@ -499,7 +529,7 @@
     {
       "id": "dvsktt-s1094",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh giết<extra_id_0> agent Tào Trực Tĩnh<extra_id_1><extra_id_0> theme Kiến.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> die đánh giết<extra_id_0> agent Tào Trực Tĩnh<extra_id_1><extra_id_0> theme Kiến.<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 26,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -538,8 +568,8 @@
     {
       "id": "dvsktt-s1210",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position trao cho chức<extra_id_0> agent Thức<extra_id_1><extra_id_0> goal Chiết Đông quan sát sứ.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 32,
+      "generated": "<extra_id_0><extra_id_0> meet gọi<extra_id_0> agent Vua Đường<extra_id_1><extra_id_0> theme Thức<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 22,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -590,8 +620,8 @@
     {
       "id": "dvsktt-s1404",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position lên ngôi<extra_id_0> agent Hậu Hán,<extra_id_1><extra_id_0> agent Cao Tổ Lưu Tri Viễn<extra_id_1><extra_id_0> temporal Đinh Mùi,<extra_id_1><extra_id_0> temporal [947],<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 47,
+      "generated": "<extra_id_0><extra_id_0> start-position lên ngôi<extra_id_0> agent Cao Tổ Lưu Tri Viễn<extra_id_1><extra_id_0> temporal Đinh Mùi,<extra_id_1><extra_id_0> temporal [947],<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 38,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -681,8 +711,8 @@
     {
       "id": "dvsktt-s1752",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position gia phong<extra_id_0> theme vua<extra_id_1><extra_id_0> goal Kiểm hiệu thái uý.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 30,
+      "generated": "<extra_id_0><extra_id_0> nominate gia phong<extra_id_0> agent Nguỵ Tường<extra_id_1><extra_id_0> agent Lý Độ<extra_id_1><extra_id_0> theme vua<extra_id_1><extra_id_0> goal Kiểm hiệu thái uý.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 43,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -712,8 +742,8 @@
     {
       "id": "dvsktt-s1760",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme Châu Hoan,<extra_id_1><extra_id_0> theme Châu Ái,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme Châu Hoan,<extra_id_1><extra_id_0> theme Châu Ái,<extra_id_1><extra_id_1><extra_id_0> attack đuổi bắt<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme Tiến Lộc<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 52,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -725,8 +755,8 @@
     {
       "id": "dvsktt-s1806",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đi đánh<extra_id_0> agent vua<extra_id_1><extra_id_0> theme động Đại, Phát, Đan, Ba<extra_id_1><extra_id_0> location Ma Hoàng.<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 51,
+      "generated": "<extra_id_0><extra_id_0> attack đi đánh<extra_id_0> agent vua<extra_id_1><extra_id_0> theme bốn động Đại, Phát, Đan, Ba<extra_id_1><extra_id_0> location Ma Hoàng.<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 53,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -738,8 +768,8 @@
     {
       "id": "dvsktt-s1808",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack làm loạn,<extra_id_0> agent bọn Văn Dũng<extra_id_1><extra_id_0> location trấn Triều Dương<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 31,
+      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> agent Văn Dũng<extra_id_1><extra_id_0> theme người<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 20,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -777,8 +807,8 @@
     {
       "id": "dvsktt-s2250",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> natural-phenomenon dấu vết<extra_id_0> theme thần nhân<extra_id_1><extra_id_0> location chùa Vạn Tuế.<extra_id_1><extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_0> temporal ngày 6,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 45,
+      "generated": "<extra_id_0><extra_id_0> die dấu vết<extra_id_0> theme thần nhân<extra_id_1><extra_id_0> location chùa Vạn Tuế.<extra_id_1><extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_0> temporal ngày 6,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 41,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -816,8 +846,8 @@
     {
       "id": "dvsktt-s2308",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> natural-phenomenon trời mưa gạo trắng thành đống<extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_0> temporal ngày mồng 1,<extra_id_1><extra_id_0> location bậc thềm chùa Vạn Tuế.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 65,
+      "generated": "<extra_id_0><extra_id_0> natural-phenomenon trời mưa gạo trắng<extra_id_0> location chùa Vạn Tuế.<extra_id_1><extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_0> temporal ngày mồng 1,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 55,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -829,8 +859,8 @@
     {
       "id": "dvsktt-s2396",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> marry gả<extra_id_0> theme công chúa Trường Ninh<extra_id_1><extra_id_0> beneficiary châu mục châu Thượng Oai<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 49,
+      "generated": "<extra_id_0><extra_id_0> marry gả<extra_id_0> theme công chúa Trường Ninh<extra_id_1><extra_id_0> beneficiary Hà Thiện Lãm.<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 47,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -842,8 +872,8 @@
     {
       "id": "dvsktt-s2436",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Khai Hoàng Vương [Nhật Tôn]<extra_id_1><extra_id_0> goal Giám quốc.<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 39,
+      "generated": "<extra_id_0><extra_id_0> attack đi đánh<extra_id_0> agent vua<extra_id_1><extra_id_0> theme Tồn Phúc,<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Khai Hoàng Vương [Nhật Tôn]<extra_id_1><extra_id_0> goal Giám quốc.<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 64,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -873,8 +903,8 @@
     {
       "id": "dvsktt-s2565",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die nhảy xuống sông chết.<extra_id_0> theme Mỵ Ê<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> die chết.<extra_id_0> theme Mỵ Ê<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 16,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -886,7 +916,7 @@
     {
       "id": "dvsktt-s2607",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transfer-ownership dâng<extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng 3,<extra_id_1><extra_id_0> agent Chiêm Thành<extra_id_1><extra_id_0> theme voi trắng.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> transfer-ownership dâng<extra_id_0> agent Chiêm Thành<extra_id_1><extra_id_0> theme voi trắng.<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng 3,<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 40,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -912,8 +942,8 @@
     {
       "id": "dvsktt-s2706",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chém<extra_id_0> theme Bông<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 13,
+      "generated": "<extra_id_0><extra_id_0> die chém<extra_id_0> theme Bông<extra_id_1><extra_id_0> location cửa chùa.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 23,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1038,8 +1068,8 @@
     {
       "id": "dvsktt-s3065",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme bọn động trưởng Nguỵ Bàng<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 30,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme bọn động trưởng Nguỵ Bàng<extra_id_1><extra_id_0> theme vài trăm người,<extra_id_1><extra_id_1><extra_id_0> attack đánh<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme động Ma Sa,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 58,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1064,8 +1094,8 @@
     {
       "id": "dvsktt-s3147",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme bọn Mạc Hiền,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 22,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> agent Ung Châu<extra_id_1><extra_id_0> theme bọn Mạc Hiền,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 28,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1103,11 +1133,29 @@
     {
       "id": "dvsktt-s3260",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position sách lập<extra_id_0> theme con gái của Lê Xương<extra_id_1><extra_id_0> goal Lệ Thiên Hoàng hậu,<extra_id_1><extra_id_1><extra_id_0> start-position sách lập<extra_id_0> theme con gái của Sơn<extra_id_1><extra_id_0> goal Minh Bảo phu nhân.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 72,
+      "generated": "<extra_id_0><extra_id_0> marry sách lập<extra_id_0> agent Viên ngoại lang Lý Khánh Thần<extra_id_1><extra_id_0> agent vợ<extra_id_1><extra_id_0> theme con gái của Điện tiền chỉ huy sứ Lý Sơn,<extra_id_1><extra_id_1><extra_id_0> marry sách lập<extra_id_0> agent Viên ngoại lang Trần Ngọc Độ<extra_id_1><extra_id_0> theme con gái của Lê Xương<extra_id_1><extra_id_0> theme Minh Bảo phu nhân.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 104,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "vợ",
+          "candidates": [
+            [
+              31,
+              32
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "selected": [
+            31,
+            32
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -1155,8 +1203,8 @@
     {
       "id": "dvsktt-s3514",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh lấy<extra_id_0> agent Lợi<extra_id_1><extra_id_0> theme phủ Phú Lương.<extra_id_1><extra_id_0> temporal Ngày Tân Mùi,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 37,
+      "generated": "<extra_id_0><extra_id_0> attack chiếm<extra_id_0> agent Lợi<extra_id_1><extra_id_0> theme châu Tây Nông,<extra_id_1><extra_id_0> temporal Ngày Tân Mùi,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 35,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1168,8 +1216,8 @@
     {
       "id": "dvsktt-s3517",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack kéo về<extra_id_0> agent quân của Lợi<extra_id_1><extra_id_0> theme kinh sư,<extra_id_1><extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_0> temporal ngày Tân Mão,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 46,
+      "generated": "<extra_id_0><extra_id_0> attack cướp<extra_id_0> agent quân của Lợi<extra_id_1><extra_id_0> theme kinh sư,<extra_id_1><extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_0> temporal ngày Tân Mão,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 45,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1181,8 +1229,8 @@
     {
       "id": "dvsktt-s3559",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> be-born sinh,<extra_id_0> theme Đàm Hửu Lượng<extra_id_1><extra_id_0> temporal Tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 26,
+      "generated": "<extra_id_0><extra_id_0> start-position tự xưng<extra_id_0> agent Đàm Hửu Lượng<extra_id_1><extra_id_0> goal Triệu tiên sinh,<extra_id_1><extra_id_0> temporal Tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 40,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1329,8 +1377,8 @@
     {
       "id": "dvsktt-s3949",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chết<extra_id_0> theme [Lệnh Hinh<extra_id_1><extra_id_0> theme Anh Nhữ]<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> attack tiến đánh<extra_id_0> agent Thượng thư Từ Anh Nhữ<extra_id_1><extra_id_0> theme Phí Lang,<extra_id_1><extra_id_1><extra_id_0> attack giao chiến<extra_id_0> agent Thượng thư Từ Anh Nhữ<extra_id_1><extra_id_0> agent quân phủ Thanh Hoá<extra_id_1><extra_id_0> theme Phí Lang,<extra_id_1><extra_id_0> location cửa sông Lộ Bố,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 78,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1342,8 +1390,8 @@
     {
       "id": "dvsktt-s3975",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đi đánh<extra_id_0> agent Phạm Bỉnh Di<extra_id_1><extra_id_0> theme bọn Du.<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng giêng,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 43,
+      "generated": "<extra_id_0><extra_id_0> attack đi đánh<extra_id_0> agent Phạm Bỉnh Di<extra_id_1><extra_id_0> agent người châu Đằng<extra_id_1><extra_id_0> agent châu Khoái<extra_id_1><extra_id_0> theme bọn Du.<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng giêng,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 60,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1381,7 +1429,7 @@
     {
       "id": "dvsktt-s4126",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die băng<extra_id_0> theme Họ Trần,<extra_id_1><extra_id_0> theme Bồ,<extra_id_1><extra_id_0> location cung Vạn Thọ,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> die băng<extra_id_0> theme Họ Trần,<extra_id_1><extra_id_0> theme Cảnh,<extra_id_1><extra_id_0> location cung Vạn Thọ,<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 32,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -1407,8 +1455,8 @@
     {
       "id": "dvsktt-s4245",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die ra đời,<extra_id_0> theme Bà Liệt<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 17,
+      "generated": "<extra_id_0><extra_id_0> be-born ra đời,<extra_id_0> theme Bà Liệt<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 19,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1446,11 +1494,29 @@
     {
       "id": "dvsktt-s4493",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transfer-money ban tên<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme 400 quan tiền<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> transfer-money cho<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme một người con trai<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 22,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "cho",
+          "candidates": [
+            [
+              44,
+              45
+            ],
+            [
+              52,
+              53
+            ]
+          ],
+          "selected": [
+            44,
+            45
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -1472,8 +1538,8 @@
     {
       "id": "dvsktt-s4556",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack chiêu tập<extra_id_0> agent Hà Bổng<extra_id_1><extra_id_0> theme người Man<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 23,
+      "generated": "<extra_id_0><extra_id_0> attack tập kích,<extra_id_0> agent Hà Bổng<extra_id_1><extra_id_0> theme người Man<extra_id_1><extra_id_0> location trại Quy Hoá,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 34,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1511,8 +1577,8 @@
     {
       "id": "dvsktt-s4771",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> natural-phenomenon sao băng.<extra_id_0> temporal Mùa hạ,<extra_id_1><extra_id_0> temporal tháng 5,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> natural-disaster đất nứt,<extra_id_0> temporal Mùa hạ,<extra_id_1><extra_id_0> temporal tháng 5,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 30,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1563,8 +1629,8 @@
     {
       "id": "dvsktt-s4831",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> be-born sinh,<extra_id_0> theme hoàng trưởng tôn Thuyên<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 9,<extra_id_1><extra_id_0> temporal ngày 17,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 41,
+      "generated": "<extra_id_0><extra_id_0> be-born sinh,<extra_id_0> theme Thuyên<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 9,<extra_id_1><extra_id_0> temporal ngày 17,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 35,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1615,8 +1681,8 @@
     {
       "id": "dvsktt-s5017",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> pardon trị tội<extra_id_0> theme Trần Lão,<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 26,
+      "generated": "<extra_id_0><extra_id_0> pardon chuộc tội<extra_id_0> theme Trần Lão,<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 27,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1628,7 +1694,7 @@
     {
       "id": "dvsktt-s5114",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> phone-write gửi<extra_id_0> agent Ích Tắc<extra_id_1><extra_id_0> theme thư<extra_id_1><extra_id_0> goal khách buôn<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> phone-write gửi<extra_id_0> agent Ích Tắc<extra_id_1><extra_id_0> theme thư<extra_id_1><extra_id_0> goal Vân Đồn<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 30,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -1654,8 +1720,8 @@
     {
       "id": "dvsktt-s5230",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh vào<extra_id_0> agent thuỷ quân Nguyên<extra_id_1><extra_id_0> theme Vân Đồn,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 28,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent thuỷ quân Nguyên<extra_id_1><extra_id_0> theme Vân Đồn,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 25,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1667,8 +1733,8 @@
     {
       "id": "dvsktt-s5231",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Khánh Dư<extra_id_1><extra_id_0> theme thất lợi thượng hoàng<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 28,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Khánh Dư<extra_id_1><extra_id_0> theme thượng hoàng<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 22,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -1711,8 +1777,8 @@
     {
       "id": "dvsktt-s5385",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position chỉ huy<extra_id_0> agent Phạm Ngũ Lão<extra_id_1><extra_id_0> goal Hữu vệ Thánh dực quân.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 36,
+      "generated": "<extra_id_0><extra_id_0> start-position Lấy<extra_id_0> agent Phạm Ngũ Lão<extra_id_1><extra_id_0> goal Hữu vệ Thánh dực quân.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 35,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1724,8 +1790,8 @@
     {
       "id": "dvsktt-s5500",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đi đánh<extra_id_0> agent Thượng hoàng<extra_id_1><extra_id_0> theme Ai Lao,<extra_id_1><extra_id_0> temporal Tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Thượng hoàng<extra_id_1><extra_id_0> theme Ai Lao,<extra_id_1><extra_id_0> temporal Tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 28,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1802,8 +1868,8 @@
     {
       "id": "dvsktt-s5816",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> marry đẻ<extra_id_0> agent Lê thị,<extra_id_1><extra_id_0> theme con gái<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng giêng,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 40,
+      "generated": "<extra_id_0><extra_id_0> be-born đẻ<extra_id_0> theme con gái<extra_id_1><extra_id_0> agent Lê thị,<extra_id_1><extra_id_0> location phường Các Đài,<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng giêng,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 51,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1815,8 +1881,8 @@
     {
       "id": "dvsktt-s5817",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Bùi Mộc Đạc<extra_id_1><extra_id_0> goal Chi hậu bạ thư chánh chưởng<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 40,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Bùi Mộc Đạc<extra_id_1><extra_id_0> goal Chi hậu bạ thư chánh chưởng trông coi cung Thánh Từ.<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 50,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1841,8 +1907,8 @@
     {
       "id": "dvsktt-s5984",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đốt cánh<extra_id_0> agent Trí Thông<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 18,
+      "generated": "<extra_id_0><extra_id_0> attack tự đốt cánh<extra_id_0> agent Trí Thông<extra_id_1><extra_id_0> theme Nhân Tông<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 28,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -1867,8 +1933,8 @@
     {
       "id": "dvsktt-s6065",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chết,<extra_id_0> theme Hiệu Thuận Vương Chế Chí<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 28,
+      "generated": "<extra_id_0><extra_id_0> die chết,<extra_id_0> theme Hiệu Thuận Vương Chế Chí<extra_id_1><extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_0> location hành cung Gia Lâm,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 39,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2075,8 +2141,8 @@
     {
       "id": "dvsktt-s6822",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position tự xưng<extra_id_0> agent Thọ Huy<extra_id_1><extra_id_0> goal Hoàng đế,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> attack dấy binh,<extra_id_0> agent Thọ Huy<extra_id_1><extra_id_0> agent nước Nguyên<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 24,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2087,17 +2153,16 @@
     },
     {
       "id": "dvsktt-s6824",
-      "status": "invalid_prediction",
-      "generated": "<extra_id_0><extra_id_0> meet tụ họp<extra_id_0> agent người Thái Nguyên<extra_id_1><extra_id_0> agent Lạng Sơn<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal và<extra_id_1><extra_id_0> temporal và Lạng Sơn<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 50,
+      "status": "ok",
+      "generated": "<extra_id_0><extra_id_0> meet tụ họp<extra_id_0> agent người Thái Nguyên<extra_id_1><extra_id_0> agent Lạng Sơn<extra_id_1><extra_id_0> temporal Mùa xuân,tháng giêng,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 39,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
-      "argument_repeat_limit": null,
-      "reason": "Mention not in input: 'Mùa xuân,'"
+      "argument_repeat_limit": null
     },
     {
       "id": "dvsktt-s6826",
@@ -2141,8 +2206,8 @@
     {
       "id": "dvsktt-s6835",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme Canh<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 17,
+      "generated": "<extra_id_0><extra_id_0> die chết,<extra_id_0> theme Canh<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 14,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2154,8 +2219,8 @@
     {
       "id": "dvsktt-s6881",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack cướp bóc<extra_id_0> agent Tề,<extra_id_1><extra_id_0> theme các xứ Lạng Giang, Nam Sách<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 34,
+      "generated": "<extra_id_0><extra_id_0> meet tụ họp<extra_id_0> agent Hưng Đạo Đại Vương tên là Tề,<extra_id_1><extra_id_0> agent các vương hầu<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 37,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2245,50 +2310,11 @@
     {
       "id": "dvsktt-s7323",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position Phong<extra_id_0> theme Sư Hiền<extra_id_1><extra_id_0> goal Cung Chính vương,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> theme Nguyên Đán<extra_id_1><extra_id_0> goal tư đồ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> theme Nguyên Uyên<extra_id_1><extra_id_0> goal phủ quân tướng quân.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> start-position Phong<extra_id_0> theme Sư Hiền<extra_id_1><extra_id_0> goal Cung Chính vương,<extra_id_1><extra_id_1><extra_id_0> start-position Phong<extra_id_0> theme Nguyên Đán<extra_id_1><extra_id_0> goal tư đồ,<extra_id_1><extra_id_1><extra_id_0> start-position Phong<extra_id_0> theme Nguyên Uyên<extra_id_1><extra_id_0> goal phủ quân tướng quân.<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 74,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              7,
-              8
-            ],
-            [
-              13,
-              14
-            ],
-            [
-              18,
-              19
-            ]
-          ],
-          "selected": [
-            7,
-            8
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              13,
-              14
-            ],
-            [
-              18,
-              19
-            ]
-          ],
-          "selected": [
-            13,
-            14
-          ]
-        }
-      ],
+      "ambiguities": [],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -2336,8 +2362,8 @@
     {
       "id": "dvsktt-s7512",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport tiến thẳng đến<extra_id_0> agent Giặc<extra_id_1><extra_id_0> goal kinh sư.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 28,
+      "generated": "<extra_id_0><extra_id_0> transport tiến<extra_id_0> agent Giặc<extra_id_1><extra_id_0> source cửa biển Thiên Phù<extra_id_1><extra_id_0> goal kinh sư.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 35,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2349,8 +2375,8 @@
     {
       "id": "dvsktt-s7516",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chết đuối<extra_id_0> theme Duệ Tông<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 18,
+      "generated": "<extra_id_0><extra_id_0> phone-write cáo phó<extra_id_0> agent Trần Đình Thám<extra_id_1><extra_id_0> theme nước Minh,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 27,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2375,8 +2401,8 @@
     {
       "id": "dvsktt-s7587",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport đưa về<extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_0> agent thần tượng<extra_id_1><extra_id_0> source Quắc Hương,<extra_id_1><extra_id_0> goal Thái Đường,<extra_id_1><extra_id_0> goal Long Hưng,<extra_id_1><extra_id_0> goal Kiến Xương<extra_id_1><extra_id_0> goal Yên Sinh<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 61,
+      "generated": "<extra_id_0><extra_id_0> transport đưa về<extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_0> theme thần tượng<extra_id_1><extra_id_0> theme các lăng ở Quắc Hương, Thái Đường, Long Hưng, Kiến Xương<extra_id_1><extra_id_0> goal Yên Sinh<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 59,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2388,8 +2414,8 @@
     {
       "id": "dvsktt-s7600",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack ném<extra_id_0> agent [Quân giặc]<extra_id_1><extra_id_0> theme đá<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 23,
+      "generated": "<extra_id_0><extra_id_0> attack ném<extra_id_0> agent [Quân giặc]<extra_id_1><extra_id_0> theme thuyền quân ta<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 26,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2519,8 +2545,8 @@
     {
       "id": "dvsktt-s7768",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport chôn<extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_0> agent Quý Tỳ<extra_id_1><extra_id_0> theme Linh Đức Đại Vương<extra_id_1><extra_id_0> goal núi An Bài,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 41,
+      "generated": "<extra_id_0><extra_id_0> transport chôn<extra_id_0> temporal Tháng 2,<extra_id_1><extra_id_0> theme Linh Đức Đại Vương<extra_id_1><extra_id_0> goal núi An Bài,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 34,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2545,8 +2571,8 @@
     {
       "id": "dvsktt-s7867",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đi tuần<extra_id_0> agent Lê Quý Ly<extra_id_1><extra_id_0> theme quân ngũ,<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng 2,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 40,
+      "generated": "<extra_id_0><extra_id_0> meet tuần<extra_id_0> agent Lê Quý Ly<extra_id_1><extra_id_0> theme quân ngũ,<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng 2,<extra_id_1><extra_id_0> location châu Hoá,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 47,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2558,8 +2584,8 @@
     {
       "id": "dvsktt-s7870",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt.<extra_id_0> theme [Phụng Thế]<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 23,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt.<extra_id_0> agent giặc<extra_id_1><extra_id_0> theme [Phụng Thế]<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 29,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2571,7 +2597,7 @@
     {
       "id": "dvsktt-s7880",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail thắt cổ tự tử.<extra_id_0> agent Thượng hoàng<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> die tự tử.<extra_id_0> theme Mẫn Vương<extra_id_1><extra_id_0> agent Thượng hoàng<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 28,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -2610,8 +2636,8 @@
     {
       "id": "dvsktt-s8117",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die giết.<extra_id_0> theme Quý Ly<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 15,
+      "generated": "<extra_id_0><extra_id_0> die giết.<extra_id_0> theme Bọn Thái bảo Trần Hãng,<extra_id_1><extra_id_0> theme Trần Khát Chân<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 33,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2662,11 +2688,29 @@
     {
       "id": "dvsktt-s8282",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack tiến đánh<extra_id_0> agent Yên Vương Lệ<extra_id_1><extra_id_0> theme kinh sư,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 28,
+      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> agent Yên Vương Lệ<extra_id_1><extra_id_0> theme các quan Tam ty,<extra_id_1><extra_id_1><extra_id_0> attack tiến đánh<extra_id_0> agent Yên Vương Lệ<extra_id_1><extra_id_0> theme kinh sư,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 51,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "giết",
+          "candidates": [
+            [
+              14,
+              15
+            ],
+            [
+              35,
+              36
+            ]
+          ],
+          "selected": [
+            14,
+            15
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -2675,8 +2719,8 @@
     {
       "id": "dvsktt-s8306",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport vượt biển<extra_id_0> agent Người Minh<extra_id_1><extra_id_0> instrument 9 chiếc thuyền<extra_id_1><extra_id_0> goal cứu.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 33,
+      "generated": "<extra_id_0><extra_id_0> transport vượt biển<extra_id_0> agent Người Minh<extra_id_1><extra_id_0> instrument 9 chiếc thuyền<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 26,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2688,8 +2732,8 @@
     {
       "id": "dvsktt-s8310",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position bổ làm<extra_id_0> agent Hán Thương<extra_id_1><extra_id_0> goal Quảng tế tự thừa.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 34,
+      "generated": "<extra_id_0><extra_id_0> start-position bổ làm chức<extra_id_0> agent Hán Thương<extra_id_1><extra_id_0> goal Quảng tế tự thừa.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 36,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2701,8 +2745,8 @@
     {
       "id": "dvsktt-s8315",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> agent Hán Thương<extra_id_1><extra_id_0> theme bọn Nguyễn Toán<extra_id_1><extra_id_0> location Bắc.<extra_id_1><extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 45,
+      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> agent Hán Thương<extra_id_1><extra_id_0> theme thân thuộc của bọn Nguyễn Toán<extra_id_1><extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 47,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2727,7 +2771,7 @@
     {
       "id": "dvsktt-s8435",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die thua chết.<extra_id_0> theme Phạm Nguyên Khôi,<extra_id_1><extra_id_0> theme Chu Bỉnh Trung,<extra_id_1><extra_id_0> theme Trần Huyên Huyên,<extra_id_1><extra_id_0> theme Tả Thần Dực quân Trần Thái Bộc<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> attack giao chiến,<extra_id_0> agent Phạm Nguyên Khôi,<extra_id_1><extra_id_0> agent Chu Bỉnh Trung,<extra_id_1><extra_id_0> agent Trần Huyên Huyên,<extra_id_1><extra_id_0> agent Tả Thần Dực quân Trần Thái Bộc<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 60,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -2740,8 +2784,8 @@
     {
       "id": "dvsktt-s8462",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Tuyên phủ sứ Thăng Hoa Nguyễn Ngạn Quang<extra_id_1><extra_id_0> goal Đại lý chính;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Quang Tổ<extra_id_1><extra_id_0> goal Tuyên phủ sứ Thăng Hoa.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 68,
+      "generated": "<extra_id_0><extra_id_0> meet gọi<extra_id_0> agent Hán Thương<extra_id_1><extra_id_0> theme Tuyên phủ sứ Thăng Hoa Nguyễn Ngạn Quang<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Quang Tổ<extra_id_1><extra_id_0> goal Tuyên phủ sứ Thăng Hoa.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 66,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -2761,19 +2805,6 @@
             12,
             13
           ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              26,
-              27
-            ]
-          ],
-          "selected": [
-            26,
-            27
-          ]
         }
       ],
       "constraint_policy": "upstream-compatible",
@@ -2784,8 +2815,8 @@
     {
       "id": "dvsktt-s8493",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport lại đến.<extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_0> agent người Minh<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 31,
+      "generated": "<extra_id_0><extra_id_0> transport đến.<extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_0> agent người Minh<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 29,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2810,7 +2841,7 @@
     {
       "id": "dvsktt-s8597",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> agent nhà Minh<extra_id_1><extra_id_0> theme Rỗ<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> theme Rỗ<extra_id_1><extra_id_0> agent nhà Minh<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 19,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -2823,8 +2854,8 @@
     {
       "id": "dvsktt-s8600",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport rút về.<extra_id_0> agent Chiêm Thành<extra_id_1><extra_id_0> theme quân<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 23,
+      "generated": "<extra_id_0><extra_id_0> start-position làm quan<extra_id_0> agent Phụ<extra_id_1><extra_id_0> goal quan<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 20,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2867,8 +2898,8 @@
     {
       "id": "dvsktt-s8675",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport đến<extra_id_0> agent tổng binh Mộc Thanh<extra_id_1><extra_id_0> goal Bô Cô,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> transport đến<extra_id_0> agent tổng binh Mộc Thanh<extra_id_1><extra_id_0> theme 5 vạn quân<extra_id_1><extra_id_0> source Vân Nam<extra_id_1><extra_id_0> goal Bô Cô,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 43,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2893,8 +2924,8 @@
     {
       "id": "dvsktt-s8712",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh giặc.<extra_id_0> agent Hai vua<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 18,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Hai vua<extra_id_1><extra_id_0> theme giặc.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 21,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2906,8 +2937,8 @@
     {
       "id": "dvsktt-s8766",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme tên chỉ huy Nguyễn Chính<extra_id_1><extra_id_0> location Bài Lâm,<extra_id_1><extra_id_0> temporal Tháng 9,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 38,
+      "generated": "<extra_id_0><extra_id_0> die chém bêu đầu<extra_id_0> agent vua<extra_id_1><extra_id_0> agent bọn Nguyễn Suý<extra_id_1><extra_id_0> theme tên chỉ huy Nguyễn Chính<extra_id_1><extra_id_0> location Bài Lâm,<extra_id_1><extra_id_0> temporal Tháng 9,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 52,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2919,8 +2950,8 @@
     {
       "id": "dvsktt-s8821",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack chẹn lấp<extra_id_0> agent Nông Văn Lịch<extra_id_1><extra_id_0> theme người Minh,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 27,
+      "generated": "<extra_id_0><extra_id_0> attack chiếm giữ<extra_id_0> agent Nông Văn Lịch<extra_id_1><extra_id_0> theme đất<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 25,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -2945,29 +2976,11 @@
     {
       "id": "dvsktt-s9004",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack phục kích<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme quân giặc,<extra_id_1><extra_id_0> location Mường Chánh,<extra_id_1><extra_id_1><extra_id_0> transport dời<extra_id_0> agent Vua<extra_id_1><extra_id_0> goal Mường Thôi,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 50,
+      "generated": "<extra_id_0><extra_id_0> attack phục kích<extra_id_0> agent Vua<extra_id_1><extra_id_0> location Mường Chánh,<extra_id_1><extra_id_1><extra_id_0> attack phá<extra_id_0> agent Vua<extra_id_1><extra_id_0> theme quân giặc,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 41,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [
-        {
-          "surface": "dời",
-          "candidates": [
-            [
-              11,
-              12
-            ],
-            [
-              22,
-              23
-            ]
-          ],
-          "selected": [
-            11,
-            12
-          ]
-        }
-      ],
+      "ambiguities": [],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -2989,8 +3002,8 @@
     {
       "id": "dvsktt-s9154",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đi đánh<extra_id_0> agent vua Minh<extra_id_1><extra_id_0> theme giặc Hồ,<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 7,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 38,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent vua Minh<extra_id_1><extra_id_0> theme giặc Hồ,<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 7,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 37,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3002,8 +3015,8 @@
     {
       "id": "dvsktt-s9195",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack tung quân ra đánh.<extra_id_0> agent vua<extra_id_1><extra_id_0> theme Bọn Phương Chính<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 27,
+      "generated": "<extra_id_0><extra_id_0> attack đánh.<extra_id_0> agent vua<extra_id_1><extra_id_0> theme Bọn Phương Chính<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 23,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3054,8 +3067,8 @@
     {
       "id": "dvsktt-s9360",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport sang cứu viện<extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_0> agent Tổng binh Thành Sơn hầu Vương Thông<extra_id_1><extra_id_0> agent Tham tướng Mã Anh<extra_id_1><extra_id_0> agent 5 vạn quân,<extra_id_1><extra_id_0> agent 5 nghìn ngựa<extra_id_1><extra_id_0> goal các thành Đồng Đô.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 84,
+      "generated": "<extra_id_0><extra_id_0> transport sang cứu viện<extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_0> agent Vương Thông<extra_id_1><extra_id_0> agent Tham tướng Mã Anh<extra_id_1><extra_id_0> agent 5 vạn quân,<extra_id_1><extra_id_0> agent 5 nghìn ngựa<extra_id_1><extra_id_0> goal cứu viện<extra_id_1><extra_id_0> agent Tổng binh Thành Sơn hầu Vương Thông<extra_id_1><extra_id_0> agent Tham tướng Mã Anh<extra_id_1><extra_id_0> agent 5 vạn quân,<extra_id_1><extra_id_0> agent 5 nghìn ngựa<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 115,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3067,8 +3080,8 @@
     {
       "id": "dvsktt-s9503",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh nhau<extra_id_0> agent Tư không Lê Lễ,<extra_id_1><extra_id_0> agent thượng tướng quân Lê Xí<extra_id_1><extra_id_0> theme quân Minh<extra_id_1><extra_id_0> location My Động<extra_id_1><extra_id_0> temporal ngày mồng 9,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 55,
+      "generated": "<extra_id_0><extra_id_0> attack đánh nhau<extra_id_0> agent thượng tướng quân Lê Xí<extra_id_1><extra_id_0> theme quân Minh<extra_id_1><extra_id_0> location My Động<extra_id_1><extra_id_0> temporal ngày mồng 9,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 44,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3106,8 +3119,8 @@
     {
       "id": "dvsktt-s9617",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Xa Lộc<extra_id_1><extra_id_0> goal Kim ngô vệ thượng tướng quân,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Xa Khát,<extra_id_1><extra_id_0> agent Xa Bàn,<extra_id_1><extra_id_0> goal Ngọc kiểm vệ đại tướng quân,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 72,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Xa Lộc<extra_id_1><extra_id_0> goal Kim ngô vệ thượng tướng quân,<extra_id_1><extra_id_0> goal Đại Trí tự;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Xa Khát,<extra_id_1><extra_id_0> agent Xa Bàn,<extra_id_1><extra_id_0> goal Ngọc kiểm vệ đại tướng quân,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 83,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -3176,8 +3189,8 @@
     {
       "id": "dvsktt-s10430",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> execute chém<extra_id_0> theme các nô tỳ công và tư<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 25,
+      "generated": "<extra_id_0><extra_id_0> execute chém<extra_id_0> theme Đại tư đồ Lê Sát<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 20,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3215,8 +3228,8 @@
     {
       "id": "dvsktt-s10586",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport vào cống<extra_id_0> agent Thuyền buôn nước Trảo Oa<extra_id_1><extra_id_0> theme lễ vật địa phương.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 36,
+      "generated": "<extra_id_0><extra_id_0> transport vào cống<extra_id_0> agent Thuyền buôn<extra_id_1><extra_id_0> theme lễ vật địa phương.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 31,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3228,8 +3241,8 @@
     {
       "id": "dvsktt-s10589",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport sang cống<extra_id_0> agent Sứ Chiêm Thành<extra_id_1><extra_id_0> theme thư<extra_id_1><extra_id_0> theme lễ vật<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 30,
+      "generated": "<extra_id_0><extra_id_0> transfer-ownership mang<extra_id_0> agent Sứ Chiêm Thành<extra_id_1><extra_id_0> theme thư<extra_id_1><extra_id_0> theme lễ vật<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 31,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3241,8 +3254,8 @@
     {
       "id": "dvsktt-s10671",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Công Gia<extra_id_1><extra_id_0> goal Chưởng lịch:<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Dương Huyền Trung<extra_id_1><extra_id_0> goal Linh đài lang.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 52,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent quân nhân Nguyễn Công Gia<extra_id_1><extra_id_0> goal Chưởng lịch:<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Dương Huyền Trung<extra_id_1><extra_id_0> goal Linh đài lang.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 56,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -3285,8 +3298,8 @@
     {
       "id": "dvsktt-s10677",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> nominate tiến cử<extra_id_0> theme Thiếu bảo hữu<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 21,
+      "generated": "<extra_id_0><extra_id_0> nominate tiến cử<extra_id_0> agent đại thần<extra_id_1><extra_id_0> theme Thiếu bảo hữu<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 28,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3298,8 +3311,8 @@
     {
       "id": "dvsktt-s10721",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> meet nói<extra_id_0> agent Tông Trụ<extra_id_1><extra_id_0> theme Lã Hồi<extra_id_1><extra_id_0> location nhà viên nội quan<extra_id_1><extra_id_0> location Long Châu<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 40,
+      "generated": "<extra_id_0><extra_id_0> meet nói<extra_id_0> agent Tông Trụ<extra_id_1><extra_id_0> theme Lã Hồi<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 23,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -3319,23 +3332,6 @@
             20,
             21
           ]
-        },
-        {
-          "surface": "Long Châu",
-          "candidates": [
-            [
-              13,
-              15
-            ],
-            [
-              27,
-              29
-            ]
-          ],
-          "selected": [
-            13,
-            15
-          ]
         }
       ],
       "constraint_policy": "upstream-compatible",
@@ -3346,8 +3342,8 @@
     {
       "id": "dvsktt-s10841",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> end-position giáng bổ<extra_id_0> theme Nhữ Lễ<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 19,
+      "generated": "<extra_id_0><extra_id_0> end-position giáng<extra_id_0> theme Nhữ Lễ<extra_id_1><extra_id_0> goal ngự tiền vũ đệ,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 30,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -3377,8 +3373,8 @@
     {
       "id": "dvsktt-s10916",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position phong<extra_id_0> agent Binh bộ thượng thư Lý Úc,<extra_id_1><extra_id_0> agent Thông chính ty hữu thông chính Lý Hanh<extra_id_1><extra_id_0> theme vua<extra_id_1><extra_id_0> goal An Nam Quốc Vương<extra_id_1><extra_id_0> temporal Ngày 13,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 64,
+      "generated": "<extra_id_0><extra_id_0> nominate sang phong<extra_id_0> temporal Ngày 13,<extra_id_1><extra_id_0> agent nhà Minh<extra_id_1><extra_id_0> theme vua<extra_id_1><extra_id_0> goal An Nam Quốc Vương<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 36,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3390,8 +3386,8 @@
     {
       "id": "dvsktt-s10943",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Tả hình viện đại phu Đinh Lan<extra_id_1><extra_id_0> goal An phủ phó sứ lộ Bắc Giang thượng.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 46,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Đinh Lan<extra_id_1><extra_id_0> goal An phủ phó sứ lộ Bắc Giang thượng.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 37,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3403,8 +3399,8 @@
     {
       "id": "dvsktt-s11005",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Lê Thận<extra_id_1><extra_id_0> goal Tham tri Bắc đạo chư vệ quân sự;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Lãng<extra_id_1><extra_id_0> goal Tham tri Tây đạo chư vệ quân sự;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Thiên Quan vệ đồng tổng quản là Lê Luận<extra_id_1><extra_id_0> goal Nam Sách Thượng vệ đồng tổng quản;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nhữ Soạn<extra_id_1><extra_id_0> goal Chính sự viện tham nghị.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 145,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Lê Thận<extra_id_1><extra_id_0> goal Tham tri Bắc đạo chư vệ quân sự;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Lãng<extra_id_1><extra_id_0> goal Tham tri Tây đạo chư vệ quân sự;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Luận<extra_id_1><extra_id_0> goal Nam Sách Thượng vệ đồng tổng quản;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Tông Trừ<extra_id_1><extra_id_0> goal Thanh Hoá đồng tri phủ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nhữ Soạn<extra_id_1><extra_id_0> goal Chính sự viện tham nghị.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 161,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -3547,6 +3543,31 @@
             73,
             74
           ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              90,
+              91
+            ],
+            [
+              108,
+              109
+            ],
+            [
+              123,
+              124
+            ],
+            [
+              132,
+              133
+            ]
+          ],
+          "selected": [
+            90,
+            91
+          ]
         }
       ],
       "constraint_policy": "upstream-compatible",
@@ -3557,8 +3578,8 @@
     {
       "id": "dvsktt-s11039",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> end-position giáng<extra_id_0> theme bọn Lê Văn Linh,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 22,
+      "generated": "<extra_id_0><extra_id_0> end-position giáng<extra_id_0> theme Lê Văn Linh,<extra_id_1><extra_id_0> goal Bộc xạ.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 30,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3570,8 +3591,8 @@
     {
       "id": "dvsktt-s11043",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Nhập nội tư khấu Bắc đạo hành quân đô tổng quản Lê Ngân<extra_id_1><extra_id_0> goal Nhập nội đại đô đốc Quy Hoá trấn phiêu kỵ thượng tướng quân đặc<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 77,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Lê Ngân<extra_id_1><extra_id_0> goal Nhập nội đại đô đốc Quy Hoá trấn phiêu kỵ thượng tướng quân<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 49,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -3769,349 +3790,13 @@
     },
     {
       "id": "dvsktt-s11814",
-      "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Trực<extra_id_1><extra_id_0> goal Hàn lâm viện thị giảng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ phó sứ lộ Kiến Xương.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 396,
+      "status": "invalid_prediction",
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Trực<extra_id_1><extra_id_0> goal Hàn lâm viện thị giảng;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Như Đổ<extra_id_1><extra_id_0> agent An phủ phó sứ lộ Quốc Oai Hạ là Lương Như Hộc<extra_id_1><extra_id_0> goal Hàn lâm trực học sĩ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Trịnh Thiết Trường<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Thượng trung thư xá nhân Trịnh Thiết Trường<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân Hưng Hạ;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nghiêu Tư<extra_id_1><extra_id_0> goal An phủ sứ lộ Tân H",
+      "generated_tokens": 512,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            42,
-            43
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            58,
-            59
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            72,
-            73
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            87,
-            88
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            103,
-            104
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        },
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              12,
-              13
-            ],
-            [
-              42,
-              43
-            ],
-            [
-              58,
-              59
-            ],
-            [
-              72,
-              73
-            ],
-            [
-              87,
-              88
-            ],
-            [
-              103,
-              104
-            ]
-          ],
-          "selected": [
-            12,
-            13
-          ]
-        }
-      ],
+      "reason": "generation_limit_without_eos",
+      "ambiguities": [],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -4146,8 +3831,8 @@
     {
       "id": "dvsktt-s11909",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent phụ đạo Lệnh Châu Cầm Công<extra_id_1><extra_id_0> goal Trấn viễn thượng tướng quân.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 44,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Lệnh Châu Cầm Công<extra_id_1><extra_id_0> goal Trấn viễn thượng tướng quân.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 39,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4159,8 +3844,8 @@
     {
       "id": "dvsktt-s11969",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme Đường Thị,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 20,
+      "generated": "<extra_id_0><extra_id_0> pardon Ban<extra_id_0> theme lụa hồng<extra_id_1><extra_id_0> beneficiary Đường Thị,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 26,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4185,8 +3870,8 @@
     {
       "id": "dvsktt-s12084",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position tuyển vào<extra_id_0> agent Bà mẹ<extra_id_1><extra_id_0> goal Sung nghi<extra_id_1><extra_id_0> goal cung Vĩnh Ninh,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 36,
+      "generated": "<extra_id_0><extra_id_0> marry được tôn<extra_id_0> theme Bà mẹ<extra_id_1><extra_id_0> theme Trường Lạc hoàng thái hậu.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 33,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4237,8 +3922,8 @@
     {
       "id": "dvsktt-s12541",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> sentence phạt<extra_id_0> theme Công bộ hữu thị lang Trịnh Công Đán<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> fine phạt<extra_id_0> theme Trịnh Công Đán<extra_id_1><extra_id_0> content 30 quan tiền<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 27,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4250,7 +3935,7 @@
     {
       "id": "dvsktt-s12553",
       "status": "invalid_prediction",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Hộ bộ thượng thư kiêm cung sư phủ thái tử tân khách Trần Phong<extra_id_1><extra_id_0> goal Hình bộ thượng thư kiêm thái tử tân khách;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lại bộ thượng thư Phạm Văn Hiển<extra_id_1><extra_id_0> goal Trung quân phủ đô đốc đồng tri;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lễ bộ thượng thư kiêm thái thường tự khanh Lê Hoằng Dục<extra_id_1><extra_id_0> goal tây quân phủ đô đốc đồng tri;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Hình bộ thượng thư Phạm Công Nghị<extra_id_1><extra_id_0> goal Lễ bộ thượng thư;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> goal Ngự sử đài thiêm đô ngự sử;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Hình bộ thượng thư Phạm Công Nghị<extra_id_1><extra_id_0> goal Lễ bộ thượng thư;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0> agent Ngự sử đài phó đô Ngự sử<extra_id_1><extra_id_0>",
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Trần Phong<extra_id_1><extra_id_0> goal Hình bộ thượng thư kiêm thái tử tân khách;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lại bộ thượng thư Phạm Văn Hiển<extra_id_1><extra_id_0> goal Trung quân phủ đô đốc đồng tri;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lễ bộ thượng thư kiêm thái thường tự khanh Lê Hoằng Dục<extra_id_1><extra_id_0> goal tây quân phủ đô đốc đồng tri;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Công bộ thượng thư Bùi Quát<extra_id_1><extra_id_0> goal Đông quan phủ Đô đốc thiêm sự;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Cư Đạo<extra_id_1><extra_id_0> goal Thứa đức ty thứa đức đại sứ quyền Hộ bộ hữu thị lang;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_0> agent Lễ bộ thượng thư<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình My<extra_id_1><extra_id_0> goal Cung sư phủ đại học sỹ quyền Hộ bộ tả thị lan<extra_id_1><extra_id_0> agent Thái bộc tự khanh hành Thông chính ty thông chính sứ Lê Trung<extra_id_1><extra_id_0> goal Thứa đức ty thứa đức đại sứ quyền Hộ bộ hữu thị lang<extra_id_1><extra_id_1><extra_id_0> start",
       "generated_tokens": 512,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -4264,8 +3949,8 @@
     {
       "id": "dvsktt-s12708",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Thân vệ tổng tri Nguyễn Động<extra_id_1><extra_id_0> goal An Bang trấn thủ phó tổng binh<extra_id_1><extra_id_0> goal thừa tuyên sứ ty thừa tuyên sứ.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 65,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Thân vệ tổng tri Nguyễn Động<extra_id_1><extra_id_0> goal An Bang trấn thủ phó tổng binh kiêm thừa tuyên sứ ty thừa tuyên sứ.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 64,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4290,8 +3975,8 @@
     {
       "id": "dvsktt-s12784",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position phục chức.<extra_id_0> theme Nguyễn Như Đổ<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 22,
+      "generated": "<extra_id_0><extra_id_0> start-position Triệu<extra_id_0> theme Lại bộ thượng thư Nguyễn Như Đổ<extra_id_1><extra_id_0> goal phục chức.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 34,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4303,7 +3988,7 @@
     {
       "id": "dvsktt-s12789",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> trial-hearing xét hỏi,<extra_id_0> agent pháp ty<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> trial-hearing xét hỏi,<extra_id_0> agent \"Hối<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 22,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -4316,8 +4001,8 @@
     {
       "id": "dvsktt-s12945",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> sentence trị tội<extra_id_0> theme viên Chỉ huy sứ Phan Sư Kinh,<extra_id_1><extra_id_0> temporal Ngày 9,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 35,
+      "generated": "<extra_id_0><extra_id_0> sentence trị tội<extra_id_0> theme Chỉ huy sứ Phan Sư Kinh,<extra_id_1><extra_id_0> temporal Ngày 9,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 33,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4329,11 +4014,33 @@
     {
       "id": "dvsktt-s13148",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport đi tuần<extra_id_0> temporal Ngày mồng 7,<extra_id_1><extra_id_0> agent Cầm Lệ<extra_id_1><extra_id_0> goal núi lớn ở địa phương<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 39,
+      "generated": "<extra_id_0><extra_id_0> transport đến<extra_id_0> temporal Ngày mồng 7,<extra_id_1><extra_id_0> agent Cầm Lệ<extra_id_1><extra_id_0> goal chầu,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 30,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "đến",
+          "candidates": [
+            [
+              11,
+              12
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              36,
+              37
+            ]
+          ],
+          "selected": [
+            11,
+            12
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -4459,8 +4166,8 @@
     {
       "id": "dvsktt-s13834",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh bắn.<extra_id_0> agent bọn La Truyền<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 19,
+      "generated": "<extra_id_0><extra_id_0> attack đánh bắn.<extra_id_0> agent bọn La Truyền<extra_id_1><extra_id_0> agent thổ binh<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 26,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4511,29 +4218,11 @@
     {
       "id": "dvsktt-s14648",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position bổ<extra_id_0> theme Đào Cử<extra_id_1><extra_id_0> goal Hàn lâm viện thị độc Đông các học sĩ,<extra_id_1><extra_id_0> temporal Ngày 26,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> theme Dương Trực Nguyên<extra_id_1><extra_id_0> goal Đông các hiệu thư.<extra_id_1><extra_id_0> temporal Ngày 26,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> start-position bổ<extra_id_0> theme Đào Cử<extra_id_1><extra_id_0> goal Hàn lâm viện thị độc Đông các học sĩ,<extra_id_1><extra_id_0> temporal Ngày 26,<extra_id_1><extra_id_1><extra_id_0> start-position bổ<extra_id_0> theme Dương Trực Nguyên<extra_id_1><extra_id_0> goal Đông các hiệu thư.<extra_id_1><extra_id_0> temporal Ngày 26,<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 79,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [
-        {
-          "surface": "làm",
-          "candidates": [
-            [
-              5,
-              6
-            ],
-            [
-              18,
-              19
-            ]
-          ],
-          "selected": [
-            5,
-            6
-          ]
-        }
-      ],
+      "ambiguities": [],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -4607,8 +4296,8 @@
     {
       "id": "dvsktt-s14733",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> release-parole tha<extra_id_0> theme những kẻ lầm lỡ,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 25,
+      "generated": "<extra_id_0><extra_id_0> pardon tha<extra_id_0> theme những người nghèo túng,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 21,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -4651,8 +4340,8 @@
     {
       "id": "dvsktt-s15105",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transfer-ownership thu lấy<extra_id_0> agent Quách Hữu Nghiêm<extra_id_1><extra_id_0> theme hương lạ<extra_id_1><extra_id_0> beneficiary Quách Hữu Nghiêm<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 42,
+      "generated": "<extra_id_0><extra_id_0> transfer-ownership thu lấy<extra_id_0> agent Quách Hữu Nghiêm<extra_id_1><extra_id_0> theme hương lạ<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 30,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4677,8 +4366,8 @@
     {
       "id": "dvsktt-s15218",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die giết.<extra_id_0> theme Thế Nùng<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 16,
+      "generated": "<extra_id_0><extra_id_0> die giết.<extra_id_0> theme Thế Nùng<extra_id_1><extra_id_0> location Cao Bằng,<extra_id_1><extra_id_1><extra_id_0> die giết.<extra_id_0> theme bè đảng hơn 500 người,<extra_id_1><extra_id_0> theme Thế Nùng<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 49,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4716,8 +4405,8 @@
     {
       "id": "dvsktt-s15283",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> theme bọn Lễ bộ thượng thư Đàm Văn Lễ,<extra_id_1><extra_id_0> theme Ngự sử đài đô ngự sử Nguyễn Quang Bật<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_0> temporal ngày mồng 5,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 64,
+      "generated": "<extra_id_0><extra_id_0> die giết<extra_id_0> theme Đàm Văn Lễ,<extra_id_1><extra_id_0> theme Nguyễn Quang Bật<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_0> temporal ngày mồng 5,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 41,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4729,8 +4418,8 @@
     {
       "id": "dvsktt-s15303",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Triệu viên Trị huyện Phụ Dực Nguyễn Quý Nhã<extra_id_1><extra_id_0> goal Đề hình giám sát ngự sử.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 49,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Quý Nhã<extra_id_1><extra_id_0> goal Đề hình giám sát ngự sử.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 37,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4742,8 +4431,8 @@
     {
       "id": "dvsktt-s15314",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position phong<extra_id_0> agent Hành nhân ty hành nhân Hà Lộ<extra_id_1><extra_id_0> goal An Nam Quốc Vương,<extra_id_1><extra_id_0> temporal Tháng giêng nhuận,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 46,
+      "generated": "<extra_id_0><extra_id_0> phone-write mang<extra_id_0> temporal Tháng giêng nhuận,<extra_id_1><extra_id_0> agent Hành nhân ty hành nhân Hà Lộ<extra_id_1><extra_id_0> theme chiếu thư<extra_id_1><extra_id_0> goal An Nam Quốc Vương,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 51,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4838,8 +4527,8 @@
     {
       "id": "dvsktt-s15410",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> phone-write viết hịch dụ<extra_id_0> agent Lương Đắc Bằng<extra_id_1><extra_id_0> theme đại thần<extra_id_1><extra_id_0> theme các quan,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 38,
+      "generated": "<extra_id_0><extra_id_0> phone-write viết<extra_id_0> agent Lương Đắc Bằng<extra_id_1><extra_id_0> theme đại thần<extra_id_1><extra_id_0> theme các quan,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 34,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4863,13 +4552,164 @@
     },
     {
       "id": "dvsktt-s15464",
-      "status": "invalid_prediction",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Thuỵ Dương hầu Trịnh Hựu<extra_id_1><extra_id_0> goal Sơn lăng sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu C",
-      "generated_tokens": 512,
+      "status": "ok",
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Thuỵ Dương hầu Trịnh Hựu<extra_id_1><extra_id_0> goal Sơn lăng sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Diên quận công phò mã đô uý Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Diên quận công phò mã đô uý Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Diên quận công phò mã đô uý Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Diên quận công phò mã đô uý Lê Mậu Chiều<extra_id_1><extra_id_0> goal tổng hộ sứ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Đàm Thận Huy<extra_id_1><extra_id_0> goal phó.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 263,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "reason": "generation_limit_without_eos",
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              11,
+              12
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              55,
+              56
+            ]
+          ],
+          "selected": [
+            11,
+            12
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              22,
+              23
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              55,
+              56
+            ]
+          ],
+          "selected": [
+            22,
+            23
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              34,
+              35
+            ],
+            [
+              55,
+              56
+            ]
+          ],
+          "selected": [
+            34,
+            35
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              55,
+              56
+            ]
+          ],
+          "selected": [
+            55,
+            56
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              11,
+              12
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              55,
+              56
+            ]
+          ],
+          "selected": [
+            11,
+            12
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              11,
+              12
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              55,
+              56
+            ]
+          ],
+          "selected": [
+            11,
+            12
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              11,
+              12
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              55,
+              56
+            ]
+          ],
+          "selected": [
+            11,
+            12
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -4917,8 +4757,8 @@
     {
       "id": "dvsktt-s15618",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> sentence xử tội<extra_id_0> agent Hộ bộ hữu thị lang Lê Đĩnh Chi,<extra_id_1><extra_id_0> agent các quan khoa, đài<extra_id_1><extra_id_0> theme các phố xá hàng chợ,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 58,
+      "generated": "<extra_id_0><extra_id_0> trial-hearing xét<extra_id_0> agent Lê Đĩnh Chi,<extra_id_1><extra_id_0> agent các quan khoa, đài<extra_id_1><extra_id_0> theme các phố xá hàng chợ,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 47,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -4930,11 +4770,29 @@
     {
       "id": "dvsktt-s15635",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position ban phong<extra_id_0> theme Trịnh Duy Sản<extra_id_1><extra_id_0> goal Nguyên quận công,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> start-position ban<extra_id_0> theme Trịnh Duy Sản<extra_id_1><extra_id_0> goal Nguyên quận công,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 27,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "ban",
+          "candidates": [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "selected": [
+            4,
+            5
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -5039,8 +4897,8 @@
     {
       "id": "dvsktt-s15928",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme Phan Ất<extra_id_1><extra_id_0> location huyện Đông Triều,<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 43,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme Phan Ất<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 8,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 33,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5052,8 +4910,8 @@
     {
       "id": "dvsktt-s16115",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Lại bộ thượng thư Đỗ Nhạc<extra_id_1><extra_id_0> goal Ngự sử đài đô ngự sử<extra_id_1><extra_id_0> temporal Ngày 16,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 47,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Lại bộ thượng thư Đỗ Nhạc<extra_id_1><extra_id_0> goal Ngự sử đài đô ngự sử<extra_id_1><extra_id_0> goal Đông các đại học sĩ,<extra_id_1><extra_id_0> temporal Ngày 16,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 62,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5078,8 +4936,8 @@
     {
       "id": "dvsktt-s16155",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position thống lĩnh<extra_id_0> agent Mạc Đăng Dung<extra_id_1><extra_id_0> goal dinh quân thuỷ, bộ.<extra_id_1><extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 50,
+      "generated": "<extra_id_0><extra_id_0> start-position thống lĩnh<extra_id_0> agent Mạc Đăng Dung<extra_id_1><extra_id_0> goal các dinh quân thuỷ, bộ.<extra_id_1><extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 52,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5169,8 +5027,8 @@
     {
       "id": "dvsktt-s16451",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> marry bỏ vợ.<extra_id_0> agent Thuyên<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 17,
+      "generated": "<extra_id_0><extra_id_0> die giết,<extra_id_0> theme Lĩnh<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 15,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5221,8 +5079,8 @@
     {
       "id": "dvsktt-s16569",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt,<extra_id_0> theme Ý<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 18,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt,<extra_id_0> theme Ý<extra_id_1><extra_id_0> agent quân Mạc<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 25,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5325,8 +5183,8 @@
     {
       "id": "dvsktt-s17002",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bị đuổi<extra_id_0> theme Bút Xuyên hầu<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme Bút Xuyên hầu<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 21,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5338,8 +5196,8 @@
     {
       "id": "dvsktt-s17082",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bị bắt chém<extra_id_0> theme người<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 20,
+      "generated": "<extra_id_0><extra_id_0> execute chém<extra_id_0> theme người<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 13,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5364,8 +5222,8 @@
     {
       "id": "dvsktt-s17127",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh giết,<extra_id_0> agent Hoàng<extra_id_1><extra_id_0> theme quân lính<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> attack đánh giết,<extra_id_0> agent Hoàng<extra_id_1><extra_id_0> theme các thổ tướng ở Quảng Nam<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 31,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5377,8 +5235,8 @@
     {
       "id": "dvsktt-s17148",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chết<extra_id_0> theme quân giặc<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 16,
+      "generated": "<extra_id_0><extra_id_0> die chém<extra_id_0> theme quân giặc<extra_id_1><extra_id_0> location giữa sông,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 26,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5442,8 +5300,8 @@
     {
       "id": "dvsktt-s17364",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position ban tước<extra_id_0> theme Kỳ quận công Nguyễn Viết Kính<extra_id_1><extra_id_0> goal Đông quận công.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 37,
+      "generated": "<extra_id_0><extra_id_0> start-position ban<extra_id_0> theme Kỳ quận công Nguyễn Viết Kính<extra_id_1><extra_id_0> goal Đông quận công.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 34,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5455,8 +5313,8 @@
     {
       "id": "dvsktt-s17386",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh dẹp<extra_id_0> agent Phủ tiết chế<extra_id_1><extra_id_0> theme Gia Viễn,<extra_id_1><extra_id_0> theme Phụng Hoá<extra_id_1><extra_id_0> temporal Tháng 12,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 40,
+      "generated": "<extra_id_0><extra_id_0> attack đánh dẹp<extra_id_0> agent Phủ tiết chế<extra_id_1><extra_id_0> theme miền Gia Viễn, Phụng Hoá<extra_id_1><extra_id_0> temporal Tháng 12,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 39,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5507,8 +5365,8 @@
     {
       "id": "dvsktt-s17433",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Mạc Ngọc Liễn<extra_id_1><extra_id_0> theme phía tả;<extra_id_1><extra_id_1><extra_id_0> attack đánh<extra_id_0> agent Nguyễn Quyện<extra_id_1><extra_id_0> theme sông Do Lễ<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 47,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Mạc Ngọc Liễn<extra_id_1><extra_id_0> agent quân<extra_id_1><extra_id_0> location huyện Ninh Sơn<extra_id_1><extra_id_1><extra_id_0> attack đánh<extra_id_0> agent Nguyễn Quyện<extra_id_1><extra_id_0> agent quân<extra_id_1><extra_id_0> location huyện Chương Đức,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 58,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -5530,6 +5388,23 @@
           ]
         },
         {
+          "surface": "quân",
+          "candidates": [
+            [
+              11,
+              12
+            ],
+            [
+              30,
+              31
+            ]
+          ],
+          "selected": [
+            11,
+            12
+          ]
+        },
+        {
           "surface": "đánh",
           "candidates": [
             [
@@ -5541,6 +5416,23 @@
             39,
             40
           ]
+        },
+        {
+          "surface": "quân",
+          "candidates": [
+            [
+              30,
+              31
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "selected": [
+            30,
+            31
+          ]
         }
       ],
       "constraint_policy": "upstream-compatible",
@@ -5551,11 +5443,29 @@
     {
       "id": "dvsktt-s17499",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack chở<extra_id_0> agent Ngô Cảnh Hựu<extra_id_1><extra_id_0> theme lương thực,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 27,
+      "generated": "<extra_id_0><extra_id_0> transport chở<extra_id_0> agent Ngô Cảnh Hựu<extra_id_1><extra_id_0> theme quân<extra_id_1><extra_id_0> goal núi Tam Điệp<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 31,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "quân",
+          "candidates": [
+            [
+              6,
+              7
+            ],
+            [
+              25,
+              26
+            ]
+          ],
+          "selected": [
+            6,
+            7
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -5577,8 +5487,8 @@
     {
       "id": "dvsktt-s17716",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme thái hậu của họ Mạc<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 26,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> agent Quan quân<extra_id_1><extra_id_0> theme thái hậu của họ Mạc<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 32,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5590,8 +5500,8 @@
     {
       "id": "dvsktt-s17725",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh dẹp<extra_id_0> agent Trà quận công Phạm Văn Khoái,<extra_id_1><extra_id_0> agent Liêm quận công,<extra_id_1><extra_id_0> agent Vũ quận công<extra_id_1><extra_id_0> theme sông Phố Lại.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 58,
+      "generated": "<extra_id_0><extra_id_0> attack đánh dẹp<extra_id_0> agent Trà quận công Phạm Văn Khoái,<extra_id_1><extra_id_0> agent Liêm quận công,<extra_id_1><extra_id_0> agent Vũ quận công<extra_id_1><extra_id_0> agent 3000 bộ binh,<extra_id_1><extra_id_0> agent 2 con voi<extra_id_1><extra_id_0> theme sông Phố Lại.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 73,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5616,8 +5526,8 @@
     {
       "id": "dvsktt-s17797",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transfer-ownership dâng<extra_id_0> temporal Ngày 25,<extra_id_1><extra_id_0> agent Hoà Thắng hầu Vũ Đức Cung<extra_id_1><extra_id_0> theme 10 mâm vàng bạc châu báu,<extra_id_1><extra_id_0> theme một pho tượng bằng bạc<extra_id_1><extra_id_0> theme 2 bình hoa bạc,<extra_id_1><extra_id_0> theme 1 lư hương bạc,<extra_id_1><extra_id_0> theme 1 đôi hạc bằng bạc,<extra_id_1><extra_id_0> theme 30 con ngựa tốt,<extra_id_1><extra_id_0> theme 30 con ngựa tốt,<extra_id_1><extra_id_0> theme 30 con ngựa tốt,<extra_id_1><extra_id_0> theme 30 con ngựa tốt,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 147,
+      "generated": "<extra_id_0><extra_id_0> transfer-ownership dâng<extra_id_0> temporal Ngày 25,<extra_id_1><extra_id_0> agent Hoà Thắng hầu Vũ Đức Cung<extra_id_1><extra_id_0> theme 10 mâm vàng bạc châu báu,<extra_id_1><extra_id_0> theme 1 đôi hạc bằng bạc,<extra_id_1><extra_id_0> theme 1 đôi hạc bằng bạc,<extra_id_1><extra_id_0> theme 30 con ngựa tốt,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 88,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5629,8 +5539,8 @@
     {
       "id": "dvsktt-s17817",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh giết<extra_id_0> agent Trẫm<extra_id_1><extra_id_0> theme đảng Mạc.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> attack đánh giết<extra_id_0> agent Trẫm<extra_id_1><extra_id_0> agent đại binh,<extra_id_1><extra_id_0> theme đảng Mạc.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 32,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5642,8 +5552,8 @@
     {
       "id": "dvsktt-s17828",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position gia phong<extra_id_0> theme Hoàng Đình Ái<extra_id_1><extra_id_0> goal hữu tướng thái uý Vinh quốc công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Trịnh Đỗ<extra_id_1><extra_id_0> goal thái phó;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Lê Bách<extra_id_1><extra_id_0> goal thiếu uý Bản quận công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Ngô Cảnh Hựu,<extra_id_1><extra_id_0> theme Trịnh Văn Hải<extra_id_1><extra_id_0> goal thiếu bảo;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Lại bộ thượng thư Nguyễn Mậu Tuyên<extra_id_1><extra_id_0> goal thiếu phó Quỳnh quận công.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 170,
+      "generated": "<extra_id_0><extra_id_0> start-position gia phong<extra_id_0> theme Hoàng Đình Ái<extra_id_1><extra_id_0> goal hữu tướng thái uý Vinh quốc công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Nguyễn Hữu Liêu<extra_id_1><extra_id_0> goal thái uý Dương quốc công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Trịnh Đỗ<extra_id_1><extra_id_0> goal thái phó;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Trịnh Đồng,<extra_id_1><extra_id_0> theme Trịnh Ninh<extra_id_1><extra_id_0> goal thái bảo;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Lê Bách<extra_id_1><extra_id_0> goal thiếu uý Bản quận công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Lê Bách<extra_id_1><extra_id_0> goal thiếu uý Bản quận công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Hà Thọ Lộc<extra_id_1><extra_id_0> goal thiếu uý;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Lê Bách<extra_id_1><extra_id_0> goal thiếu uý Bản quận công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Lê Bách<extra_id_1><extra_id_0> goal thiếu uý Bản quận công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Lê Bách<extra_id_1><extra_id_0> goal thiếu uý Bản quận công;<extra_id_1><extra_id_1><extra_id_0> start-position gia phong<extra_id_0> theme Nguyễn Mậu Tuyên<extra_id_1><extra_id_0> goal thiếu phó Quỳnh quận công.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 338,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5655,8 +5565,8 @@
     {
       "id": "dvsktt-s17894",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack cướp<extra_id_0> agent Mạc Kính Cung<extra_id_1><extra_id_0> agent đảng nguỵ<extra_id_1><extra_id_0> theme các châu ở Lạng Sơn.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 41,
+      "generated": "<extra_id_0><extra_id_0> transport trốn<extra_id_0> agent Mạc Kính Cung<extra_id_1><extra_id_0> agent đảng nguỵ<extra_id_1><extra_id_0> goal Long Châu của nhà Minh,<extra_id_1><extra_id_1><extra_id_0> attack cướp<extra_id_0> agent người Long Châu<extra_id_1><extra_id_0> theme các châu ở Lạng Sơn.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 66,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5707,8 +5617,8 @@
     {
       "id": "dvsktt-s17999",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme Kính Chương<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 19,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme Kính Chương<extra_id_1><extra_id_0> agent quan quân<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 25,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5720,8 +5630,8 @@
     {
       "id": "dvsktt-s18024",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> natural-phenomenon nước sông Lô tự dâng tràn<extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 7,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 37,
+      "generated": "<extra_id_0><extra_id_0> natural-phenomenon nước sông Lô<extra_id_1><extra_id_0> natural-phenomenon nước sông Lô<extra_id_1><extra_id_0> elect dâng<extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 7,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 50,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5759,8 +5669,8 @@
     {
       "id": "dvsktt-s18076",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chết khô.<extra_id_0> theme lúa đậu<extra_id_1><extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 24,
+      "generated": "<extra_id_0><extra_id_0> natural-disaster hạn,<extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 17,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5785,8 +5695,8 @@
     {
       "id": "dvsktt-s18130",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack phá<extra_id_0> agent tướng sĩ bản dinh<extra_id_1><extra_id_0> theme Thuỷ quận công nguỵ,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 33,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> agent Nguyễn Hoàng<extra_id_1><extra_id_0> theme Thuỷ quận công nguỵ,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 32,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5798,8 +5708,8 @@
     {
       "id": "dvsktt-s18203",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Hộ bộ thượng thư Thông quận công Đỗ Uông<extra_id_1><extra_id_0> goal thiếu bảo.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 38,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Đỗ Uông<extra_id_1><extra_id_0> goal thiếu bảo.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 25,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5811,8 +5721,8 @@
     {
       "id": "dvsktt-s18208",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> sentence luận tội,<extra_id_0> agent Triều<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 18,
+      "generated": "<extra_id_0><extra_id_0> trial-hearing luận tội,<extra_id_0> agent Triều<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 20,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5837,7 +5747,7 @@
     {
       "id": "dvsktt-s18367",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position lập<extra_id_0> agent quận Nam<extra_id_1><extra_id_0> goal doanh trại thuỷ bộ,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> transport chạy đến<extra_id_0> agent Mạc Kính Cung<extra_id_1><extra_id_0> goal huyện Kim Thành,<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 29,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -5928,8 +5838,8 @@
     {
       "id": "dvsktt-s18600",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack phá vào<extra_id_0> agent Trịnh Xuân<extra_id_1><extra_id_0> theme voi ngựa,<extra_id_1><extra_id_0> theme vàng bạc,<extra_id_1><extra_id_0> theme của cải,<extra_id_1><extra_id_0> temporal Ngày 18,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 48,
+      "generated": "<extra_id_0><extra_id_0> attack dàn bày<extra_id_0> agent Trịnh Xuân<extra_id_1><extra_id_0> theme quân lính,<extra_id_1><extra_id_0> theme voi ngựa,<extra_id_1><extra_id_0> theme vàng bạc,<extra_id_1><extra_id_0> theme của cải,<extra_id_1><extra_id_0> temporal Ngày 18,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 57,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -5937,17 +5847,17 @@
           "surface": "voi ngựa,",
           "candidates": [
             [
-              36,
-              38
-            ],
-            [
               8,
               10
+            ],
+            [
+              36,
+              38
             ]
           ],
           "selected": [
-            36,
-            38
+            8,
+            10
           ]
         }
       ],
@@ -5972,8 +5882,8 @@
     {
       "id": "dvsktt-s18682",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> die chết.<extra_id_0> theme Lại bộ thượng thư kiểm chưởng lục bộ sự,<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng giêng,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 50,
+      "generated": "<extra_id_0><extra_id_0> die chết.<extra_id_0> theme Lại bộ thượng thư kiểm chưởng lục bộ sự,<extra_id_1><extra_id_0> theme kiêm Ngự sử đài đô ngự sử, thái phó,<extra_id_1><extra_id_0> theme Lễ quận công Nguyễn Văn Giai<extra_id_1><extra_id_0> temporal Mùa xuân,<extra_id_1><extra_id_0> temporal tháng giêng,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 90,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -5985,7 +5895,7 @@
     {
       "id": "dvsktt-s18697",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> nominate tiến phong<extra_id_0> theme Nguyên soái thống quốc chính Thanh Đô Vương<extra_id_1><extra_id_0> theme Đại nguyên soái thống quốc chính sư phụ Thanh Vương.<extra_id_1><extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> nominate tiến phong<extra_id_0> temporal Mùa đông,<extra_id_1><extra_id_0> temporal tháng 10,<extra_id_1><extra_id_0> theme Nguyên soái thống quốc chính Thanh Đô Vương<extra_id_1><extra_id_0> theme Đại nguyên soái thống quốc chính sư phụ Thanh Vương.<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 72,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -6024,8 +5934,8 @@
     {
       "id": "dvsktt-s19035",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport chạy đến<extra_id_0> agent Trịnh Trượng<extra_id_1><extra_id_0> agent các tướng<extra_id_1><extra_id_0> goal đất An Trường,<extra_id_1><extra_id_0> goal huyện Chân Phúc<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 44,
+      "generated": "<extra_id_0><extra_id_0> transport chạy đến<extra_id_0> agent Trịnh Trượng<extra_id_1><extra_id_0> agent các tướng<extra_id_1><extra_id_0> goal đất An Trường, huyện Chân Phúc<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 41,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6037,8 +5947,8 @@
     {
       "id": "dvsktt-s19152",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh bắt<extra_id_0> agent Phạm Thạnh,<extra_id_1><extra_id_0> agent Đàm Cảnh Khải<extra_id_1><extra_id_0> theme quân<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 34,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Phạm Thạnh,<extra_id_1><extra_id_0> agent Đàm Cảnh Khải<extra_id_1><extra_id_0> agent quân<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 31,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6050,8 +5960,8 @@
     {
       "id": "dvsktt-s19157",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position Cho<extra_id_0> theme Lê Văn Hy<extra_id_1><extra_id_0> goal Hải quận công.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 27,
+      "generated": "<extra_id_0><extra_id_0> start-position tước<extra_id_0> agent Lê Văn Hy<extra_id_1><extra_id_0> goal Hải quận công.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 29,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6063,8 +5973,8 @@
     {
       "id": "dvsktt-s19196",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> phone-write dâng sớ<extra_id_0> agent Tham tụng Dương Trí Trạch,<extra_id_1><extra_id_0> agent Phạm Công Trứ<extra_id_1><extra_id_0> theme sớ<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 43,
+      "generated": "<extra_id_0><extra_id_0> phone-write dâng<extra_id_0> agent Dương Trí Trạch,<extra_id_1><extra_id_0> agent Phạm Công Trứ<extra_id_1><extra_id_0> theme sớ<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 36,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6089,8 +5999,8 @@
     {
       "id": "dvsktt-s19459",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Nhuận<extra_id_1><extra_id_0> goal Hình bộ tả thị lang,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Quốc Khôi<extra_id_1><extra_id_0> goal Hình bộ Hữu thị lang,<extra_id_1><extra_id_1><extra_id_0> start-position là<extra_id_0> agent Hoàng Vinh<extra_id_1><extra_id_0> goal Đại lý tự khanh.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 86,
+      "generated": "<extra_id_0><extra_id_0> start-position là<extra_id_0> agent Nguyễn Nhuận<extra_id_1><extra_id_0> goal Hình bộ tả thị lang,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Quốc Khôi<extra_id_1><extra_id_0> goal Hình bộ Hữu thị lang,<extra_id_1><extra_id_1><extra_id_0> start-position là<extra_id_0> agent Hoàng Vinh<extra_id_1><extra_id_0> goal Đại lý tự khanh.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 85,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -6109,6 +6019,19 @@
           "selected": [
             3,
             4
+          ]
+        },
+        {
+          "surface": "là",
+          "candidates": [
+            [
+              20,
+              21
+            ]
+          ],
+          "selected": [
+            20,
+            21
           ]
         }
       ],
@@ -6132,13 +6055,454 @@
     },
     {
       "id": "dvsktt-s19523",
-      "status": "invalid_prediction",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Đặng Công Chất<extra_id_1><extra_id_0> goal Công bộ hữu thị lang,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Vĩnh<extra_id_1><extra_id_0> goal tham chính xứ Nghệ An,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lại Đăng Tiến,<extra_id_1><extra_id_0> agent Lê Trí Bình,<extra_id_1><extra_id_0> agent Mai Trọng Hoà,<extra_id_1><extra_id_0> agent Phi Đăng Nhiệm<extra_id_1><extra_id_0> goal Hàn lâm viện hiệu thảo;<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Phụng Thiên phủ doãn,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Phụng Thiên phủ doãn,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0>",
-      "generated_tokens": 512,
+      "status": "ok",
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Đặng Công Chất<extra_id_1><extra_id_0> goal Công bộ hữu thị lang,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lê Đức Vọng<extra_id_1><extra_id_0> goal thừa chính sứ xứ Hải Dương,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Vỹ<extra_id_1><extra_id_0> goal thừa chính sứ xứ Yên Quảng,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Phạm Duy Chất<extra_id_1><extra_id_0> goal Đông các đại học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Vĩnh<extra_id_1><extra_id_0> goal tham chính xứ Nghệ An,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Phạm Lập Lễ<extra_id_1><extra_id_0> goal tham chính xứ Sơn Tây,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Bùi Định Viên<extra_id_1><extra_id_0> goal Đông các học sĩ,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Đình Chính<extra_id_1><extra_id_0> goal Thái đường tự khanh,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Nguyễn Công Bích<extra_id_1><extra_id_0> goal Thái đường tự khanh,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 279,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
-      "reason": "generation_limit_without_eos",
-      "ambiguities": [],
+      "ambiguities": [
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              9,
+              10
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              37,
+              38
+            ],
+            [
+              45,
+              46
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              63,
+              64
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            9,
+            10
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              18,
+              19
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              37,
+              38
+            ],
+            [
+              45,
+              46
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              63,
+              64
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            18,
+            19
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              27,
+              28
+            ],
+            [
+              37,
+              38
+            ],
+            [
+              45,
+              46
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              63,
+              64
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            27,
+            28
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              37,
+              38
+            ],
+            [
+              45,
+              46
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              63,
+              64
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            37,
+            38
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              45,
+              46
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              63,
+              64
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            45,
+            46
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              54,
+              55
+            ],
+            [
+              63,
+              64
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            54,
+            55
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              63,
+              64
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            63,
+            64
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              71,
+              72
+            ],
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            71,
+            72
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              79,
+              80
+            ],
+            [
+              99,
+              100
+            ],
+            [
+              110,
+              111
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              153,
+              154
+            ],
+            [
+              163,
+              164
+            ]
+          ],
+          "selected": [
+            79,
+            80
+          ]
+        }
+      ],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
@@ -6147,8 +6511,8 @@
     {
       "id": "dvsktt-s19611",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> natural-disaster vỡ đê,<extra_id_0> location xứ Thanh Hoa<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 28,
+      "generated": "<extra_id_0><extra_id_0> natural-disaster nước lũ<extra_id_0> location xứ Thanh Hoa<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 27,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6160,8 +6524,8 @@
     {
       "id": "dvsktt-s19615",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent thự vệ sự Lũng quận công Phạm Viện<extra_id_1><extra_id_0> goal đô đốc thiêm sự<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 44,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Phạm Viện<extra_id_1><extra_id_0> goal đô đốc thiêm sự<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 30,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6173,8 +6537,8 @@
     {
       "id": "dvsktt-s19650",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Đô đốc Lộc quận công Đinh Văn Tả<extra_id_1><extra_id_0> goal tả đô đốc,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Binh bộ tả thị lang Diên Lộc bá Dương Hạo<extra_id_1><extra_id_0> goal Lại bộ tả thị lang,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Mai Thế Khang<extra_id_1><extra_id_0> goal tham đốc Hoằng quận công,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Đề đốc Phương Nham hầu Đào Quang Quảng,<extra_id_1><extra_id_0> agent Tham tán Dương Lâm hầu Lưu Thế Canh<extra_id_1><extra_id_0> goal thái giám,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 193,
+      "generated": "<extra_id_0><extra_id_0> start-position làm<extra_id_0> agent Đô đốc Lộc quận công Đinh Văn Tả<extra_id_1><extra_id_0> goal tả đô đốc,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Đô đốc thiêm sự Toản quận công Trịnh Sâm<extra_id_1><extra_id_0> agent Đề đốc Yên quận công Trịnh Liễu<extra_id_1><extra_id_0> goal đô đốc đồng tri,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Mai Thế Khang<extra_id_1><extra_id_0> goal tham đốc Hoằng quận công,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Đô đốc thiêm sự Toản quận công Trịnh Sâm<extra_id_1><extra_id_0> agent Đề đốc Yên quận công Trịnh Liễu<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Đô đốc thiêm sự Toản quận công Trịnh Sâm<extra_id_1><extra_id_0> agent Đề đốc Yên quận công Trịnh Liễu<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_0> start-position làm<extra_id_0> agent Lập quận công Lê Châu<extra_id_1><extra_id_0> agent Lập quận công Lê Châu<extra_id_1><extra_id_0> agent Đề đốc Phương Nham hầu Đào Quang Quảng,<extra_id_1><extra_id_0> agent Tham tán Dương Lâm hầu Lưu Thế Canh<extra_id_1><extra_id_0> goal thái giám,<extra_id_1><extra_id_0> temporal Tháng 6,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 337,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [
@@ -6285,6 +6649,36 @@
             67,
             68
           ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              106,
+              107
+            ],
+            [
+              120,
+              121
+            ]
+          ],
+          "selected": [
+            106,
+            107
+          ]
+        },
+        {
+          "surface": "làm",
+          "candidates": [
+            [
+              120,
+              121
+            ]
+          ],
+          "selected": [
+            120,
+            121
+          ]
         }
       ],
       "constraint_policy": "upstream-compatible",
@@ -6352,8 +6746,8 @@
     {
       "id": "dvsktt-s19873",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position khởi phục<extra_id_0> theme Tham tụng Lại bộ thượng thư<extra_id_1><extra_id_0> goal Thái bảo Yên quận công trí sĩ Phạm Công Trứ<extra_id_1><extra_id_0> goal sáu bộ,<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 7,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 73,
+      "generated": "<extra_id_0><extra_id_0> start-position khởi phục<extra_id_0> theme Tham tụng Lại bộ thượng thư kiêm Đông các đại học sĩ quốc lão<extra_id_1><extra_id_0> goal triều chính Thái bảo Yên quận công trí sĩ Phạm Công Trứ<extra_id_1><extra_id_0> goal triều chính Thái bảo Yên quận công trí sĩ Phạm Công Trứ<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 7,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 115,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6365,8 +6759,8 @@
     {
       "id": "dvsktt-s19879",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> trial-hearing xét hỏi,<extra_id_0> theme người<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 20,
+      "generated": "<extra_id_0><extra_id_0> trial-hearing xét hỏi,<extra_id_0> theme người tố cáo,<extra_id_1><extra_id_0> agent đình thần<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 33,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6417,8 +6811,8 @@
     {
       "id": "dvsktt-s20012",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position Giáng<extra_id_0> theme Thiêm đô ngự sử Đỗ Thiện Chính<extra_id_1><extra_id_0> goal Hộ Khoa đô cấp sự trung<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 45,
+      "generated": "<extra_id_0><extra_id_0> end-position Giáng<extra_id_0> theme Đỗ Thiện Chính<extra_id_1><extra_id_0> goal Hộ Khoa đô cấp sự trung<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 36,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6456,8 +6850,8 @@
     {
       "id": "dvsktt-s20039",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport xa giá đến<extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_0> temporal ngày 7,<extra_id_1><extra_id_0> goal Thanh Hoa.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 30,
+      "generated": "<extra_id_0><extra_id_0> transport xa giá<extra_id_0> goal Thanh Hoa.<extra_id_1><extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_0> temporal ngày 7,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 28,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6521,8 +6915,8 @@
     {
       "id": "dvsktt-s20210",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> be-born sinh<extra_id_0> theme Duy Kỳ<extra_id_1><extra_id_0> agent hoàng hậu<extra_id_1><extra_id_0> temporal Ngày 19<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 29,
+      "generated": "<extra_id_0><extra_id_0> be-born sinh<extra_id_0> theme Duy Kỳ<extra_id_1><extra_id_0> temporal Ngày 19<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 21,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6547,8 +6941,8 @@
     {
       "id": "dvsktt-s20344",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme nguỵ Lập quận<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 22,
+      "generated": "<extra_id_0><extra_id_0> execute chém.<extra_id_0> theme nguỵ Lập quận<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 20,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6586,8 +6980,8 @@
     {
       "id": "dvsktt-s20555",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt lấy.<extra_id_0> agent dũng sĩ<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 25,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> agent dũng sĩ<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 21,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6612,8 +7006,8 @@
     {
       "id": "dvsktt-s20578",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position tiến phong<extra_id_0> theme vương thế tử Thái phó Thanh quận công<extra_id_1><extra_id_0> goal Hiệp mưu đồng đức công thần đô tướng tiến chế các xứ thuỷ bộ chư doanh,<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 8,<extra_id_1><extra_id_0> temporal ngày mồng 3<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 92,
+      "generated": "<extra_id_0><extra_id_0> nominate tiến phong<extra_id_0> theme vương thế tử Thái phó Thanh quận công<extra_id_1><extra_id_0> temporal Mùa thu,<extra_id_1><extra_id_0> temporal tháng 8,<extra_id_1><extra_id_0> temporal ngày mồng 3<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 53,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6624,16 +7018,17 @@
     },
     {
       "id": "dvsktt-s20619",
-      "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack thống lĩnh<extra_id_0> agent Sùng quận công Trịnh Kiều<extra_id_1><extra_id_0> theme các tướng<extra_id_1><extra_id_0> location Tà Tiệp quân doanh<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 44,
+      "status": "invalid_prediction",
+      "generated": "<extra_id_0><extra_id_0> transport tiến lên<extra_id_0> agent Sùng quận công Trịnh Kiều<extra_id_1><extra_id_0> goal Tà Tiệp quân doanh<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 34,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
       "constraint_policy": "upstream-compatible",
       "decoder": "upstream-compatible",
       "event_repeat_limit": null,
-      "argument_repeat_limit": null
+      "argument_repeat_limit": null,
+      "reason": "Mention not in input: 'tiến lên'"
     },
     {
       "id": "dvsktt-s20681",
@@ -6651,8 +7046,8 @@
     {
       "id": "dvsktt-s20739",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> start-position Thăng<extra_id_0> theme Xá nhân trưởng vệ quan Ngọc Lâm hầu Lê Phúc Lai<extra_id_1><extra_id_0> goal Thượng bảo tự khanh,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 46,
+      "generated": "<extra_id_0><extra_id_0> start-position Thăng<extra_id_0> theme Lê Phúc Lai<extra_id_1><extra_id_0> goal Thượng bảo tự khanh,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 31,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6677,7 +7072,7 @@
     {
       "id": "dvsktt-s20830",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> nominate cử<extra_id_0> agent các quan triều<extra_id_1><extra_id_0> theme Tả thị lang Mai Khê hầu Nguyễn Tiến Dũng<extra_id_1><extra_id_0> goal bộ Lại.<extra_id_1><extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> nominate cử<extra_id_0> temporal Tháng 5,<extra_id_1><extra_id_0> agent các quan triều<extra_id_1><extra_id_0> theme Tả thị lang Mai Khê hầu Nguyễn Tiến Dũng<extra_id_1><extra_id_0> location bộ Lại.<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 51,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
@@ -6690,8 +7085,8 @@
     {
       "id": "dvsktt-s20927",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent bọn Đặng Thế Tài<extra_id_1><extra_id_0> theme Mạc Kính Vũ.<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 30,
+      "generated": "<extra_id_0><extra_id_0> attack đánh<extra_id_0> agent Chúa<extra_id_1><extra_id_0> theme Mạc Kính Vũ.<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 24,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6716,8 +7111,8 @@
     {
       "id": "dvsktt-s20938",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> theme vợ con Hiền Tuấn hầu Nguyễn Khắc Loát<extra_id_1><extra_id_0> location Nghệ An,<extra_id_1><extra_id_1><extra_id_1>",
-      "generated_tokens": 38,
+      "generated": "<extra_id_0><extra_id_0> arrest-jail bắt<extra_id_0> agent Nguyễn Phúc Lan<extra_id_1><extra_id_0> theme vợ con Hiền Tuấn hầu Nguyễn Khắc Loát<extra_id_1><extra_id_0> location Nghệ An,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated_tokens": 46,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,
       "ambiguities": [],
@@ -6729,7 +7124,7 @@
     {
       "id": "dvsktt-s21002",
       "status": "ok",
-      "generated": "<extra_id_0><extra_id_0> transport Phế<extra_id_0> theme thượng hoàng nhà Lý<extra_id_1><extra_id_0> goal chùa Chân Giáo,<extra_id_1><extra_id_1><extra_id_1>",
+      "generated": "<extra_id_0><extra_id_0> meet Phế<extra_id_0> theme thượng hoàng nhà Lý<extra_id_1><extra_id_0> location chùa Chân Giáo,<extra_id_1><extra_id_1><extra_id_1>",
       "generated_tokens": 31,
       "budget_constrained": false,
       "empty_root_penalty": 0.0,

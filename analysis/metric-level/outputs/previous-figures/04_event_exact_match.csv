@@ -1,0 +1,43 @@
+model,dataset,epoch,samples,prediction_file,method,predicted_events,gold_events,tp,fp,fn,precision_pct,recall_pct,f1_pct
+Qwen3-4B,BKEE,3,4042,result/Qwen3-4B/on-test-set/test_predictions/BKEE/BKEE-epoch-3-baseline.jsonl,Span-based,1023,1567,113,910,1454,11.04594330400782,7.211231652839821,8.725868725868725
+Qwen3-4B,BKEE,3,4042,result/Qwen3-4B/on-test-set/test_predictions/BKEE/BKEE-epoch-3-baseline.jsonl,Text-based,1023,1567,224,799,1343,21.896383186705766,14.29483088704531,17.2972972972973
+Qwen3-4B,BKEE,3,4042,result/Qwen3-4B/on-test-set/test_predictions/BKEE/BKEE-epoch-3-baseline.jsonl,Joint Text–Span,1023,1567,109,914,1458,10.654936461388074,6.955966815571155,8.416988416988417
+Qwen3-4B,GENEVA,4,933,result/Qwen3-4B/on-test-set/test_predictions/GENEVA/GENEVA-epoch-4-baseline.jsonl,Span-based,1567,1893,283,1284,1610,18.059987236758136,14.949815108293713,16.358381502890175
+Qwen3-4B,GENEVA,4,933,result/Qwen3-4B/on-test-set/test_predictions/GENEVA/GENEVA-epoch-4-baseline.jsonl,Text-based,1567,1893,509,1058,1384,32.48245054243778,26.888536714210247,29.421965317919074
+Qwen3-4B,GENEVA,4,933,result/Qwen3-4B/on-test-set/test_predictions/GENEVA/GENEVA-epoch-4-baseline.jsonl,Joint Text–Span,1567,1893,276,1291,1617,17.613273771537973,14.580031695721077,15.953757225433526
+Qwen3-4B,VHE,5,406,result/Qwen3-4B/on-test-set/test_predictions/VHE/VHE-epoch-5-baseline.jsonl,Span-based,437,534,129,308,405,29.51945080091533,24.15730337078652,26.570545829042224
+Qwen3-4B,VHE,5,406,result/Qwen3-4B/on-test-set/test_predictions/VHE/VHE-epoch-5-baseline.jsonl,Text-based,437,534,181,256,353,41.41876430205949,33.89513108614232,37.28115345005149
+Qwen3-4B,VHE,5,406,result/Qwen3-4B/on-test-set/test_predictions/VHE/VHE-epoch-5-baseline.jsonl,Joint Text–Span,437,534,129,308,405,29.51945080091533,24.15730337078652,26.570545829042224
+qwen2.5-7b,GENEVA,9,933,result/qwen2.5-7b/on-test-set/test_predictions/GENEVA/GENEVA-epoch-9-baseline.jsonl,Span-based,1557,1893,341,1216,1552,21.901091843288377,18.013734812466982,19.768115942028984
+qwen2.5-7b,GENEVA,9,933,result/qwen2.5-7b/on-test-set/test_predictions/GENEVA/GENEVA-epoch-9-baseline.jsonl,Text-based,1557,1893,608,949,1285,39.04945407835581,32.11833069202324,35.2463768115942
+qwen2.5-7b,GENEVA,9,933,result/qwen2.5-7b/on-test-set/test_predictions/GENEVA/GENEVA-epoch-9-baseline.jsonl,Joint Text–Span,1557,1893,337,1220,1556,21.644187540141296,17.80243000528262,19.536231884057973
+phi-4-mini,BKEE,8,4042,result/phi-4-mini/on-test-set/test_predictions/BKEE/BKEE-epoch-8-baseline.jsonl,Span-based,1441,1567,146,1295,1421,10.131852879944484,9.317166560306319,9.707446808510637
+phi-4-mini,BKEE,8,4042,result/phi-4-mini/on-test-set/test_predictions/BKEE/BKEE-epoch-8-baseline.jsonl,Text-based,1441,1567,258,1183,1309,17.90423317140874,16.464582003828973,17.154255319148938
+phi-4-mini,BKEE,8,4042,result/phi-4-mini/on-test-set/test_predictions/BKEE/BKEE-epoch-8-baseline.jsonl,Joint Text–Span,1441,1567,133,1308,1434,9.22970159611381,8.487555839183154,8.84308510638298
+phi-4-mini,GENEVA,10,933,result/phi-4-mini/on-test-set/test_predictions/GENEVA/GENEVA-epoch-10-baseline.jsonl,Span-based,1460,1893,260,1200,1633,17.80821917808219,13.734812466983623,15.508499850879808
+phi-4-mini,GENEVA,10,933,result/phi-4-mini/on-test-set/test_predictions/GENEVA/GENEVA-epoch-10-baseline.jsonl,Text-based,1460,1893,496,964,1397,33.97260273972603,26.20179609086107,29.585445869370712
+phi-4-mini,GENEVA,10,933,result/phi-4-mini/on-test-set/test_predictions/GENEVA/GENEVA-epoch-10-baseline.jsonl,Joint Text–Span,1460,1893,254,1206,1639,17.397260273972602,13.417855256207078,15.150611392782581
+baseline/text2event,BKEE,8,4042,result/baseline/text2event/on-test-set/test_predictions/BKEE/BKEE-epoch-8-baseline.jsonl,Span-based,1502,1567,322,1180,1245,21.438082556591212,20.548819400127634,20.98403388725969
+baseline/text2event,BKEE,8,4042,result/baseline/text2event/on-test-set/test_predictions/BKEE/BKEE-epoch-8-baseline.jsonl,Text-based,1502,1567,322,1180,1245,21.438082556591212,20.548819400127634,20.98403388725969
+baseline/text2event,BKEE,8,4042,result/baseline/text2event/on-test-set/test_predictions/BKEE/BKEE-epoch-8-baseline.jsonl,Joint Text–Span,1502,1567,322,1180,1245,21.438082556591212,20.548819400127634,20.98403388725969
+baseline/text2event,GENEVA,18,933,result/baseline/text2event/on-test-set/test_predictions/GENEVA/GENEVA-epoch-18-baseline.jsonl,Span-based,1726,1893,546,1180,1347,31.63383545770568,28.84310618066561,30.174081237911025
+baseline/text2event,GENEVA,18,933,result/baseline/text2event/on-test-set/test_predictions/GENEVA/GENEVA-epoch-18-baseline.jsonl,Text-based,1726,1893,567,1159,1326,32.850521436848204,29.952456418383516,31.334622823984525
+baseline/text2event,GENEVA,18,933,result/baseline/text2event/on-test-set/test_predictions/GENEVA/GENEVA-epoch-18-baseline.jsonl,Joint Text–Span,1726,1893,546,1180,1347,31.63383545770568,28.84310618066561,30.174081237911025
+baseline/text2event,PHEE,11,968,result/baseline/text2event/on-test-set/test_predictions/PHEE/PHEE-epoch-11-baseline.jsonl,Span-based,966,1010,164,802,846,16.977225672877847,16.237623762376238,16.599190283400812
+baseline/text2event,PHEE,11,968,result/baseline/text2event/on-test-set/test_predictions/PHEE/PHEE-epoch-11-baseline.jsonl,Text-based,966,1010,164,802,846,16.977225672877847,16.237623762376238,16.599190283400812
+baseline/text2event,PHEE,11,968,result/baseline/text2event/on-test-set/test_predictions/PHEE/PHEE-epoch-11-baseline.jsonl,Joint Text–Span,966,1010,164,802,846,16.977225672877847,16.237623762376238,16.599190283400812
+baseline/text2event,VHE,9,406,result/baseline/text2event/on-test-set/test_predictions/VHE/VHE-epoch-9-baseline.jsonl,Span-based,467,534,192,275,342,41.113490364025694,35.95505617977528,38.36163836163836
+baseline/text2event,VHE,9,406,result/baseline/text2event/on-test-set/test_predictions/VHE/VHE-epoch-9-baseline.jsonl,Text-based,467,534,195,272,339,41.7558886509636,36.51685393258427,38.961038961038966
+baseline/text2event,VHE,9,406,result/baseline/text2event/on-test-set/test_predictions/VHE/VHE-epoch-9-baseline.jsonl,Joint Text–Span,467,534,192,275,342,41.113490364025694,35.95505617977528,38.36163836163836
+baseline/oneie-mbert,BKEE,20,4042,result/baseline/oneie-mbert/on-test-set/test_predictions/BKEE/BKEE-epoch-20-baseline.jsonl,Span-based,1706,1567,300,1406,1267,17.584994138335286,19.14486279514997,18.331805682859763
+baseline/oneie-mbert,BKEE,20,4042,result/baseline/oneie-mbert/on-test-set/test_predictions/BKEE/BKEE-epoch-20-baseline.jsonl,Text-based,1706,1567,299,1407,1268,17.526377491207505,19.0810465858328,18.270699663916893
+baseline/oneie-mbert,BKEE,20,4042,result/baseline/oneie-mbert/on-test-set/test_predictions/BKEE/BKEE-epoch-20-baseline.jsonl,Joint Text–Span,1706,1567,299,1407,1268,17.526377491207505,19.0810465858328,18.270699663916893
+baseline/oneie-mbert,GENEVA,11,933,result/baseline/oneie-mbert/on-test-set/test_predictions/GENEVA/GENEVA-epoch-11-baseline.jsonl,Span-based,1885,1893,278,1607,1615,14.748010610079575,14.68568409931326,14.716781365802012
+baseline/oneie-mbert,GENEVA,11,933,result/baseline/oneie-mbert/on-test-set/test_predictions/GENEVA/GENEVA-epoch-11-baseline.jsonl,Text-based,1885,1893,281,1604,1612,14.907161803713528,14.844162704701533,14.875595553202754
+baseline/oneie-mbert,GENEVA,11,933,result/baseline/oneie-mbert/on-test-set/test_predictions/GENEVA/GENEVA-epoch-11-baseline.jsonl,Joint Text–Span,1885,1893,278,1607,1615,14.748010610079575,14.68568409931326,14.716781365802012
+baseline/oneie-mbert,PHEE,9,968,result/baseline/oneie-mbert/on-test-set/test_predictions/PHEE/PHEE-epoch-9-baseline.jsonl,Span-based,950,1010,0,950,1010,0.0,0.0,0.0
+baseline/oneie-mbert,PHEE,9,968,result/baseline/oneie-mbert/on-test-set/test_predictions/PHEE/PHEE-epoch-9-baseline.jsonl,Text-based,950,1010,0,950,1010,0.0,0.0,0.0
+baseline/oneie-mbert,PHEE,9,968,result/baseline/oneie-mbert/on-test-set/test_predictions/PHEE/PHEE-epoch-9-baseline.jsonl,Joint Text–Span,950,1010,0,950,1010,0.0,0.0,0.0
+baseline/oneie-mbert,VHE,7,406,result/baseline/oneie-mbert/on-test-set/test_predictions/VHE/VHE-epoch-7-baseline.jsonl,Span-based,499,534,141,358,393,28.256513026052104,26.40449438202247,27.299128751210066
+baseline/oneie-mbert,VHE,7,406,result/baseline/oneie-mbert/on-test-set/test_predictions/VHE/VHE-epoch-7-baseline.jsonl,Text-based,499,534,142,357,392,28.45691382765531,26.591760299625467,27.49273959341723
+baseline/oneie-mbert,VHE,7,406,result/baseline/oneie-mbert/on-test-set/test_predictions/VHE/VHE-epoch-7-baseline.jsonl,Joint Text–Span,499,534,141,358,393,28.256513026052104,26.40449438202247,27.299128751210066

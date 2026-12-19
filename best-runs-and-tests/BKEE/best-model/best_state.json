@@ -1,0 +1,17 @@
+{
+  "best_avg_f1": {
+    "baseline": 0.2677377714498415
+  },
+  "best_epoch": {
+    "baseline": 6
+  },
+  "early_stop_reference": {
+    "baseline": 0.2677377714498415
+  },
+  "stale_epochs": {
+    "baseline": 3
+  },
+  "patience": 3,
+  "threshold": 0.002,
+  "grace_epochs": 2
+}

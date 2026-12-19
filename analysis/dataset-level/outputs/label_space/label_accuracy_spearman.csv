@@ -1,0 +1,11 @@
+﻿field,model,n,datasets,spearman_rho
+event_type,Qwen3-4B,3,BKEE|VHE|GENEVA,-0.8660254037844387
+event_type,qwen2.5-7b,1,GENEVA,
+event_type,phi-4-mini,2,BKEE|GENEVA,
+event_type,baseline/text2event,4,PHEE|BKEE|VHE|GENEVA,-0.9486832980505138
+event_type,baseline/oneie-mbert,4,PHEE|BKEE|VHE|GENEVA,-0.6324555320336759
+role,Qwen3-4B,3,VHE|BKEE|GENEVA,-0.5
+role,qwen2.5-7b,1,GENEVA,
+role,phi-4-mini,2,BKEE|GENEVA,
+role,baseline/text2event,4,VHE|PHEE|BKEE|GENEVA,0.4
+role,baseline/oneie-mbert,4,VHE|PHEE|BKEE|GENEVA,-0.4

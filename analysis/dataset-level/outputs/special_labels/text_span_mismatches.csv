@@ -1,0 +1,416 @@
+﻿dataset,split,id,kind,label,start,end,text,span_text
+BKEE,train,EV-train-0004:line030,argument,Crime-Arg,8,11,tội Đánh bạc,tội Đánh bạc
+BKEE,train,EV-train-0009:line002,argument,Victim-Arg,31,33,2 ngườ,2 người
+BKEE,train,EV-train-0010:line002,argument,Person-Arg,3,5,Ông Phạm_Mạnh_Thắn,Ông Phạm_Mạnh_Thắng
+BKEE,train,EV-train-0012:line001,argument,Place-Arg,4,8,trước cơ_quan chính_phủ Trung_Quố,trước cơ_quan chính_phủ Trung_Quốc
+BKEE,train,EV-train-0012:line002,argument,Place-Arg,1,6,rước trụ_sở Uỷ_ban Y_tế Quốc_gia,trước trụ_sở Uỷ_ban Y_tế Quốc_gia
+BKEE,train,EV-train-0013:line002,argument,Time-Arg,10,12,tháng 2/2017,tháng 2/2017.
+BKEE,train,EV-train-0025:line002,argument,Victim-Arg,31,33,2 ngườ,2 người
+BKEE,train,EV-train-0033:line002,argument,Person-Arg,6,7,chúng_tô,chúng_tôi
+BKEE,train,EV-train-0038:line016,trigger,Die,1,2,Giết,Tội_Giết
+BKEE,train,EV-train-0038:line017,trigger,Attack,1,2,Cướp,Tội_Cướp
+BKEE,train,EV-train-0038:line020,trigger,Arrest-jail,1,6,"Bắt , giữ hoặc giam","Tội_Bắt , giữ hoặc giam"
+BKEE,train,EV-train-0040:line003,argument,Person-Arg,2,13,Chủ tịch xã Trần Đoàn_Minh_Hiệp và Phó chủ_tịch xã Trần_Oai Dũng,Chủ tịch xã Trần Đoàn_Minh_Hiệp và Phó chủ_tịch xã Trần_Oai Dũng
+BKEE,train,EV-train-0044:line006,trigger,Attack,5,7,bắn rơ,bắn rơi
+BKEE,train,EV-train-0050:line004,trigger,Arrest-jail,18,19,b,bắt
+BKEE,train,EV-train-0064:line009,trigger,Arrest-jail,8,10,bị bắt,bị bắt
+BKEE,train,EV-train-0067:line021,argument,Agent-Arg,14,17,Công_ty Du_lịch Sông_Xan,Công_ty Du_lịch Sông_Xanh
+BKEE,train,EV-train-0069:line002,trigger,Die,13,15,đâm chế,đâm chết
+BKEE,train,EV-train-0071:line032,argument,Destination-Arg,9,11,TP Móng_Cá,TP Móng_Cái
+BKEE,train,EV-train-0081:line010,argument,Time-Arg,0,3,Tháng 12 năm_ngoá,Tháng 12 năm_ngoái
+BKEE,train,EV-train-0084:line001,argument,Target-Arg,6,9,tên_lửa phòng_không Syri,tên_lửa phòng_không Syria
+BKEE,train,EV-train-0089:line010,argument,Time-Arg,10,12,tháng 12/2017,tháng 12/2017.
+BKEE,train,EV-train-0090:line001,argument,Instrument-Arg,4,5,súng,nổ_súng
+BKEE,train,EV-train-0090:line005,argument,Instrument-Arg,23,24,súng,nổ_súng
+BKEE,train,EV-train-0098:line041,argument,Entity-Arg,3,18,"Phó tổng_thống Mike_Pence , Ngoại_trưởng Tillerson , Bộ_trưởng Quốc_phòng Mattis , Cố_vấn An_ninh Quốc_gia McMaste","Phó tổng_thống Mike_Pence , Ngoại_trưởng Tillerson , Bộ_trưởng Quốc_phòng Mattis , Cố_vấn An_ninh Quốc_gia McMaster"
+BKEE,train,EV-train-0099:line002,argument,Person-Arg,3,9,nhiều cán_bộ độ tuổi trên 4,nhiều cán_bộ độ tuổi trên 40
+BKEE,train,EV-train-0099:line003,argument,Person-Arg,13,23,"ông Thái_Thanh_Quý , 42 tuổi ,  Trưởng ban Dân_vận Tỉnh_uỷ","ông Thái_Thanh_Quý , 42 tuổi , Trưởng ban Dân_vận Tỉnh_uỷ"
+BKEE,train,EV-train-0099:line021,argument,Time-Arg,5,7,ngày  8/8,ngày 8/8
+BKEE,train,EV-train-0099:line033,argument,Person-Arg,9,24,"ông Cao_Tường_Huy ( 45 tuổi )   - Uỷ_viên Ban Thường_vụ Tỉnh_uỷ , Trưởng_Ban Tuyên_giáo Tỉnh_uỷ","ông Cao_Tường_Huy ( 45 tuổi ) - Uỷ_viên Ban Thường_vụ Tỉnh_uỷ , Trưởng_Ban Tuyên_giáo Tỉnh_uỷ"
+BKEE,train,EV-train-0099:line037,argument,Person-Arg,10,22,"ông Hoàng_Nam ( 47 tuổi ) ,  Giám đốc Sở Ngoại vụ","ông Hoàng_Nam ( 47 tuổi ) , Giám đốc Sở Ngoại vụ"
+BKEE,train,EV-train-0101:line004,argument,Org-Arg,2,5,tập_đoàn viễn_thông Huawei,tập_đoàn viễn_thông Huawei_Nhậm_Chính_Phi
+BKEE,train,EV-train-0101:line004,argument,Agent-Arg,4,5,Nhậm_Chính_Phi,Huawei_Nhậm_Chính_Phi
+BKEE,train,EV-train-0110:line001,argument,Target-Arg,1,4,ựu nữ kiểm_sát_viên,cựu nữ kiểm_sát_viên
+BKEE,train,EV-train-0110:line004,trigger,Die,20,22,iết chết,giết chết
+BKEE,train,EV-train-0110:line015,argument,Artifact-Arg,11,13,bà N,bà N.
+BKEE,train,EV-train-0110:line057,argument,Artifact-Arg,17,19,bà N,bà N.
+BKEE,train,EV-train-0111:line014,trigger,Marry,3,4,cưới,đám_cưới
+BKEE,train,EV-train-0115:line001,argument,Org-Arg,8,11,ngân_hàng Đông Á,ngân_hàng Đông Á.
+BKEE,train,EV-train-0118:line002,argument,Time-Arg,18,20,tháng 1/2017,tháng 1/2017.
+BKEE,train,EV-train-0118:line008,argument,Entity-Arg,0,3,Bà Theresa Ma,Bà Theresa May
+BKEE,train,EV-train-0118:line008,argument,Time-Arg,17,19,tháng 1/201,tháng 1/2017.
+BKEE,train,EV-train-0119:line001,argument,Instrument-Arg,9,10,súng,nổ_súng
+BKEE,train,EV-train-0119:line002,argument,Instrument-Arg,25,26,súng,nổ_súng
+BKEE,train,EV-train-0119:line005,argument,Adjudicator-Arg,0,3,Công_an huyện Thọ_Xuâ,Công_an huyện Thọ_Xuân
+BKEE,train,EV-train-0119:line008,argument,Instrument-Arg,3,4,súng,nổ_súng
+BKEE,train,EV-train-0119:line014,argument,Instrument-Arg,2,3,súng,nổ_súng
+BKEE,train,EV-train-0120:line006,argument,Time-Arg,5,8,gần  9 h,gần 9 h
+BKEE,train,EV-train-0123:line006,trigger,Meet,6,8,cuộc họp,vào_cuộc họp
+BKEE,train,EV-train-0126:line002,argument,Org-Arg,12,19,Moo.do -  ứng_dụng giúp lên kế_hoạch công_việc,Moo.do - ứng_dụng giúp lên kế_hoạch công_việc
+BKEE,train,EV-train-0127:line002,argument,Defendant-Arg,11,34,Trần_Văn_Mười ( nguyên cục_trưởng Thi_hành án dân_sự ) cùng cựu cấp phó Lê Minh_Huy_Hoàng và Hoàng_Anh_Linh ( nguyên chuyên_viên Nội_chính Văn_phòng tỉnh_uỷ ),Trần_Văn_Mười ( nguyên cục_trưởng Thi_hành án dân_sự ) cùng cựu cấp phó Lê Minh_Huy_Hoàng và Hoàng_Anh_Linh ( nguyên chuyên_viên Nội_chính Văn_phòng tỉnh_uỷ )
+BKEE,train,EV-train-0127:line009,trigger,Transfer-ownership,29,30,mua,mua_bán
+BKEE,train,EV-train-0127:line009,trigger,Transfer-ownership,29,30,bán,mua_bán
+BKEE,train,EV-train-0128:line006,trigger,Fine,4,6,nộp phạ,nộp phạt
+BKEE,train,EV-train-0133:line010,trigger,Marry,10,11,cướ,cưới
+BKEE,train,EV-train-0133:line018,trigger,Transport,12,13,đến ,đến
+BKEE,train,EV-train-0133:line022,trigger,Be-born,5,6,hào_đờ,chào_đời
+BKEE,train,EV-train-0136:line008,trigger,Attack,32,33,tấn_công,tấn_công_dân_thường
+BKEE,train,EV-train-0136:line008,argument,Target-Arg,32,33,dân_thường,tấn_công_dân_thường
+BKEE,train,EV-train-0139:line007,argument,Place-Arg,5,7,bang Kentucky,bang Kentucky
+BKEE,train,EV-train-0139:line019,argument,Crime-Arg,16,18,buôn ma_tu,buôn ma_tuý
+BKEE,train,EV-train-0142:line005,trigger,Attack,17,19,tiêu diệt,chỉ_tiêu diệt
+BKEE,train,EV-train-0144:line002,trigger,Trial-hearing,4,5,xử ,xử
+BKEE,train,EV-train-0145:line014,argument,Target-Arg,8,10,một ngườ,một người
+BKEE,train,EV-train-0147:line002,argument,Time-Arg,11,13,tháng 6/2017,tháng 6/2017.
+BKEE,train,EV-train-0152:line008,trigger,Attack,32,33,tấn_công,tấn_công_dân_thường
+BKEE,train,EV-train-0152:line008,argument,Target-Arg,32,33,dân_thường,tấn_công_dân_thường
+BKEE,train,EV-train-0152:line010,trigger,Attack,16,17,tấn_công,tấn_công_dân_thường
+BKEE,train,EV-train-0152:line010,argument,Target-Arg,16,17,dân_thường,tấn_công_dân_thường
+BKEE,train,EV-train-0154:line006,argument,Place-Arg,11,12,hiện_trườn,hiện_trường
+BKEE,train,EV-train-0154:line015,argument,Entity-Arg,6,8,trung_tá Huỳnh_Văn_Tà,trung_tá Huỳnh_Văn_Tài
+BKEE,train,EV-train-0155:line002,trigger,Die,3,4, thiệt_mạn,thiệt_mạng
+BKEE,train,EV-train-0155:line002,argument,Time-Arg,6,8, ngày 9/,ngày 9/2
+BKEE,train,EV-train-0155:line002,argument,Place-Arg,16,19, Florida và Californi,Florida và California
+BKEE,train,EV-train-0155:line002,argument,Agent-Arg,23,24, tài_x,tài_xế
+BKEE,train,EV-train-0155:line002,argument,Victim-Arg,0,2,"
+11 ngườ",11 người
+BKEE,train,EV-train-0155:line006,trigger,Die,25,26, tử_nạ,tử_nạn
+BKEE,train,EV-train-0155:line006,argument,Victim-Arg,16,25, tài_xế chiếc SUV và 4 người trên chiếc Sonat,tài_xế chiếc SUV và 4 người trên chiếc Sonata
+BKEE,train,EV-train-0155:line006,argument,Time-Arg,12,15, rạng sáng 9-,rạng sáng 9-2
+BKEE,train,EV-train-0155:line008,trigger,Die,10,12,ã thiệt_mạ,đã thiệt_mạng
+BKEE,train,EV-train-0155:line008,argument,Instrument-Arg,13,15,3 ô,3 ôtô
+BKEE,train,EV-train-0155:line008,argument,Victim-Arg,6,9,", 6 ngư",", 6 người"
+BKEE,train,EV-train-0155:line008,argument,Place-Arg,19,23,c phía đông Los_Angel,đường_cao_tốc phía đông Los_Angeles
+BKEE,train,EV-train-0156:line009,argument,Time-Arg,13,16,từ tháng 10/2014,từ tháng 10/2014.
+BKEE,train,EV-train-0161:line006,argument,Entity-Arg,0,5,hiếu_tướng Ahmed al - Assiri,Thiếu_tướng Ahmed al - Assiri
+BKEE,train,EV-train-0168:line009,argument,Victim-Arg,14,16,cháu Q,cháu Q.
+BKEE,train,EV-train-0170:line001,argument,Victim-Arg,9,11,4 ngườ,4 người
+BKEE,train,EV-train-0176:line001,trigger,Arrest-jail,0,1,Bắt_giữ,﻿Bắt_giữ
+BKEE,train,EV-train-0179:line006,trigger,Transport,12,13,rờ,rời
+BKEE,train,EV-train-0200:line005,trigger,End-position,7,9,bãi nhiệm,bãi nhiệm
+BKEE,train,EV-train-0200:line010,argument,Entity-Arg,4,5,VnExpress ,VnExpress
+BKEE,train,EV-train-0200:line016,trigger,End-position,25,27,cho thô,cho thôi
+BKEE,train,EV-train-0203:line004,argument,Adjudicator-Arg,3,7,oà_án nhân_dân tỉnh Ninh_Thuận,Toà_án nhân_dân tỉnh Ninh_Thuận
+BKEE,train,EV-train-0203:line007,trigger,Charge-indict,25,26,uyên_phạt,tuyên_phạt
+BKEE,train,EV-train-0212:line016,argument,Person-Arg,24,26,bà Lê_Hoàng_Diệp_Thả,bà Lê_Hoàng_Diệp_Thảo
+BKEE,train,EV-train-0216:line008,trigger,Attack,38,40,không kíc,không kích
+BKEE,train,EV-train-0217:line005,argument,Person-Arg,9,18,thẩm phán Toà án Tối_cao Shah_Alam ở ngoại_ô Kuala_Lumpur,thẩm phán Toà án Tối_cao Shah_Alam ở ngoại_ô Kuala_Lumpur
+BKEE,train,EV-train-0228:line002,argument,Victim-Arg,37,39,4 ngườ,4 người
+BKEE,train,EV-train-0230:line001,trigger,Attack,9,10,bắn,ngừng_bắn
+BKEE,train,EV-train-0230:line004,argument,Person-Arg,9,11, Nadezhda Savchenko,Nadezhda Savchenko
+BKEE,train,EV-train-0230:line007,trigger,Attack,7,8,bắn,ngừng_bắn
+BKEE,train,EV-train-0236:line009,argument,Time-Arg,24,26,ngày 10/1/2014,ngày 10/1/2014.
+BKEE,train,EV-train-0237:line004,argument,Instrument-Arg,9,13,súng_trường giảm thanh hiện_đạ,súng_trường giảm thanh hiện_đại
+BKEE,train,EV-train-0242:line006,argument,Destination-Arg,22,27,"ngân_hàng VP , Nguyễn_Chí Thanh","ngân_hàng VP , Nguyễn_Chí Thanh_kiểm_tra"
+BKEE,train,EV-train-0242:line043,argument,Time-Arg,89,90,198,1986
+BKEE,train,EV-train-0244:line001,argument,Crime-Arg,4,7,tông chết ngườ,tông chết người
+BKEE,train,EV-train-0252:line001,argument,Person-Arg,3,7,Phó tổng_giám_đốc người nước_ngoà,Phó tổng_giám_đốc người nước_ngoài
+BKEE,train,EV-train-0253:line009,trigger,Transfer-money,5,6,nhận ,nhận
+BKEE,train,EV-train-0264:line008,argument,Time-Arg,11,13,tháng 10/2016,tháng 10/2016.
+BKEE,train,EV-train-0268:line004,argument,Destination-Arg,12,16,một tiệm vàng S,một tiệm vàng S.
+BKEE,train,EV-train-0268:line007,argument,Agent-Arg,3,4,Phon,Phong
+BKEE,train,EV-train-0268:line007,argument,Person-Arg,3,4,Phon,Phong
+BKEE,train,EV-train-0270:line006,argument,Sentence-Arg,11,15,15 năm tù l,15 năm tù là
+BKEE,train,EV-train-0272:line008,trigger,Marry,2,3,cưới,đám_cưới
+BKEE,train,EV-train-0272:line008,argument,Time-Arg,6,8,tháng 4/2005,tháng 4/2005.
+BKEE,train,EV-train-0273:line006,argument,Person-Arg,0,2,Ông Nguyễn_Xuân_Luật,‭Ông Nguyễn_Xuân_Luật
+BKEE,train,EV-train-0273:line007,argument,Entity-Arg,3,6,Vietcombank chi_nhánh Hà_Nộ,Vietcombank chi_nhánh Hà_Nội
+BKEE,train,EV-train-0273:line009,argument,Time-Arg,15,17,tháng 12/2017,tháng 12/2017.
+BKEE,train,EV-train-0277:line002,trigger,Attack,28,30,thảm sát,thảm sát
+BKEE,train,EV-train-0277:line014,argument,Artifact-Arg,13,14,Dương,Dương_dỗ
+BKEE,train,EV-train-0281:line003,trigger,End-position,19,20,n,bãi_nhiệm
+BKEE,train,EV-train-0283:line008,argument,Person-Arg,2,6,13 nghi phạm hiếp_dâ,13 nghi phạm hiếp_dâm
+BKEE,train,EV-train-0284:line007,argument,Seller-Arg,4,12,ông chủ cũ của AC Milan Silvio Berlusconi,ông chủ cũ của AC Milan Silvio Berlusconi
+BKEE,train,EV-train-0284:line016,argument,Org-Arg,21,25,ông ty Thâm Quyến_Jie_Ande,công ty Thâm Quyến_Jie_Ande
+BKEE,train,EV-train-0286:line003,argument,Person-Arg,2,13,Chủ tịch xã Trần Đoàn_Minh_Hiệp và Phó chủ_tịch xã Trần_Oai Dũn,Chủ tịch xã Trần Đoàn_Minh_Hiệp và Phó chủ_tịch xã Trần_Oai Dũng
+BKEE,train,EV-train-0291:line004,argument,Person-Arg,3,5,ông Llewellyn,ông Llewellyn
+BKEE,train,EV-train-0291:line012,argument,Person-Arg2,0,2,Ông Llewellyn,Ông Llewellyn
+BKEE,train,EV-train-0292:line016,argument,Vehicle-Arg,23,24,xe,lái_xe
+BKEE,train,EV-train-0293:line002,argument,Time-Arg,9,14,từ ngày 30/5 -1/6/2014 v,từ ngày 30/5 -1/6/2014 với
+BKEE,train,EV-train-0298:line005,argument,Person-Arg,7,9,bà Thị_V,bà Thị_V.
+BKEE,train,EV-train-0298:line009,argument,Agent-Arg,6,8,bà V,bà V.
+BKEE,train,EV-train-0298:line014,argument,Victim-Arg,8,10,bà V,bà V.
+BKEE,train,EV-train-0304:line001,trigger,Die,2,3,chế,chết
+BKEE,train,EV-train-0304:line009,argument,Artifact-Arg,4,6,bà X,bà X.
+BKEE,train,EV-train-0306:line004,argument,Entity-Arg,0,12,"ác nhóm hoạt_động dân_sự , bao_gồm Liên_hiệp Công_đoàn Hàn_Quốc ( KCTU )","Các nhóm hoạt_động dân_sự , bao_gồm Liên_hiệp Công_đoàn Hàn_Quốc ( KCTU )"
+BKEE,train,EV-train-0306:line008,trigger,Transport,4,5,tớ,tới
+BKEE,train,EV-train-0306:line008,argument,Time-Arg,7,9,tháng 6/2017,tháng 6/2017.
+BKEE,train,EV-train-0306:line012,argument,Time-Arg,17,19,tháng 9/2017,tháng 9/2017.
+BKEE,train,EV-train-0306:line014,argument,Entity-Arg,0,2,Người Hàn_Quố,Người Hàn_Quốc
+BKEE,train,EV-train-0313:line017,argument,Person-Arg,7,8,Ivana ,Ivana
+BKEE,train,EV-train-0313:line017,argument,Recipient-Arg,7,8,Ivana ,Ivana
+BKEE,train,EV-train-0313:line026,argument,Person-Arg,0,6,Ông trùm truyền thông Rupert Murdoch,Ông trùm truyền thông Rupert Murdoch
+BKEE,train,EV-train-0313:line036,argument,Person-Arg,4,13,tỷ_phú giàu nhất thế_giới Jeff Bezos và vợ MacKenzie,tỷ_phú giàu nhất thế_giới Jeff Bezos và vợ MacKenzie
+BKEE,train,EV-train-0316:line004,argument,Sentence-Arg,12,14,án tử_hình,y_án tử_hình
+BKEE,train,EV-train-0322:line002,argument,Entity-Arg,3,6,hàng trăm ngườ,hàng trăm người
+BKEE,train,EV-train-0325:line007,argument,Agent-Arg,18,20,lực_lượng công,lực_lượng công_an
+BKEE,train,EV-train-0327:line004,argument,Target-Arg,30,42,thành trì Raqqa của phiến quân Nhà_nước Hồi_giáo tự_xưng ( IS ),thành trì Raqqa của phiến quân Nhà_nước Hồi_giáo tự_xưng ( IS )
+BKEE,train,EV-train-0328:line018,argument,Time-Arg,40,42,tháng 2/2017,tháng 2/2017.
+BKEE,train,EV-train-0329:line002,argument,Place-Arg,14,20,"thị trấn Khan Sheikhoun , Syria","thị trấn Khan Sheikhoun , Syria"
+BKEE,train,EV-train-0329:line045,argument,Vehicle-Arg,15,17,xe ôt,xe ôtô
+BKEE,train,EV-train-0329:line054,trigger,Transport,7,9,chuyển tớ,chuyển tới
+BKEE,train,EV-train-0331:line001,trigger,Merge-org,0,1,Sáp_nhậ,Sáp_nhập
+BKEE,train,EV-train-0331:line013,argument,Recipient-Arg,2,3,SeaBan,SeaBank
+BKEE,train,EV-train-0337:line006,argument,Adjudicator-Arg,0,2,Ông Brown,Ông Brown
+BKEE,train,EV-train-0337:line013,trigger,Arrest-jail,1,4,bị tạm giam,bị tạm giam
+BKEE,train,EV-train-0337:line013,argument,Person-Arg,0,1,Anh ,Anh
+BKEE,train,EV-train-0337:line013,argument,Artifact-Arg,0,1,Anh ,Anh
+BKEE,train,EV-train-0337:line035,argument,Artifact-Arg,13,22,người nhập_cư gốc Việt đến Mỹ trước năm 1995,người nhập_cư gốc Việt đến Mỹ trước năm 1995
+BKEE,train,EV-train-0340:line008,trigger,Arrest-jail,13,16,vây bắt đ,vây bắt được
+BKEE,train,EV-train-0343:line009,trigger,Meet,7,8,họp ,họp
+BKEE,train,EV-train-0344:line004,argument,Beneficiary-Arg,4,6,ối_tượng Trâm,đối_tượng Trâm
+BKEE,train,EV-train-0348:line012,argument,Time-Arg,11,13,tháng 7/2017,tháng 7/2017)
+BKEE,train,EV-train-0353:line009,argument,Money-Arg,31,34,300 triệu USD ,300 triệu USD
+BKEE,train,EV-train-0354:line007,argument,Giver-Arg,13,15,công_ty Exo,công_ty Exor
+BKEE,train,EV-train-0359:line002,argument,Time-Arg,23,25,tháng 8/1989,tháng 8/1989.
+BKEE,train,EV-train-0359:line002,argument,Time-Arg,23,25,tháng 8/1989,tháng 8/1989.
+BKEE,train,EV-train-0359:line011,trigger,Attack,20,21,nổ,nổ_súng
+BKEE,train,EV-train-0359:line011,argument,Instrument-Arg,20,21,súng,nổ_súng
+BKEE,train,EV-train-0360:line016,trigger,End-position,12,13,rờ,rời
+BKEE,train,EV-train-0384:line001,trigger,Transport,8,9,chạy,vẽ_đường_cho_hươu_chạy
+BKEE,train,EV-train-0385:line006,argument,Attacker-Arg,9,11,bất_cứ a,bất_cứ ai
+BKEE,train,EV-train-0389:line024,argument,Artifact-Arg,21,43,"những người nhập_cư có tiền_án tiền_sự , kể_cả công_dân của những quốc_gia chưa từng hợp_tác hay đồng_ý nhận lại người từ Mỹ","những người nhập_cư có tiền_án tiền_sự , kể_cả công_dân của những quốc_gia chưa từng hợp_tác hay đồng_ý nhận lại người từ Mỹ"
+BKEE,train,EV-train-0389:line052,argument,Attacker-Arg,5,6,Ai,Ai_lại
+BKEE,train,EV-train-0394:line002,argument,Attacker-Arg,6,9,hung_thủ sát_hại công_an_viê,hung_thủ sát_hại công_an_viên
+BKEE,train,EV-train-0394:line002,argument,Attacker-Arg,6,9,hung_thủ sát_hại công_an_viê,hung_thủ sát_hại công_an_viên
+BKEE,train,EV-train-0396:line002,argument,Victim-Arg,3,5,bạn gá,bạn gái
+BKEE,train,EV-train-0399:line002,argument,Instrument-Arg,0,2,Máy_bay Phá,Máy_bay Pháp
+BKEE,train,EV-train-0399:line002,argument,Place-Arg,4,5,Syri,Syria
+BKEE,train,EV-train-0399:line004,argument,Instrument-Arg,4,13,ba tàu_khu_trục và oanh_tạc cơ B -1 B Lance,ba tàu_khu_trục và oanh_tạc cơ B -1 B Lancer
+BKEE,train,EV-train-0405:line005,argument,Destination-Arg,10,16,"phòng cảnh_sát hình_sự , công_an TP","phòng cảnh_sát hình_sự , công_an TP."
+BKEE,train,EV-train-0405:line019,argument,Target-Arg,13,15,chị T,chị T.
+BKEE,train,EV-train-0405:line019,argument,Target-Arg,13,15,chị T,chị T.
+BKEE,train,EV-train-0405:line019,argument,Victim-Arg,13,15,chị T,chị T.
+BKEE,train,EV-train-0405:line020,argument,Victim-Arg,4,5,người_yê,người_yêu
+BKEE,train,EV-train-0405:line027,argument,Entity-Arg,4,6,gia_đình T,gia_đình T.
+BKEE,train,EV-train-0405:line029,argument,Victim-Arg,17,19,chị T,chị T.
+BKEE,train,EV-train-0406:line010,trigger,Phone-write,4,6,viết thư,viết thư_từ
+BKEE,train,EV-train-0408:line012,argument,Time-Arg,0,3,Đầu mùa_giải 201,Đầu mùa_giải 2014
+BKEE,train,EV-train-0410:line001,argument,Instrument-Arg,0,2,Xe_tăng Israe,Xe_tăng Israel
+BKEE,train,EV-train-0410:line001,argument,Instrument-Arg,0,2,Xe_tăng Israe,Xe_tăng Israel
+BKEE,train,EV-train-0410:line007,argument,Victim-Arg,5,7,7 ngườ,7 người
+BKEE,train,EV-train-0412:line016,argument,Destination-Arg,11,15,nhà tang_lễ bệnh_viện Bạch_Ma,nhà tang_lễ bệnh_viện Bạch_Mai
+BKEE,train,EV-train-0413:line002,argument,Time-Arg,23,25,tháng 7/2014,tháng 7/2014.
+BKEE,train,EV-train-0419:line006,argument,Origin-Arg,12,13,i,Mai_Châu
+BKEE,train,EV-train-0419:line016,argument,Recipient-Arg,10,12,bạn gá,bạn gái
+BKEE,train,EV-train-0423:line002,argument,Time-Arg,11,13,tháng 12/2018,tháng 12/2018.
+BKEE,train,EV-train-0425:line002,argument,Place-Arg,8,12,khu chợ ở Sweida,khu chợ ở Sweida
+BKEE,train,EV-train-0425:line004,argument,Target-Arg,25,29,thủ phủ tỉnh Sweida,thủ phủ tỉnh Sweida
+BKEE,train,EV-train-0428:line003,argument,Person-Arg,14,21,"ông Nguyễn_Hữu_Độ , Giám_đốc Sở Giáo_dục Hà_Nộ","ông Nguyễn_Hữu_Độ , Giám_đốc Sở Giáo_dục Hà_Nội"
+BKEE,train,EV-train-0429:line012,argument,Time-Arg,0,2,Cùng ngày,​Cùng ngày
+BKEE,train,EV-train-0429:line015,argument,Person-Arg,0,14,"Các ông Nguyễn_Đức_Quyền , Phạm_Đặng_Quyền , Ngô_Văn_Tuấn , Lê_Anh_Tuấn và bà Lê Thị Thìn","Các ông Nguyễn_Đức_Quyền , Phạm_Đặng_Quyền , Ngô_Văn_Tuấn , Lê_Anh_Tuấn và bà Lê Thị Thìn"
+BKEE,train,EV-train-0433:line003,trigger,Transfer-money,0,2,hỏi mượn,Công_hỏi mượn
+BKEE,train,EV-train-0433:line003,argument,Recipient-Arg,0,1,Công,Công_hỏi
+BKEE,train,EV-train-0433:line008,trigger,Transfer-money,5,6,mượn,Công_mượn
+BKEE,train,EV-train-0433:line008,argument,Recipient-Arg,5,6,Công,Công_mượn
+BKEE,train,EV-train-0439:line012,argument,Target-Arg,11,33,"Kim Chol , người mà Mỹ và Hàn_Quốc cho là Kim_Jong - nam , anh cùng cha khác mẹ của lãnh_đạo Triều_Tiên_Kim_Jong-un","Kim Chol , người mà Mỹ và Hàn_Quốc cho là Kim_Jong - nam , anh cùng cha khác mẹ của lãnh_đạo Triều_Tiên_Kim_Jong-un"
+BKEE,train,EV-train-0446:line005,trigger,Attack,14,15,phón,phóng
+BKEE,train,EV-train-0446:line005,argument,Instrument-Arg,15,20,03 tên_lửa hành_trình các loại,103 tên_lửa hành_trình các loại
+BKEE,train,EV-train-0446:line010,argument,Target-Arg,0,5,Sân_bay Syria Al - Dumayr,Sân_bay Syria Al - Dumayr
+BKEE,train,EV-train-0448:line005,trigger,Transfer-money,0,1,nhận,Li_nhận
+BKEE,train,EV-train-0448:line005,argument,Recipient-Arg,0,1,Li_,Li_nhận
+BKEE,train,EV-train-0454:line022,argument,Entity-Arg,0,8,"bu_Mohammed al - Golani , thủ_lĩnh của HTS","Abu_Mohammed al - Golani , thủ_lĩnh của HTS"
+BKEE,train,EV-train-0456:line002,argument,Target-Arg,6,7,bạn ,bạn
+BKEE,train,EV-train-0462:line004,trigger,Transfer-money,6,7, tặng,tặng
+BKEE,train,EV-train-0462:line006,argument,Recipient-Arg,14,15,nhà_gá,nhà_gái
+BKEE,train,EV-train-0462:line012,trigger,Transfer-money,8,10,tiêu hế,tiêu hết
+BKEE,train,EV-train-0462:line031,argument,Person-Arg2,7,13,đàn ông trẻ thành_phố An khánh,đàn ông trẻ thành_phố An khánh
+BKEE,train,EV-train-0462:line031,argument,Time-Arg,21,23,tháng 3/2015,tháng 3/2015.
+BKEE,train,EV-train-0465:line014,argument,Agent-Arg,19,26,i xã Khánh_Hoà ( huyện Lục_Yên ),tại xã Khánh_Hoà ( huyện Lục_Yên )
+BKEE,train,EV-train-0468:line008,argument,Agent-Arg,13,17,3 người đàn_ông lạ,3 người đàn_ông lạ_mặt
+BKEE,train,EV-train-0469:line012,argument,Time-Arg,11,13,tháng 7/2017,tháng 7/2017)
+BKEE,train,EV-train-0470:line006,argument,Target-Arg,29,33,một nam thanh_niên khá,một nam thanh_niên khác
+BKEE,train,EV-train-0471:line016,argument,Agent-Arg,10,11,Nghĩa,Nghĩa_bỏ
+BKEE,train,EV-train-0472:line006,argument,Entity-Arg,4,7,hội_đồng_kỷ_luật của đơn_v,hội_đồng_kỷ_luật của đơn_vị
+BKEE,train,EV-train-0473:line008,argument,Victim-Arg,0,4,Một trong 3 ngườ,Một trong 3 người
+BKEE,train,EV-train-0473:line008,argument,Agent-Arg,0,4,Một trong 3 ngườ,Một trong 3 người
+BKEE,train,EV-train-0480:line010,argument,Money-Arg,11,14,"7,5 triệu USD ","7,5 triệu USD"
+BKEE,train,EV-train-0485:line004,argument,Entity-Arg,17,26,"ông Ri Yong - jin , thuộc Bộ Giáo_dục","ông Ri Yong - jin , thuộc Bộ Giáo_dục"
+BKEE,train,EV-train-0488:line007,trigger,End-position,9,10,h,cách_chức
+BKEE,train,EV-train-0488:line016,argument,Time-Arg,31,33,tháng 8/2014,tháng 8/2014.
+BKEE,train,EV-train-0490:line009,argument,Time-Arg,13,16,từ tháng 10/2014,từ tháng 10/2014.
+BKEE,train,EV-train-0500:line004,argument,Person-Arg,46,51,ông Miguel Diaz - Canel,ông Miguel Diaz - Canel
+BKEE,train,EV-train-0504:line028,trigger,Attack,4,6,uộc không_kíc,cuộc không_kích
+BKEE,train,EV-train-0504:line033,argument,Target-Arg,27,37,"Iran , Syria và nhóm phiến quân Hezbollah ở Lebanon","Iran , Syria và nhóm phiến quân Hezbollah ở Lebanon"
+BKEE,train,EV-train-0515:line002,argument,Attacker-Arg,13,19,một tay súng chưa rõ danh_tín,một tay súng chưa rõ danh_tính
+BKEE,train,EV-train-0516:line004,argument,Person-Arg,3,8,ứng_cử_viên Đảng_Tự do Geraldine Roman,ứng_cử_viên Đảng_Tự do Geraldine Roman
+BKEE,train,EV-train-0516:line004,argument,Place-Arg,18,20,tỉnh Bataan,tỉnh Bataan
+BKEE,train,EV-train-0523:line005,argument,Destination-Arg,10,16,"phòng cảnh_sát hình_sự , công_an TP","phòng cảnh_sát hình_sự , công_an TP."
+BKEE,train,EV-train-0523:line019,argument,Target-Arg,13,15,chị T,chị T.
+BKEE,train,EV-train-0523:line019,argument,Target-Arg,13,15,chị T,chị T.
+BKEE,train,EV-train-0523:line019,argument,Victim-Arg,13,15,chị T,chị T.
+BKEE,train,EV-train-0523:line020,argument,Victim-Arg,4,5,người_yê,người_yêu
+BKEE,train,EV-train-0523:line027,argument,Entity-Arg,4,6,gia_đình T,gia_đình T.
+BKEE,train,EV-train-0523:line029,argument,Victim-Arg,17,19,chị T,chị T.
+BKEE,train,EV-train-0526:line006,trigger,Die,14,15,chết ,chết
+BKEE,train,EV-train-0529:line002,argument,Victim-Arg,0,4,Thủ_môn của CLB Chapecoense,Thủ_môn của CLB Chapecoense
+BKEE,train,EV-train-0529:line002,argument,Agent-Arg,0,4,Thủ_môn của CLB Chapecoense,Thủ_môn của CLB Chapecoense
+BKEE,train,EV-train-0529:line015,argument,Victim-Arg,0,4,19 thành_viên của Chapecoense,19 thành_viên của Chapecoense
+BKEE,train,EV-train-0532:line002,argument,Person-Arg,7,11, ông Miguel_Diaz - Canel,ông Miguel_Diaz - Canel
+BKEE,train,EV-train-0533:line002,argument,Defendant-Arg,7,20,"bà Huỳnh Thị_Tuyết_Hồng ( 71 tuổi , cựu cán_bộ toà quận 10 )","bà Huỳnh Thị_Tuyết_Hồng ( 71 tuổi , cựu cán_bộ toà quận 10 )"
+BKEE,train,EV-train-0536:line009,argument,Time-Arg,11,13,tháng 7/2017,tháng 7/2017)
+BKEE,train,EV-train-0536:line019,argument,Entity-Arg,3,5,Uỷ_ban Thường_vụ_Quốc_hộ,Uỷ_ban Thường_vụ_Quốc_hội
+BKEE,train,EV-train-0541:line013,trigger,Attack,10,14,cầm gối đè mặ,cầm gối đè mặt
+BKEE,train,EV-train-0547:line009,argument,Entity-Arg,8,11,chính_phủ Thủ_tướng Narenda_Mod,chính_phủ Thủ_tướng Narenda_Modi
+BKEE,train,EV-train-0547:line009,argument,Agent-Arg,8,11,chính_phủ Thủ_tướng Narenda_Mod,chính_phủ Thủ_tướng Narenda_Modi
+BKEE,train,EV-train-0548:line002,argument,Origin-Arg,9,22,"nhà tù Estremera , cách thủ_đô Madrid 75 km về hướng đông nam","nhà tù Estremera , cách thủ_đô Madrid 75 km về hướng đông nam"
+BKEE,train,EV-train-0554:line002,argument,Time-Arg,9,12,hồi tháng mộ,hồi tháng một
+BKEE,train,EV-train-0558:line030,trigger,Transport,16,17,_,di_chuyển
+BKEE,train,EV-train-0559:line005,argument,Entity-Arg2,6,10,chỉ huy Russell Caldwell,chỉ huy Russell Caldwell
+BKEE,train,EV-train-0559:line005,argument,Place-Arg,31,38,"sân bay Shayrat , miền tây Syria","sân bay Shayrat , miền tây Syria"
+BKEE,train,EV-train-0561:line004,argument,Person-Arg,23,32,hai thành_viên khác là ông Nguyễn_Huy_Tựa và bà Lê_Thị_Kim_Khuyên,hai thành_viên khác là ông Nguyễn_Huy_Tựa và bà Lê_Thị_Kim_Khuyên
+BKEE,train,EV-train-0561:line014,argument,Time-Arg,12,14,tháng 9/2016,tháng 9/2016.
+BKEE,train,EV-train-0564:line009,argument,Person-Arg,8,10,con gái ,con gái
+BKEE,train,EV-train-0571:line004,trigger,Sentence,13,14,tuyên ,tuyên
+BKEE,train,EV-train-0575:line002,argument,Agent-Arg,0,5,"Ông Bùi_Sĩ_Tuấn , Chủ_tịch Hội_đồng_quản_tr","Ông Bùi_Sĩ_Tuấn , Chủ_tịch Hội_đồng_quản_trị"
+BKEE,train,EV-train-0576:line025,trigger,Transfer-ownership,20,21,bán,bán_tháo
+BKEE,train,EV-train-0577:line020,trigger,Attack,3,5,ấn_công quân_sự,tấn_công quân_sự
+BKEE,train,EV-train-0578:line007,trigger,Arrest-jail,20,21,bắt ,bắt
+BKEE,train,EV-train-0579:line004,trigger,Arrest-jail,18,19,b,bắt
+BKEE,train,EV-train-0583:line003,argument,Time-Arg,24,27,cuối tháng 3/2013,cuối tháng 3/2013.
+BKEE,train,EV-train-0588:line003,argument,Person-Arg,7,9,ông Tiếp,ông Tiếp_theo
+BKEE,train,EV-train-0592:line017,argument,Crime-Arg,15,24,"ừa_dối các ngân_hàng quốc_tế , vi_phạm lệnh trừng_phạt Iran","lừa_dối các ngân_hàng quốc_tế , vi_phạm lệnh trừng_phạt Iran"
+BKEE,train,EV-train-0593:line008,trigger,Meet,9,10,đối_thoạ,đối_thoại
+BKEE,train,EV-train-0596:line001,trigger,Demonstrate,4,5,phản_đố,phản_đối
+BKEE,train,EV-train-0596:line002,argument,Entity-Arg,0,3,Một phụ_nữ tham_gi,Một phụ_nữ tham_gia
+BKEE,train,EV-train-0596:line006,argument,Agent-Arg,0,2,Đoàn ngườ,Đoàn người
+BKEE,train,EV-train-0597:line002,argument,Time-Arg,0,4,Khoảng 10h sáng na,Khoảng 10h sáng nay
+BKEE,train,EV-train-0597:line005,argument,Agent-Arg,8,12,một người đàn_ông trung_niê,một người đàn_ông trung_niên
+BKEE,train,EV-train-0597:line009,argument,Recipient-Arg,8,12,người đàn_ông ở Trà_Vin,người đàn_ông ở Trà_Vinh
+BKEE,train,EV-train-0599:line006,argument,Instrument-Arg,2,3,súng,nổ_súng
+BKEE,train,EV-train-0600:line004,argument,Crime-Arg,22,30,trộm_cắp tài_sản hơn 1 tỷ đồng trên địa_bà,trộm_cắp tài_sản hơn 1 tỷ đồng trên địa_bàn
+BKEE,train,EV-train-0601:line023,argument,Money-Arg,10,13,100 triệu đồng,100 triệu đồng_tiền
+BKEE,train,EV-train-0607:line002,trigger,Injure,28,30,cú đánh,cú đánh_chí
+BKEE,train,EV-train-0607:line002,trigger,Die,29,31,chí chết,đánh_chí chết
+BKEE,train,EV-train-0612:line010,argument,Time-Arg,7,10,cuối tháng 9/2015,cuối tháng 9/2015.
+BKEE,train,EV-train-0613:line003,argument,Victim-Arg,33,36,ít_nhất 70 ngườ,ít_nhất 70 người
+BKEE,train,EV-train-0614:line018,argument,Vehicle-Arg,23,24,xe ,xe
+BKEE,train,EV-train-0614:line020,argument,Agent-Arg,4,7,Hùng và Duy,Hùng và Duy_dồn
+BKEE,train,EV-train-0617:line058,argument,Place-Arg,21,22,hà_nghỉ,nhà_nghỉ
+BKEE,train,EV-train-0618:line001,trigger,Arquit,7,8,tha,tha_tội
+BKEE,train,EV-train-0618:line001,argument,Crime-Arg,7,10,tội giúp kẻ_thù,tha_tội giúp kẻ_thù
+BKEE,train,EV-train-0625:line004,argument,Time-Arg,4,9,khoảng 4h sáng ngày 2/5,vào_khoảng 4h sáng ngày 2/5
+BKEE,train,EV-train-0625:line009,argument,Place-Arg,20,26,ị_trí của SDF gần trại tị_nạn,vị_trí của SDF gần trại tị_nạn
+BKEE,train,EV-train-0630:line009,argument,Victim-Arg,10,14,hững kẻ buôn ma_tuý,những kẻ buôn ma_tuý
+BKEE,train,EV-train-0630:line009,argument,Defendant-Arg,10,14,hững kẻ buôn ma_tuý,những kẻ buôn ma_tuý
+BKEE,dev,EV-dev-0003:line001,argument,Person-Arg,8,13,người hơn mình 25 tuổ,người hơn mình 25 tuổi
+BKEE,dev,EV-dev-0006:line001,argument,Seller-Arg,0,1,Kiến_trúc,Kiến_trúc_sư
+BKEE,dev,EV-dev-0008:line001,argument,Price-Arg,5,9,dưới 1 tỷ đồn,dưới 1 tỷ đồng
+BKEE,dev,EV-dev-0012:line014,argument,Time-Arg,17,20,cuối tháng 10/2017,cuối tháng 10/2017.
+BKEE,dev,EV-dev-0014:line002,trigger,Transport,1,2,trở_về ,trở_về
+BKEE,dev,EV-dev-0014:line004,argument,Entity-Arg,10,36,"hai phụ_nữ là Yekaterina Kornelyuk và Marianna_Voloshina , người vợ goá và chị_gái của hai nhà_báo thiệt_mạng trong một vụ tấn_công bằng súng_cối hồi tháng 6/2014","hai phụ_nữ là Yekaterina Kornelyuk và Marianna_Voloshina , người vợ goá và chị_gái của hai nhà_báo thiệt_mạng trong một vụ tấn_công bằng súng_cối hồi tháng 6/2014."
+BKEE,dev,EV-dev-0014:line004,argument,Time-Arg,34,36,tháng 6/2014,tháng 6/2014.
+BKEE,dev,EV-dev-0015:line004,trigger,Meet,9,10,họp,​​họp
+BKEE,dev,EV-dev-0015:line007,argument,Entity-Arg,0,3,Hàng nghìn ngườ,Hàng nghìn người
+BKEE,dev,EV-dev-0016:line002,argument,Victim-Arg,37,39,4 ngườ,4 người
+BKEE,dev,EV-dev-0017:line004,argument,Person-Arg,5,21,"hoàng tử Meshaal bin Abdullah và Faisal bin Abdullah ,  hai con_trai của cố vương Abdullah","hoàng tử Meshaal bin Abdullah và Faisal bin Abdullah , hai con_trai của cố vương Abdullah"
+BKEE,dev,EV-dev-0017:line006,argument,Origin-Arg,7,15,khách sạn Ritz - Carlton ở thủ_đô Riyadh,khách sạn Ritz - Carlton ở thủ_đô Riyadh
+BKEE,dev,EV-dev-0017:line011,argument,Person-Arg,0,19,"Hoàng tử Miteb bin Abdullah ,  con_trai của cố quốc_vương Abdullah , đồng_thời là người đứng đầu Vệ_binh Quốc_gia","Hoàng tử Miteb bin Abdullah , con_trai của cố quốc_vương Abdullah , đồng_thời là người đứng đầu Vệ_binh Quốc_gia"
+BKEE,dev,EV-dev-0017:line011,argument,Giver-Arg,0,19,"Hoàng tử Miteb bin Abdullah ,  con_trai của cố quốc_vương Abdullah , đồng_thời là người đứng đầu Vệ_binh Quốc_gia","Hoàng tử Miteb bin Abdullah , con_trai của cố quốc_vương Abdullah , đồng_thời là người đứng đầu Vệ_binh Quốc_gia"
+BKEE,dev,EV-dev-0019:line020,argument,Defendant-Arg,3,6,doanh nhân Dmitry,doanh nhân Dmitry
+BKEE,dev,EV-dev-0019:line026,argument,Person-Arg,0,1,Họ ,Họ
+BKEE,dev,EV-dev-0019:line044,trigger,Transfer-money,14,15,nhận ,nhận
+BKEE,dev,EV-dev-0022:line002,argument,Position-Arg,15,29,Chủ_tịch Hội_đồng quản trị  ( HĐQT ) nhiệm_kỳ VI ( 2015 - 2020 ),Chủ_tịch Hội_đồng quản trị ( HĐQT ) nhiệm_kỳ VI ( 2015 - 2020 )
+BKEE,dev,EV-dev-0022:line013,argument,Time-Arg,19,21,tháng 4/2018,"tháng 4/2018,"
+BKEE,dev,EV-dev-0026:line004,argument,Time-Arg,38,41,trong năm 2,trong năm 2018
+BKEE,dev,EV-dev-0036:line003,argument,Place-Arg,24,28,phía đông thành_phố Hom,phía đông thành_phố Homs
+BKEE,dev,EV-dev-0036:line003,argument,Place-Arg,24,28,phía đông thành_phố Hom,phía đông thành_phố Homs
+BKEE,dev,EV-dev-0036:line010,argument,Target-Arg,0,5,Sân_bay Syria Al - Dumayr,Sân_bay Syria Al - Dumayr
+BKEE,dev,EV-dev-0040:line002,trigger,Trial-hearing,4,6,xét xử,xét xử
+BKEE,dev,EV-dev-0040:line005,argument,Adjudicator-Arg,4,7,TAND tỉnh Quảng_Tr,TAND tỉnh Quảng_Trị
+BKEE,dev,EV-dev-0040:line005,argument,Adjudicator-Arg,4,7,TAND tỉnh Quảng_Tr,TAND tỉnh Quảng_Trị
+BKEE,dev,EV-dev-0044:line014,trigger,Divorce,13,15,ly hôn,ly hôn
+BKEE,dev,EV-dev-0045:line009,argument,Time-Arg,24,26,ngày 101/2014,ngày 101/2014.
+BKEE,dev,EV-dev-0046:line007,argument,Entity-Arg,0,5,Đảng cực tả Defiant France,Đảng cực tả Defiant France
+BKEE,dev,EV-dev-0055:line002,argument,Origin-Arg,5,11,toà thượng_thẩm ở ngoại ô Kuala_Lumpur,toà thượng_thẩm ở ngoại ô Kuala_Lumpur
+BKEE,dev,EV-dev-0055:line004,argument,Crime-Arg,18,29,"i "" cố_ý gây thương_tích bằng hung_khí hoặc cách_thức nguy_hiểm ""","tội "" cố_ý gây thương_tích bằng hung_khí hoặc cách_thức nguy_hiểm """
+BKEE,dev,EV-dev-0055:line004,argument,Crime-Arg,18,29,"i "" cố_ý gây thương_tích bằng hung_khí hoặc cách_thức nguy_hiểm ""","tội "" cố_ý gây thương_tích bằng hung_khí hoặc cách_thức nguy_hiểm """
+BKEE,dev,EV-dev-0055:line017,argument,Time-Arg,38,40,tháng 2/2017,tháng 2/2017.
+BKEE,dev,EV-dev-0056:line017,argument,Attacker-Arg,15,18,chiến_đấu cơ_quân chính_ph,chiến_đấu cơ_quân chính_phủ
+BKEE,dev,EV-dev-0057:line013,argument,Person-Arg,11,13,bà Koves,bà Kovesi
+BKEE,dev,EV-dev-0061:line004,argument,Time-Arg,0,2,Sáng  6/12,Sáng 6/12
+BKEE,dev,EV-dev-0064:line002,argument,Time-Arg,40,42,tháng 10/2018,tháng 10/2018.
+BKEE,dev,EV-dev-0074:line002,argument,Adjudicator-Arg,5,11,toà thượng thẩm thành phố Đại_Liên,toà thượng thẩm thành phố Đại_Liên
+BKEE,dev,EV-dev-0074:line008,argument,Defendant-Arg,0,4,"Schellenberg , 36 tuổ","Schellenberg , 36 tuổi"
+BKEE,dev,EV-dev-0074:line008,argument,Defendant-Arg,0,4,"Schellenberg , 36 tuổ","Schellenberg , 36 tuổi"
+BKEE,dev,EV-dev-0079:line006,argument,Person-Arg2,0,1,u,Gummy
+BKEE,dev,EV-dev-0083:line006,trigger,Attack,3,5,bao vây ,bao vây
+BKEE,dev,EV-dev-0095:line011,trigger,Transport,17,19,ỏ đi,bỏ đi
+BKEE,dev,EV-dev-0098:line019,argument,Agent-Arg,6,7,i,Minh
+BKEE,dev,EV-dev-0098:line019,argument,Entity-Arg,6,7,i,Minh
+BKEE,dev,EV-dev-0100:line044,argument,Position-Arg2,19,26,Tổng_bí_thư Ban_chấp_hành Trung_ương Đảng (6/1991 - 12/1997),Tổng_bí_thư Ban_chấp_hành Trung_ương Đảng (6/1991 - 12/1997).
+BKEE,dev,EV-dev-0102:line041,trigger,Transfer-ownership,12,13,bán,bán_chạy
+BKEE,dev,EV-dev-0111:line006,argument,Destination-Arg,33,36,nơi đã định,đến_nơi đã định
+BKEE,dev,EV-dev-0114:line001,argument,Place-Arg,7,8,Myanma,Myanmar
+BKEE,dev,EV-dev-0122:line004,argument,Victim-Arg,47,48,Đạt,Đạt.
+BKEE,dev,EV-dev-0122:line017,argument,Time-Arg,0,2,gày 3-3,Ngày 3-3
+BKEE,dev,EV-dev-0124:line010,argument,Person-Arg,5,9,các công dân Canada,các công dân Canada
+BKEE,dev,EV-dev-0126:line009,argument,Time-Arg,24,26,ngày 101/2014,ngày 101/2014.
+BKEE,dev,EV-dev-0128:line007,trigger,Declare-bankruptcy,20,21,phá_sản,phá_sản_cận_kề
+BKEE,dev,EV-dev-0128:line031,argument,Time-Arg,19,21,tháng 9/2004,tháng 9/2004.
+BKEE,dev,EV-dev-0128:line052,argument,Seller-Arg,28,30,ông_ty_mẹ Phenikaa,công_ty_mẹ Phenikaa
+BKEE,dev,EV-dev-0131:line017,argument,Victim-Arg,9,11,chị C,chị C.
+BKEE,dev,EV-dev-0134:line012,argument,Person-Arg2,21,22,anh ,anh
+BKEE,dev,EV-dev-0139:line004,argument,Position-Arg,40,44,tất_cả chức_vụ trong Đản,tất_cả chức_vụ trong Đảng
+BKEE,dev,EV-dev-0143:line017,trigger,End-position,11,12,sa_thả,sa_thải
+BKEE,dev,EV-dev-0143:line046,argument,Person-Arg,0,2,Nhiều ngườ,Nhiều người
+BKEE,dev,EV-dev-0149:line009,argument,Person-Arg,3,11,Bộ_trưởng Quốc_phòng Triều Tiên Hyon Yong - chol,Bộ_trưởng Quốc_phòng Triều Tiên Hyon Yong - chol
+BKEE,dev,EV-dev-0153:line058,argument,Place-Arg,21,22,hà_nghỉ,nhà_nghỉ
+BKEE,dev,EV-dev-0159:line002,argument,Entity-Arg,5,9,bà bà Alice_Marie Johnson,bà bà Alice_Marie Johnson
+BKEE,dev,EV-dev-0159:line002,argument,Entity-Arg2,0,2,Kim Kardashian,Kim Kardashian
+BKEE,dev,EV-dev-0159:line012,argument,Adjudicator-Arg,13,15,ổng_thống Barack_Obama,Tổng_thống Barack_Obama
+BKEE,dev,EV-dev-0164:line007,argument,Attacker-Arg,2,10,chính_phủ Syria của Tổng_thống Bashar al - Assa,chính_phủ Syria của Tổng_thống Bashar al - Assad
+BKEE,dev,EV-dev-0164:line007,argument,Place-Arg,13,15,hị_trấn Khan_Sheikhoun,thị_trấn Khan_Sheikhoun
+BKEE,dev,EV-dev-0164:line010,trigger,Start-org,7,8,thành_lậ,thành_lập
+BKEE,dev,EV-dev-0165:line004,argument,Time-Arg,2,4,gày 16/5,ngày 16/5
+BKEE,dev,EV-dev-0165:line004,argument,Destination-Arg,43,44,Lạng_Sơ,Lạng_Sơn
+BKEE,dev,EV-dev-0166:line001,argument,Person-Arg,1,4,11 kẻ khủng_bố,11 kẻ khủng_bố_nghi_đứng
+BKEE,dev,EV-dev-0172:line014,trigger,Arrest-jail,12,13,giữ,y_giữ
+BKEE,dev,EV-dev-0176:line015,argument,Destination-Arg,3,4,New_Yor,New_York
+BKEE,dev,EV-dev-0177:line009,argument,Entity-Arg,8,10,một_số ngườ,một_số người
+BKEE,dev,EV-dev-0178:line009,argument,Giver-Arg,17,22,quỹ đầu tư Elliott Management,quỹ đầu tư Elliott Management
+BKEE,dev,EV-dev-0178:line010,argument,Buyer-Arg,4,10,tập đoàn Rossoneri Sport_Group của Lý_Dũng_Hồng,tập đoàn Rossoneri Sport_Group của Lý_Dũng_Hồng
+BKEE,dev,EV-dev-0178:line014,argument,Person-Arg,6,9,HLV Vincenzo Montella,HLV Vincenzo Montella
+BKEE,dev,EV-dev-0179:line010,argument,Time-Arg,12,16,rước đó một tuần,trước đó một tuần
+BKEE,dev,EV-dev-0182:line005,argument,Time-Arg,8,12,khoảng 20h25 tối 5/6/2013,vào_khoảng 20h25 tối 5/6/2013
+BKEE,dev,EV-dev-0194:line002,argument,Time-Arg,10,12,tháng 9/2017,tháng 9/2017.
+BKEE,dev,EV-dev-0195:line002,argument,Time-Arg,11,13,tháng 4/2018,tháng 4/2018.
+BKEE,dev,EV-dev-0196:line004,trigger,Attack,13,14,tiêu_diệ,tiêu_diệt
+BKEE,dev,EV-dev-0202:line004,argument,Person-Arg,0,11,Chuẩn_đô đốc Gaiduk và 7 người ủng_hộ chính_phủ Ukraine ở Kiev,Chuẩn_đô đốc Gaiduk và 7 người ủng_hộ chính_phủ Ukraine ở Kiev
+BKEE,dev,EV-dev-0202:line004,argument,Place-Arg,18,24,khu_vực làng Chongar thuộc bán_đảo Crimea,khu_vực làng Chongar thuộc bán_đảo Crimea
+BKEE,dev,EV-dev-0202:line005,argument,Person-Arg2,8,17,có con_trai của cựu bộ_trưởng Quốc_phòng Ukraine Anatoly Gritsenko,có con_trai của cựu bộ_trưởng Quốc_phòng Ukraine Anatoly Gritsenko
+BKEE,dev,EV-dev-0207:line007,argument,Person-Arg,8,13,nghị_sĩ đối lập Juan Requesens,nghị_sĩ đối lập Juan Requesens
+BKEE,dev,EV-dev-0211:line004,argument,Destination-Arg,13,18,thành phố Kirkuk của Iraq,thành phố Kirkuk của Iraq
+BKEE,dev,EV-dev-0211:line013,argument,Person-Arg,10,27,một_số  kẻ cực_đoan được cho là có liên_hệ với IS do âm_mưu hoặc thực_hiện kế_hoạch tấn_công khủng_bố,một_số kẻ cực_đoan được cho là có liên_hệ với IS do âm_mưu hoặc thực_hiện kế_hoạch tấn_công khủng_bố
+BKEE,dev,EV-dev-0211:line013,argument,Attacker-Arg,10,13,một_số  kẻ cực_đoan,một_số kẻ cực_đoan
+BKEE,dev,EV-dev-0217:line003,argument,Person-Arg,3,5, ông Lê_Phước_Thanh,ông Lê_Phước_Thanh
+BKEE,test,EV-test-0010:line001,argument,Target-Arg,2,5,t 250 người,ít_nhất 250 người
+BKEE,test,EV-test-0102:line001,trigger,Die,8,9,tử,khai_tử
+BKEE,test,EV-test-0102:line003,trigger,Die,12,13,tử,chứng_tử
+BKEE,test,EV-test-0102:line014,trigger,Die,18,19,tử,chứng_tử
+BKEE,test,EV-test-0114:line056,trigger,Transport,3,4,ế,đến
+BKEE,test,EV-test-0136:line002,trigger,Arquit,43,44,tha,tha_tội
+BKEE,test,EV-test-0148:line003,argument,Defendant-Arg,3,5,bị_cáo Hồ_Ngọc,bị_cáo Hồ_Ngọc_Nhờ
+BKEE,test,EV-test-0168:line003,argument,Defendant-Arg,3,5,bị_cáo Hồ_Ngọc,bị_cáo Hồ_Ngọc_Nhờ
+BKEE,test,EV-test-0174:line001,argument,Instrument-Arg,3,4,súng,nổ_súng
+BKEE,test,EV-test-0174:line012,argument,Instrument-Arg,1,2,súng,nổ_súng
+BKEE,test,EV-test-0178:line012,trigger,Sentence,19,20,lĩnh,Chiến_lĩnh
+BKEE,test,EV-test-0178:line012,argument,Defendant-Arg,19,20,Chiến,Chiến_lĩnh
+BKEE,test,EV-test-0184:line002,trigger,Die,24,26,bị chết,bị chết_đuối
+BKEE,test,EV-test-0197:line005,trigger,Release-parole,6,9,c trả tự_do,được trả tự_do
+GENEVA,train,135_23611_4099685,argument,Message,38,48,have also alleged a large stock of sarin nerve agent,have also alleged a large stock of sarin nerve agent.
+GENEVA,train,195_23791_4106354,trigger,Employment,4,5,job,job.
+GENEVA,train,205_23731_4102210,argument,Agent,7,8,s,'s
+GENEVA,train,175_25343_4148247,trigger,Ingestion,5,6,eaten,half-eaten
+GENEVA,train,175_25343_4148597,trigger,Defending,12,13,defence,self-defence
+GENEVA,train,175_25343_4148597,argument,Victim,12,13,self,self-defence
+GENEVA,train,175_25343_4148600,trigger,Defending,0,1,defence,Self-defence
+GENEVA,train,175_25343_4148600,argument,Victim,0,1,Self,Self-defence
+GENEVA,train,195_23758_4104119,argument,Means,8,10,by touch,by touch?—?real
+GENEVA,train,195_23771_4106151,argument,Cause,21,29,by the same fire that burned St. Paul,by the same fire that burned St. Paul's
+GENEVA,train,195_23771_4106156,trigger,Building,9,10,built,church
+GENEVA,train,195_23771_4106156,argument,Created_entity,5,9,the first Protestant church,was the first Protestant
+GENEVA,train,195_23771_4106156,argument,Place,10,12,in China,built in
+GENEVA,train,135_23513_4096902,argument,Goods,11,15,strains of Fusarium spp,strains of Fusarium spp.
+GENEVA,dev,195_23936_4112800,argument,Theme,6,8,only 5.45,only 5.45%
+GENEVA,dev,175_25343_4148429,trigger,Commerce_sell,0,1,Sold,'Sold
